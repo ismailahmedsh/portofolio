@@ -1,0 +1,54 @@
+{
+ "MAC01": {
+  "name": "Recession indicators",
+  "reading": "10y-3m +0.59 pts; inverted 0 of last 6 months; Sahm 0.00",
+  "flag": true
+ },
+ "MAC02": {
+  "name": "Credit stress",
+  "reading": "HY spread 3.77% (3m +1.14); Baa-10y 1.61",
+  "flag": true
+ },
+ "MAC03": {
+  "name": "Volatility (execution only)",
+  "reading": "VIX 23.8, VIX/VIX3M 1.00",
+  "flag": false,
+  "execution_only": true
+ },
+ "MAC04": {
+  "name": "Real rates and inflation",
+  "reading": "10y TIPS 2.73% (3m +0.39); core CPI 3m ann. 3.7% vs 12m 2.9%",
+  "flag": false
+ },
+ "MAC05": {
+  "name": "Dollar and AED peg",
+  "reading": "broad dollar 3m +4.7%; AED/USD 3.6726 (peg 3.6725)",
+  "flag": true
+ },
+ "MAC06": {
+  "name": "Stock-bond correlation",
+  "reading": "1-year daily SPY/IEF correlation +0.18",
+  "flag": true
+ },
+ "MAC07": {
+  "name": "Oil and growth shock",
+  "reading": "oil 91.8 USD, 3m +4.0%",
+  "flag": false
+ },
+ "MAC08": {
+  "name": "Financial conditions",
+  "reading": "NFCI -0.44",
+  "flag": false
+ },
+ "MAC09": {
+  "name": "Market drawdown, trend and breadth",
+  "reading": "world -7.3% from high (-7.3% from 52-week high); below 10-month average; 12-1 return +12.0%; equal-weight vs S&P 500 6m +9.0%",
+  "flag": false
+ },
+ "MAC10": {
+  "name": "Regime count",
+  "reading": "4 of 9 flags on (policy-uncertainty flag off)",
+  "flag": true,
+  "state": "stress"
+ }
+}
