@@ -1,20 +1,20 @@
-# EVT08 Broker, venue, product access and funding channel: 2026-W48 (21-27 Nov 2026)
+# EVT08 Broker, venue, product access and funding — 2026-W48 (21–27 Nov)
 
-**Status:** unsaturated after 2 rounds and 9 explorers. Verifier caps: all scores |1| or less, confidence low.
+**Status:** unsaturated after 3 rounds and 12 explorers. All scores are capped at |1| with low confidence.
 
-**Scores:** global_equity 0, us_large_broad 0, tech_ai_semis 0 (all low confidence).
+**Scores:** global_equity 0, us_large_broad 0, tech_ai_semis 0. All are low confidence.
 
-**What happened**
-- US markets were closed on 26 Nov and closed early at 1 p.m. ET on 27 Nov. Both were scheduled and are confirmed on the NYSE calendar (T1).
-- A T3 claim of a Nasdaq market-wide circuit breaker on 23 Nov is **refuted**. The Nasdaq halt feed for that day lists 221 halts and none carries an MWC code (verifier-confirmed), and the S&P 500 rose 4.73%.
-- VWRA took about EUR 638m of inflows in the week to 20 Nov (T3, confirmed). UAE issued its first AED digital T-bonds at 4.98% (T3, confirmed), with no sign of peg stress.
-- No change in the window to issuer TER, replication, closure or index methodology, to IBKR pricing, the AED peg, or US NRA estate tax and withholding.
+**Key findings**
+- **No Nasdaq circuit breaker on 23 Nov.** Crypto aggregators claimed a market-wide circuit breaker that day. The verifier re-counted Nasdaq's T1 halt feed: 221 single-name halts (131 M, 80 LUDP, 9 T3, 1 H11) and no MWC code. The S&P 500 rose 4.73% that day (CNBC). The feeds for 24, 25 and 27 Nov show no MWC code either.
+- **US holiday hours were scheduled.** The US was closed on 26 Nov and closed early at 1 p.m. ET on 27 Nov (NYSE T1, verified). Spreads on LSE lines with US underlyings were likely wider in those sessions.
+- **No product changes found.** No fee, closure or merger notice turned up for VWRA, CSPX or SPXS. Issuer coverage for CNDX, SPY5, HSPD, EQQU, FWRA and VUAA is incomplete.
+- **VWRA.L is confirmed buyable** (1 share held). US stock permission is active (NVDA held). Net liquidation is AED 2,408.71, so the US$60k estate cap does not bind.
 
-**Watch items (severity 1)**
-- Access to US-domiciled ETFs (VOO/QQQM) under PRIIPs/KID is still unconfirmed. The connector resolves the contracts but shows no KID flag.
-- W-8BEN forms signed in 2023 expire on 31 Dec 2026.
-- NVDA has a CEO exit and a reported SEC probe (both before the window).
-- The ENBD wire fee is about 1.05% of each AED 2,500 transfer.
-- The CME E-mini options pause on 25 Nov is still unverified.
+**Watches (all severity 1)**
+- The 25 Nov CME E-mini options pause is unconfirmed.
+- Tradability of US-domiciled ETFs is still open because of the KID/PRIIPs rules. The owner needs to preview an order to check.
+- W-8BEN forms expire on 31 Dec 2026.
+- The ENBD wire fee is about 1.05% per AED 2,500 transfer.
+- NVDA faces an SEC probe and a CEO change (both before the window).
 
-**Verifier actions:** there were no +/-2 scores and no severity of 2 or more. Confidence was capped at low. Five URLs were spot-checked: four are confirmed and CNBC returned 403 but is corroborated by other sources. Duplicate fact IDs were namespaced. The Nasdaq watch item now cites the T1 feed.
+**Verifier:** No ±2 score or severity of 2+ needed checking. Four URLs were spot-checked and all confirmed (Nasdaq halt RSS, NYSE hours, CNBC, ad-hoc-news). Confidence was lowered from high/medium to low, duplicate fact IDs were made unique, and the KuCoin MWCB claim was marked refuted.

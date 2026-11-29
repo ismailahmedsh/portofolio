@@ -1,435 +1,576 @@
 {
-  "pillar_id": "EVT05",
-  "week": "2026-W48",
-  "saturated": false,
-  "rounds": 2,
-  "explorers": 9,
-  "group_scores": [
-    {
-      "group": "global_equity",
-      "score": 0,
-      "confidence": "low",
-      "rationale": "No in-window incident at IBKR (custodian), Vanguard Funds plc/BBH (issuer/depositary) or SSGA. IBKR filed nothing after the 5 Nov 10-Q (IB-F1, IB-F2, verified); VWRA's RNS feed carries only daily NAVs 23-27 Nov (WE-F1, verified); the CBI published no ManCo/depositary action 20-29 Nov (WE-F2, verified). Q3 capital is ample (IB-F3, background). Score stays 0; confidence capped at low because the pillar stopped unsaturated.",
-      "falsifier": "Dated 21-27 Nov: an IBKR 8-K, CBI/FCA/SEC/FINRA action against an IBKR entity, client-asset or outage incident, or rating downgrade; a Vanguard Funds plc or SSGA notice changing depositary/administrator; a CBI sanction on BBH Ireland or Vanguard Group (Ireland).",
-      "fact_ids": [
-        "IB-F1",
-        "IB-F2",
-        "IB-F3",
-        "IB-F5",
-        "WE-F1",
-        "WE-F2",
-        "WE-F4",
-        "IS-F3"
-      ],
-      "n_sources": 4
-    },
-    {
-      "group": "us_large_broad",
-      "score": 0,
-      "confidence": "low",
-      "rationale": "No custodian event (IB-F1, IB-F2, verified) and the Invesco Markets plc feed shows only NAV RNS 20-26 Nov (IS-F1, verified). SPXS swap counterparties and the S&P France 27 Nov review were not checked; DWS rebrand is background. Default 0, low confidence.",
-      "falsifier": "S&P downgrades France on 27 Nov followed by SocGen/BNP rating actions; an Invesco Markets plc RNS changing SPXS swap counterparties or collateral; an issuer/depositary notice for CSPX, VUAA or SPXS dated in window; or a confirmed IBKR incident.",
-      "fact_ids": [
-        "IB-F1",
-        "IB-F2",
-        "IS-F1",
-        "IS-F2",
-        "EVT05-W48-F1",
-        "EVT05-W48-F2"
-      ],
-      "n_sources": 3
-    },
-    {
-      "group": "tech_ai_semis",
-      "score": 0,
-      "confidence": "low",
-      "rationale": "No custodian incident affecting NVDA or XNAS (IB-F1, IB-F2, verified). Xtrackers does not publish via Investegate and the Deutsche AM notices page returned 404, so XNAS issuer notices are unverified (IS-F5). Default 0, low confidence.",
-      "falsifier": "An IBKR or LSE venue incident affecting NVDA/XNAS access, an XNAS.L merger or ManCo-change notice, or a BaFin/CBI/CSSF action against DWS, dated 21-27 Nov.",
-      "fact_ids": [
-        "IB-F1",
-        "IB-F2",
-        "EVT05-W48-F1",
-        "IS-F5"
-      ],
-      "n_sources": 2
-    }
-  ],
-  "severities": [
-    {
-      "target": "Interactive Brokers Group (broker and custodian of all lines)",
-      "severity": 1,
-      "issue": "Watch. Lead reports an ~13% IBKR share fall on 16-20 Nov with no primary-source cause; the price move itself is not backed by any cited fact (verifier could not confirm). EDGAR confirms no 8-K from 15 Oct through 29 Nov and zero 8-K full-text hits for 21-27 Nov. Q3 excess capital $14.6bn. Press, FCA/CBI and rating actions not checked.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "IBKR account entity and investor protection (UAE-resident account)",
-      "severity": 1,
-      "issue": "Watch, unresolved: IBIE (CBI, Irish ICS capped at EUR 20,000) vs IBUK (FCA, FSCS) not confirmed.",
-      "url": "https://www.investorcompensation.ie/claimant/compensation-limits.225.html",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "VWRA.L / Vanguard Funds plc (depositary BBH Trustee Services Ireland)",
-      "severity": 0,
-      "issue": "Only daily NAV RNS 23-27 Nov (verified). No depositary/administrator change.",
-      "url": "https://www.investegate.co.uk/company/VWRA",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "Irish ManCos and depositaries (CBI enforcement)",
-      "severity": 0,
-      "issue": "No CBI press release dated 20-29 Nov (verified); November enforcement items not fund-related.",
-      "url": "https://www.centralbank.ie/news-media/press-releases",
-      "date": "2026-11-19"
-    },
-    {
-      "target": "ACWD.L / SSGA SPDR ETFs Europe I plc",
-      "severity": 0,
-      "issue": "No announcements seen in window.",
-      "url": "https://www.investegate.co.uk/company/ACWD",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "SPXS.L (Invesco S&P 500 UCITS ETF): swap counterparties incl. SocGen/BNP",
-      "severity": 0,
-      "issue": "Invesco Markets plc feed shows only NAV RNS 20-26 Nov (verified). Counterparties unnamed; S&P France review and bank spillover unchecked.",
-      "url": "https://www.investegate.co.uk/company/SPXP",
-      "date": "2026-11-26"
-    },
-    {
-      "target": "XNAS.L (Xtrackers / DWS, now Deutsche AM)",
-      "severity": 0,
-      "issue": "Web domains rebranded to Deutsche AM; no fund notice readable; no ManCo change or regulatory action seen.",
-      "url": "https://group.deutsche-am.com/",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "LSE trading venue (VWRA, SPXS, XNAS)",
-      "severity": 0,
-      "issue": "No incident found; only the service-status page checked.",
-      "url": "https://www.londonstockexchange.com/discover/news-and-insights/service-status",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "NVDA held position (custody)",
-      "severity": 0,
-      "issue": "No custody or issuer event found.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    }
-  ],
-  "facts": [
-    {
-      "id": "IB-F1",
-      "claim": "IBKR (CIK 0001381197) EDGAR submissions feed shows no filing after the 10-Q of 2026-11-05; latest are 10-Q 11-05, Form 4 11-03, 8-K 10-15 (Q3 results). No current report in the 21-27 Nov window.",
-      "date": "2026-11-29",
-      "source": "SEC EDGAR submissions API",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "quote": "2026-11-05 10-Q 0001381197-26-000163 ibkr-20260930.htm",
-      "tier": "T1",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": true
-    },
-    {
-      "id": "IB-F2",
-      "claim": "EDGAR full-text search for 8-Ks mentioning 'Interactive Brokers' filed 2026-11-21 to 2026-11-27 returned zero hits.",
-      "date": "2026-11-29",
-      "source": "SEC EDGAR full-text search",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Interactive%20Brokers%22&dateRange=custom&startdt=2026-11-21&enddt=2026-11-27&forms=8-K",
-      "quote": "\"hits\":{\"total\":{\"value\":0",
-      "tier": "T1",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": true
-    },
-    {
-      "id": "IB-F3",
-      "claim": "Q3 10-Q: aggregate excess regulatory capital $14.6bn at 30 Sep 2026; IBIE net capital $1,913m vs $465m requirement.",
-      "date": "2026-11-05",
-      "source": "IBKR Q3 2026 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
-      "quote": "As of September 30, 2026, aggregate excess regulatory capital for all operating subsidiaries was $ 14.6 billion",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB-F4",
-      "claim": "Q3 10-Q: IBIE supervised by Central Bank of Ireland, IBUK by FCA.",
-      "date": "2026-11-05",
-      "source": "IBKR Q3 2026 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
-      "quote": "IBIE is subject to the Central Bank of Ireland financial resources requirement",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB-F5",
-      "claim": "Q3 10-Q: no material changes to legal proceedings; legal/regulatory accruals not material.",
-      "date": "2026-11-05",
-      "source": "IBKR Q3 2026 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
-      "quote": "accruals for potential losses related to legal, regulatory and governmental actions and proceedings matters were not material",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB-F6",
-      "claim": "Irish Investor Compensation Scheme caps compensation at EUR 20,000 per investor; whether the UAE-resident account sits with IBIE is unverified.",
-      "date": "2026-11-29",
-      "source": "Investor Compensation Company DAC",
-      "url": "https://www.investorcompensation.ie/claimant/compensation-limits.225.html",
-      "quote": "the most that we can pay each investor is €20,000",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "WE-F1",
-      "claim": "Investegate VWRA (Vanguard Funds plc) feed shows only daily 'Net Asset Value(s)' RNS for 23-27 Nov 2026; no depositary/administrator/AGM notice.",
-      "date": "2026-11-27",
-      "source": "Investegate VWRA company page",
-      "url": "https://www.investegate.co.uk/company/VWRA",
-      "quote": "Net Asset Value(s)",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": true
-    },
-    {
-      "id": "WE-F2",
-      "claim": "CBI press-release listing has nothing dated 20-29 Nov 2026; latest item is the 19 Nov Financial Stability Review. No ManCo/depositary enforcement in window.",
-      "date": "2026-11-19",
-      "source": "Central Bank of Ireland press releases",
-      "url": "https://www.centralbank.ie/news-media/press-releases",
-      "quote": "Risks facing the financial system have increased - Central Bank of Ireland's Financial Stability Review",
-      "tier": "T1",
-      "kind": "null_check",
-      "in_window": false,
-      "verified": true
-    },
-    {
-      "id": "WE-F3",
-      "claim": "CBI November enforcement items (17 Nov criminal conviction for unauthorised debt management; 12 Nov MAR action vs individual) do not concern fund ManCos or depositaries.",
-      "date": "2026-11-17",
-      "source": "Central Bank of Ireland press releases",
-      "url": "https://www.centralbank.ie/news-media/press-releases",
-      "quote": "Central Bank of Ireland secures criminal conviction for unauthorised debt management services",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "partial (dates 12 and 17 Nov present on listing)"
-    },
-    {
-      "id": "WE-F4",
-      "claim": "Investegate ACWD (SSGA SPDR ETFs Europe I plc) page shows empty announcements table.",
-      "date": "2026-11-27",
-      "source": "Investegate ACWD company page",
-      "url": "https://www.investegate.co.uk/company/ACWD",
-      "quote": "SSGA SPDR ETFs Europe I PLC",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "EVT05-W48-F1",
-      "claim": "group.dws.com redirects to group.deutsche-am.com titled 'DWS KGaA | Deutsche AM'; branding change only, change date unknown.",
-      "date": "2026-11-29",
-      "source": "DWS / Deutsche AM website",
-      "url": "https://group.deutsche-am.com/",
-      "quote": "DWS KGaA | Deutsche AM",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "EVT05-W48-F2",
-      "claim": "Xtrackers Nasdaq 100 UCITS ETF 1C product page redirects to etf.deutsche-am.com; target empty, no fund notice readable.",
-      "date": "2026-11-29",
-      "source": "Xtrackers ETF website",
-      "url": "https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
-      "quote": "Redirect URL (from the server's Location header): https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
-      "tier": "T3",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB2-F1",
-      "claim": "SEC EDGAR company index: no IBKR 8-K after 15 Oct 2026; only 10-Q (5 Nov) and Form 4 (3 Nov) since 1 Nov. Duplicates IB-F1.",
-      "date": "2026-11-29",
-      "source": "SEC EDGAR company filing index",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=&dateb=&owner=include&count=40",
-      "quote": "8-K | Documents | Current report, items 2.02 and 9.01",
-      "tier": "T1",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": "confirmed via submissions API (same data)"
-    },
-    {
-      "id": "IB2-F2",
-      "claim": "Most recent IBKR 8-K filed 15 Oct 2026 (Q3 results, Items 2.02/9.01).",
-      "date": "2026-10-15",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=8-K&dateb=&owner=include&count=20",
-      "quote": "Acc-no: 0001381197-26-000154 (34 Act)  Size: 1 MB | 2026-10-15",
-      "tier": "T1",
-      "kind": "background",
-      "in_window": false,
-      "verified": "confirmed via submissions API (accession 0001381197-26-000154, 2026-10-15)"
-    },
-    {
-      "id": "IB2-F3",
-      "claim": "FINRA November 2026 disciplinary report contains no mention of Interactive Brokers.",
-      "date": "2026-11",
-      "source": "FINRA Disciplinary and Other FINRA Actions, Nov 2026",
-      "url": "https://www.finra.org/sites/default/files/2026-11/disciplinary-actions-november-2026.pdf",
-      "quote": "Disciplinary and Other FINRA Actions Reported for November 2026",
-      "tier": "T1",
-      "kind": "null_check",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB2-F4",
-      "claim": "Latest IBKR company releases dated 12-13 Nov 2026 (Anthropic IPO client access); none 14-29 Nov.",
-      "date": "2026-11-13",
-      "source": "StockTitan IBKR feed",
-      "url": "https://www.stocktitan.net/news/IBKR/",
-      "quote": "Interactive Brokers Offers Eligible Clients Access to the Anthropic, PBC Initial Public Offering",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB2-F5",
-      "claim": "Latest IBKR monthly metrics (October 2026) released 2 Nov; November metrics due early December.",
-      "date": "2026-11-02",
-      "source": "StockTitan IBKR feed",
-      "url": "https://www.stocktitan.net/news/IBKR/",
-      "quote": "Interactive Brokers Group Reports Brokerage Metrics and Other Financial Information for October 2026",
-      "tier": "T3",
-      "kind": "background",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB2-F6",
-      "claim": "Schwab issued only routine releases around the window (23 Nov conference notice; 18 Nov Forge Global fee cut).",
-      "date": "2026-11-23",
-      "source": "StockTitan SCHW feed",
-      "url": "https://www.stocktitan.net/news/SCHW/",
-      "quote": "Charles Schwab to Present at Goldman Sachs 2026 Financial Services Conference",
-      "tier": "T3",
-      "kind": "context",
-      "in_window": true,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IB2-F7",
-      "claim": "Robinhood's newest release is October operating data dated 12 Nov 2026; nothing 14-29 Nov on first page.",
-      "date": "2026-11-12",
-      "source": "StockTitan HOOD feed",
-      "url": "https://www.stocktitan.net/news/HOOD/",
-      "quote": "Robinhood Markets, Inc. Reports October 2026 Operating Data",
-      "tier": "T3",
-      "kind": "context",
-      "in_window": false,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IS-F1",
-      "claim": "Invesco Markets plc (SPXP) Investegate feed shows only 'Net Asset Value(s)' RNS 20-26 Nov 2026; no merger, closure, ManCo/depositary or swap-structure notice. Note: feed is ticker SPXP, the issuer umbrella of the SPXS line.",
-      "date": "2026-11-26",
-      "source": "Investegate Invesco Markets plc (SPXP)",
-      "url": "https://www.investegate.co.uk/company/SPXP",
-      "quote": "Net Asset Value(s)",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": true
-    },
-    {
-      "id": "IS-F2",
-      "claim": "Invesco Markets plc RNS 24 Nov 2026: routine NAV of Invesco S&P 500 UCITS ETF Acc (figure is AI-summary, not verbatim).",
-      "date": "2026-11-24",
-      "source": "Investegate / RNS",
-      "url": "https://www.investegate.co.uk/announcement/rns/invesco-markets-plc--spxp/net-asset-value-s-/9891059",
-      "quote": "Net Asset Value(s)",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IS-F3",
-      "claim": "Vanguard Funds plc posted only daily NAV RNS on 23-27 Nov 2026; no AGM circular or structural notice. Duplicates WE-F1.",
-      "date": "2026-11-27",
-      "source": "Investegate VWRA",
-      "url": "https://www.investegate.co.uk/company/VWRA",
-      "quote": "VANGUARD FUNDS PLC (VWRA)",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": true
-    },
-    {
-      "id": "IS-F4",
-      "claim": "Vanguard Funds plc RNS 24 Nov 2026 gives VWRA NAV USD 178.3265 at 23/11/2026 (AI summary text).",
-      "date": "2026-11-24",
-      "source": "Investegate / RNS",
-      "url": "https://www.investegate.co.uk/announcement/rns/vanguard-funds-plc--vwra/net-asset-value-s-/9890073",
-      "quote": "Vanguard FTSE All-World UCITS ETF (ticker VWRA) reported a net asset value (NAV) of USD 178.3265 as at 23/11/2026",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": true,
-      "verified": "not_fetched"
-    },
-    {
-      "id": "IS-F5",
-      "claim": "Xtrackers (IE) plc Investegate page (XNAQ) is empty; Xtrackers does not publish via this feed; XNAS notices unverified.",
-      "date": "2026-11-29",
-      "source": "Investegate XNAQ",
-      "url": "https://www.investegate.co.uk/company/XNAQ",
-      "quote": "XTRACKERS (IE) PUBLIC LIMITED COMPANY (XNAQ)",
-      "tier": "T3",
-      "kind": "null_check",
-      "in_window": false,
-      "verified": "not_fetched"
-    }
-  ],
-  "open_threads": [
-    "Cause of the IBKR share fall on 16-20 Nov 2026 (price move itself not yet sourced); no 8-K through 29 Nov",
-    "Which IBKR entity holds the UAE-resident account and which protection scheme applies (IBIE/ICS EUR 20k vs IBUK/FSCS)",
-    "Result of the S&P France review on 27 Nov and any SocGen/BNP spillover to SPXS swap counterparties",
-    "SPXS swap counterparty list and collateral (needs Invesco Markets plc annual/semi-annual report)",
-    "Issuer notices for XNAS (Deutsche AM notices page 404), CSPX, VUAA, EQQU, CNDX for 21-27 Nov not checked",
-    "Vanguard Funds plc AGM on 10 Dec and Investor Choice results (background)",
-    "Scope and timing of the DWS to Deutsche AM rebrand at fund level for XNAS.L",
-    "Irish Finance Bill 2026 exit tax / deemed disposal changes (indirect, background)",
-    "IBKR November brokerage metrics due about 1-2 Dec (after window)",
-    "Nasdaq-100 annual reconstitution in December (after window)",
-    "LSE venue incident check beyond the status page"
-  ],
-  "verifier_changes": [
-    "No score of +/-2 and no severity of 2+ in the lead result, so no downgrade under the +/-2 or severity rules was needed.",
-    "Spot-checked 6 URLs: EDGAR submissions API (latest filing 10-Q 2026-11-05; 8-K 2026-10-15 accession -154) confirmed; EDGAR full-text search for 21-27 Nov 8-Ks returned value 0, confirmed; Investegate VWRA shows NAV RNS 23-27 Nov, confirmed; CBI press-release listing latest dated 19 Nov with Financial Stability Review, confirmed; Investegate SPXP shows NAV RNS 20-26 Nov, confirmed.",
-    "global_equity confidence lowered medium -> low (unsaturated cap).",
-    "All scores already within |1| (all 0); all confidences set to low.",
-    "Renamed duplicate fact ids by explorer: IB-, WE-, IB2-, IS- prefixes; group fact_ids updated; IS-F1/IS-F3 added as supporting sources.",
-    "Re-tiered Investegate-sourced facts (IS-F1..F5) from T1 to T3 for consistency with the other Investegate facts (aggregator, not issuer site).",
-    "IBKR severity-1 watch kept at 1 but flagged: the ~13% share-fall claim has no cited fact behind it.",
-    "SPXS severity row URL switched to the verified Invesco Markets plc Investegate feed."
-  ]
+ "pillar_id": "EVT05",
+ "week": "2026-W48",
+ "saturated": false,
+ "rounds": 2,
+ "explorers": 9,
+ "group_scores": [
+  {
+   "group": "global_equity",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "No in-window incident was found at the VWRA custodian, issuer or depositary. IBKR has no 8-K for 21-27 Nov (IB-F1 and IB-F2, both re-verified). VWRA's RNS shows only daily NAV notices for 23-27 Nov (WE-F1, re-verified). The CBI took no enforcement action against a ManCo or depositary (WE-F2, WE-F3). Q3 capital was ample (IB-F3). With no severity of 1 or more tied to a confirmed incident, the score stays at the default 0. Confidence is capped at low because the pillar is unsaturated.",
+   "falsifier": "Any of these, dated 21-27 Nov: an IBKR 8-K or regulatory or rating action, a client-asset or outage incident, or a Vanguard Funds plc notice changing the depositary or administrator.",
+   "fact_ids": [
+    "IB-F1",
+    "IB-F2",
+    "IB-F3",
+    "IB-F5",
+    "WE-F1",
+    "WE-F2",
+    "WE-F4",
+    "TR-F1",
+    "TR-F2"
+   ],
+   "n_sources": 4
+  },
+  {
+   "group": "us_large_broad",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "There is no custodian event (IB-F1, IB-F2). On 27 Nov S&P affirmed France at A+ and moved the outlook to negative; it did not downgrade (FR-F1, re-verified). That lowers near-term spillover risk to SocGen and BNP as SPXS swap counterparties. No Invesco Markets plc notice was found (IS-F7). Score stays at 0.",
+   "falsifier": "A SocGen or BNP rating action dated in the window, an Invesco Markets plc RNS changing SPXS swap counterparties or collateral, or a confirmed IBKR incident.",
+   "fact_ids": [
+    "IB-F1",
+    "IB-F2",
+    "FR-F1",
+    "FR-F2",
+    "FR-F4",
+    "IS-F7"
+   ],
+   "n_sources": 4
+  },
+  {
+   "group": "tech_ai_semis",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "No custodian incident affects NVDA or XNAS (IB-F1, IB-F2). The latest Xtrackers notice is dated 17 Nov and does not concern the Nasdaq 100 fund (IS-F4, IS-F5). The DWS-to-Deutsche AM rebrand is branding only, and fund names are unchanged (EVT05-W48-F1, IS-F6). Score stays at 0.",
+   "falsifier": "An XNAS.L notice of a merger or ManCo change, or an IBKR or LSE venue incident affecting access to NVDA or XNAS, dated 21-27 Nov.",
+   "fact_ids": [
+    "IB-F1",
+    "IB-F2",
+    "IS-F4",
+    "IS-F5",
+    "EVT05-W48-F1",
+    "IS-F6"
+   ],
+   "n_sources": 3
+  }
+ ],
+ "severities": [
+  {
+   "target": "Interactive Brokers Group (broker/custodian of all lines)",
+   "severity": 1,
+   "issue": "Watch item. IBKR shares fell about 13% on 16-20 Nov. T3 sources attribute the fall to a market-wide AI/crypto selloff, with a 7.4% rebound on 23 Nov and no company news (TR-F1, TR-F2). There was no 8-K through 29 Nov.",
+   "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "IBKR account entity and investor protection (UAE-resident account)",
+   "severity": 1,
+   "issue": "Watch item, unresolved. The DIFC presence is an IBUK branch (AC-F1), and US securities likely sit with IB LLC under SIPC (AC-F3). The account entity has not been confirmed against the statement. If the account sits with IBIE, the Irish ICS cap of EUR 20,000 applies.",
+   "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch-information.php",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Only daily NAV RNS for 23-27 Nov. No change of depositary or administrator was seen.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "Irish ManCos and depositaries (CBI)",
+   "severity": 0,
+   "issue": "No CBI press release in the window. The November enforcement items do not involve funds.",
+   "url": "https://www.centralbank.ie/news-media/press-releases",
+   "date": "2026-11-19"
+  },
+  {
+   "target": "ACWD.L",
+   "severity": 0,
+   "issue": "No announcements in the window.",
+   "url": "https://www.investegate.co.uk/company/ACWD",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "SPXS.L swap counterparties (SocGen, BNP)",
+   "severity": 0,
+   "issue": "S&P affirmed France at A+ with a negative outlook on 27 Nov, not a downgrade. No bank rating action was seen.",
+   "url": "https://www.aol.com/articles/p-revises-france-outlook-negative-212701000.html",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "XNAS.L (Xtrackers / Deutsche AM)",
+   "severity": 0,
+   "issue": "Rebrand only. The latest notice is dated 16-17 Nov and does not concern the Nasdaq 100 fund.",
+   "url": "https://etf.deutsche-am.com/en-gb/information/etf-documents/notice-to-shareholders/",
+   "date": "2026-11-17"
+  },
+  {
+   "target": "LSE trading venue",
+   "severity": 0,
+   "issue": "No incident evidence was found. The check was limited.",
+   "url": "https://www.londonstockexchange.com/discover/news-and-insights/service-status",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "NVDA (custody)",
+   "severity": 0,
+   "issue": "No custody or issuer event was found.",
+   "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+   "date": "2026-11-29"
+  }
+ ],
+ "facts": [
+  {
+   "id": "IB-F1",
+   "claim": "EDGAR submissions feed for IBKR (CIK 0001381197) shows no filing after the 10-Q of 2026-11-05. The latest filings are 10-Q 11-05, Form 4 11-03 and 8-K 10-15. There is no 8-K in the 21-27 Nov window.",
+   "date": "2026-11-29 (retrieved)",
+   "source": "SEC EDGAR submissions API",
+   "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+   "quote": "2026-11-05 10-Q 0001381197-26-000163 ibkr-20260930.htm",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "IB-F2",
+   "claim": "EDGAR full-text search for 8-Ks mentioning 'Interactive Brokers' filed 2026-11-21 to 2026-11-27 returned zero hits.",
+   "date": "2026-11-29 (retrieved; covers 2026-11-21..27)",
+   "source": "SEC EDGAR full-text search",
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22Interactive%20Brokers%22&dateRange=custom&startdt=2026-11-21&enddt=2026-11-27&forms=8-K",
+   "quote": "\"hits\":{\"total\":{\"value\":0",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "IB-F3",
+   "claim": "Q3 10-Q (background): aggregate excess regulatory capital was $14.6bn. IBIE had $1,913m net capital against a $465m requirement.",
+   "date": "2026-11-05",
+   "source": "IBKR 10-Q Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
+   "quote": "As of September 30, 2026, aggregate excess regulatory capital for all operating subsidiaries was $ 14.6 billion",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IB-F4",
+   "claim": "Q3 10-Q (background): IBIE is supervised by the CBI and IBUK by the FCA.",
+   "date": "2026-11-05",
+   "source": "IBKR 10-Q Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
+   "quote": "IBIE is subject to the Central Bank of Ireland financial resources requirement",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IB-F5",
+   "claim": "Q3 10-Q (background): no material changes to legal or regulatory accruals.",
+   "date": "2026-11-05",
+   "source": "IBKR 10-Q Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
+   "quote": "accruals for potential losses related to legal, regulatory and governmental actions and proceedings matters were not material",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IB-F6",
+   "claim": "Irish ICS caps compensation at EUR 20,000 per investor (background).",
+   "date": "2026-11-29 (retrieved)",
+   "source": "Investor Compensation Company DAC",
+   "url": "https://www.investorcompensation.ie/claimant/compensation-limits.225.html",
+   "quote": "the most that we can pay each investor is €20,000",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "WE-F1",
+   "claim": "Investegate VWRA feed shows only daily 'Net Asset Value(s)' RNS for 23-27 Nov 2026. There is no depositary, administrator or shareholder notice.",
+   "date": "2026-11-27",
+   "source": "Investegate (RNS aggregator)",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "quote": "Net Asset Value(s)",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "WE-F2",
+   "claim": "The CBI press-release listing has nothing dated 20-29 Nov. The latest item is the 19 Nov Financial Stability Review.",
+   "date": "2026-11-19",
+   "source": "Central Bank of Ireland",
+   "url": "https://www.centralbank.ie/news-media/press-releases",
+   "quote": "Risks facing the financial system have increased - Central Bank of Ireland's Financial Stability Review",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "WE-F3",
+   "claim": "The CBI's November enforcement items (17 Nov and 12 Nov) do not involve a fund ManCo or a depositary.",
+   "date": "2026-11-17",
+   "source": "Central Bank of Ireland",
+   "url": "https://www.centralbank.ie/news-media/press-releases",
+   "quote": "Central Bank of Ireland secures criminal conviction for unauthorised debt management services",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "WE-F4",
+   "claim": "The Investegate ACWD page shows no announcements for 15-29 Nov.",
+   "date": "2026-11-27",
+   "source": "Investegate",
+   "url": "https://www.investegate.co.uk/company/ACWD",
+   "quote": "SSGA SPDR ETFs Europe I PLC",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "EVT05-W48-F1",
+   "claim": "group.dws.com redirects to group.deutsche-am.com, titled 'DWS KGaA | Deutsche AM'. The rebrand is branding only and its date is unknown.",
+   "date": "2026-11-29 (retrieved)",
+   "source": "DWS / Deutsche AM website",
+   "url": "https://group.deutsche-am.com/",
+   "quote": "DWS KGaA | Deutsche AM",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "EVT05-W48-F2",
+   "claim": "The XNAS product page redirects to etf.deutsche-am.com. No ManCo or fund change was seen.",
+   "date": "2026-11-29 (retrieved)",
+   "source": "Xtrackers website",
+   "url": "https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
+   "quote": "Redirect URL ... etf.deutsche-am.com",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "TR-F1",
+   "claim": "Trefis attributes IBKR's fall of 27.4% from its 25 Aug high to 20 Nov to market-wide tech/AI concerns. It cites no company-specific cause.",
+   "date": "2026-11-27",
+   "source": "Trefis",
+   "url": "https://www.trefis.com/data/companies/IBKR?from=HOOD-2026-04-22",
+   "quote": "The stock fell amid market-wide concerns over tech and AI stocks, which saw earnings misses and a potential bubble burst.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "TR-F2",
+   "claim": "IBKR rose 7.4% on 23 Nov with no company news, during a broad AI-led rebound.",
+   "date": "2026-11-27",
+   "source": "Trefis",
+   "url": "https://www.trefis.com/data/companies/IBKR?from=HOOD-2026-04-22",
+   "quote": "The stock rose without company news",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "TR-F3",
+   "claim": "On 16 Nov, HOOD fell 7.4% and IBKR fell 4.1% in a crypto selloff.",
+   "date": "2026-11-17",
+   "source": "Trefis",
+   "url": "https://www.trefis.com/stock/hood/articles/625796/why-did-robinhood-stock-fall-another-7/2026-11-17",
+   "quote": "The shares fell as the crypto selloff deepened, adding to a 4.3% drop the session before.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "TR-F4",
+   "claim": "AP, 17 Nov: AI stocks led a broad selloff and bank stocks fell too.",
+   "date": "2026-11-17",
+   "source": "AP via WCAX",
+   "url": "https://www.wcax.com/2026/11/17/another-wipeout-hits-wall-street-nvidia-other-jittery-ai-stocks-swing-lower/?outputType=amp",
+   "quote": "Nvidia and other jittery stocks in the artificial-intelligence industry led widespread losses on Wall Street.",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "TR-F5",
+   "claim": "IBKR October metrics: client equity about $928.6bn (up 19% year on year) and 5.678m accounts (up 34%).",
+   "date": "2026-11-02",
+   "source": "IBKR release via Business Wire/Finviz",
+   "url": "https://finviz.com/news/413393/interactive-brokers-group-reports-brokerage-metrics-and-other-financial-information-for-october-2026-includes-reg-nms-execution-statistics",
+   "quote": "today reported its Electronic Brokerage monthly performance metrics for October",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F1",
+   "claim": "The IBKR DIFC presence is a branch of IBUK. Brokerage and custody are delivered through IBUK.",
+   "date": "undated (retrieved 2026-11-29)",
+   "source": "IBUK DIFC branch page",
+   "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch-information.php",
+   "quote": "IBUK DIFC Branch services clients in and from DIFC by arranging access to brokerage and custody services delivered by or through Interactive Brokers in the UK.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F2",
+   "claim": "The DIFC branch is licensed only for Arranging Deals and Arranging Custody.",
+   "date": "undated (retrieved 2026-11-29)",
+   "source": "IBUK DIFC branch page",
+   "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch-information.php",
+   "quote": "licensed to carry on, in and from the DIFC, the financial services of Arranging Deals in Investments and Arranging Custody as defined under the DFSA Rules",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F3",
+   "claim": "IB LLC is a SIPC member. FSCS covers IBUK products only in limited circumstances.",
+   "date": "undated (retrieved 2026-11-29)",
+   "source": "IBUK DIFC branch page",
+   "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch.php",
+   "quote": "Interactive Brokers LLC is regulated by the US SEC and CFTC and is a member of the SIPC (www.sipc.org) compensation scheme; products are only covered by the UK FSCS in limited circumstances.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F4",
+   "claim": "The IBUK-to-IBIE forced transfer (12 Jan 2026) targeted EEA clients who had not consented. Protection under IBUK was SIPC USD 500k or FSCS GBP 85k.",
+   "date": "2025-12-10",
+   "source": "IBKR FAQ",
+   "url": "https://www.interactivebrokers.com/support/faq/content/faqs-ibuk-account-closure-imminent-1136194318",
+   "quote": "Currently, your eligible assets are protected from loss either under the US Securities Investor Protection Corporation at an amount of up to USD 500,000 (subject to a cash sublimit of USD 250,000) or the UK Financial Services Compensation Scheme at an amount up to £85,000",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F5",
+   "claim": "After a transfer to IBIE, the ICS pays 90% of the loss, capped at EUR 20,000.",
+   "date": "2025-12-10",
+   "source": "IBKR FAQ",
+   "url": "https://www.interactivebrokers.com/support/faq/content/faqs-ibuk-account-closure-imminent-1136194318",
+   "quote": "The ICCL will pay you compensation for 90% of the amount you have lost, up to a maximum of €20,000.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "AC-F6",
+   "claim": "The transfer is framed as a Brexit consequence. UAE and other non-EEA residents are not named.",
+   "date": "2025-12-10",
+   "source": "IBKR FAQ",
+   "url": "https://www.interactivebrokers.com/support/faq/content/faqs-ibuk-account-closure-imminent-1136194318",
+   "quote": "following the exit of the United Kingdom from the European Union, Interactive Brokers transferred the business conducted with IBUK and IBLLC to Interactive Brokers Limited (\"IBIE\")",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FR-F1",
+   "claim": "On 27 Nov 2026, S&P affirmed France at A+/A-1 and revised the outlook to negative. It was not a downgrade.",
+   "date": "2026-11-27",
+   "source": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/p-revises-france-outlook-negative-212701000.html",
+   "quote": "affirmed the country's sovereign rating at \"A+/A-1\"",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "FR-F2",
+   "claim": "S&P expects larger deficits this year and next.",
+   "date": "2026-11-27",
+   "source": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/p-revises-france-outlook-negative-212701000.html",
+   "quote": "said it expected larger fiscal deficits this year and next than previously forecast",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "FR-F3",
+   "claim": "S&P said it could downgrade France if deficits fail to narrow over the next two years.",
+   "date": "2026-11-27",
+   "source": "dpa via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/p-cuts-frances-credit-outlook-224850240.html",
+   "quote": "S&P said it could downgrade France if its budget deficits failed to narrow significantly over the next two years",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FR-F4",
+   "claim": "Xinhua confirms the affirmation at A+ with a negative outlook.",
+   "date": "2026-11-28",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/europe/20261128/f48f54e0f14f48dc906173cd2e0c06bb/c.html",
+   "quote": "affirmed France's long-term sovereign credit rating at \"A+\" but revised its outlook from stable to negative",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FR-F5",
+   "claim": "S&P cited political polarization beyond 2027 as a constraint.",
+   "date": "2026-11-27",
+   "source": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/p-revises-france-outlook-negative-212701000.html",
+   "quote": "Continued political polarization, including beyond the 2027 presidential election",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F1",
+   "claim": "The Vanguard Funds plc AGM circular (6 Nov) convenes the AGM for 10 Dec 2026.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "Notice of the Annual General Meeting of Shareholders to be held at 70 Sir John Rogerson's Quay, Dublin 2, Ireland, on 10 December 2026 at 3.00 pm (Irish time).",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F2",
+   "claim": "The AGM business is routine plus an M&A amendment for liquidity management tools. There is no depositary or ManCo change.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "The proposed updates will incorporate enhanced provisions relating to liquidity management tools for the purposes of effective liquidity risk management.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F3",
+   "claim": "Vanguard Investor Choice proxy-voting programme runs 1 Mar to 30 Jun 2027. It is governance only.",
+   "date": "2026-11-10",
+   "source": "Vanguard Funds plc",
+   "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+   "quote": "The Investor Choice Programme is expected to begin on or around 1 March 2027 (the \"Effective Date\") and end on 30 June 2027.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F4",
+   "claim": "The Xtrackers notice-to-shareholders page has no entry after 17 Nov, and none concerns the Nasdaq 100 fund.",
+   "date": "2026-11-17",
+   "source": "Deutsche AM / Xtrackers",
+   "url": "https://etf.deutsche-am.com/en-gb/information/etf-documents/notice-to-shareholders/",
+   "quote": "16/11/2026 – Xtrackers (IE) plc – Borsa Italiana share class delistings",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F5",
+   "claim": "The 16 Nov Borsa Italiana delisting excludes the Nasdaq 100 ETF, and no share classes are terminated.",
+   "date": "2026-11-16",
+   "source": "Xtrackers (IE) plc",
+   "url": "https://etf.deutsche-am.com/download/asset/63fa2b27-45f4-4acc-8138-6a308c378be5",
+   "quote": "For the avoidance of doubt, the De-listing Share Classes will not be terminated or compulsorily redeemed.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F6",
+   "claim": "The DWS-to-Deutsche AM rebrand is phased from Nov 2026 to Mar 2027. Fund names are unchanged.",
+   "date": "2026-09-09",
+   "source": "Hubbis",
+   "url": "https://hubbis.com/news/dws-to-adopt-deutsche-asset-management-as-global-brand-from-november-2026",
+   "quote": "Fund names will remain unchanged",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "IS-F7",
+   "claim": "No Invesco Markets plc notice was found for the window. The latest found is a Mar 2026 fee notice.",
+   "date": "2026-03-27",
+   "source": "Stockopedia RNS mirror",
+   "url": "https://www.stockopedia.com/share-prices/euronext-nv-EPA:ENX/news/reg-invesco-markets-plc-notice-to-shareholders-urn:newsml:reuters.com:20260327:nRSa5064Ya",
+   "quote": "Invesco Markets plc - Notice to Shareholders",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "VN-F1",
+   "claim": "Nasdaq Trading Services had an email-system issue with no trading halts (background, US venue).",
+   "date": "2026-11-12",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/nasdaq-trading-services-email-system-issues/",
+   "quote": "No trading halts, client impacts or bouts of market volatility have been tied to the email problems as of November 12, 2026.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  }
+ ],
+ "open_threads": [
+  "Confirm the IBKR legal entity on the account statement (IBUK, IB LLC or IBIE) and which protection scheme applies",
+  "No T1 or T2 explanation for the IBKR share fall on 16-20 Nov; check FINRA, FCA and CBI actions and rating actions",
+  "SocGen and BNP rating actions after the France outlook change; the SPXS swap counterparty list is still unnamed",
+  "Issuer RNS for SPXS, CSPX, VUAA, EQQU and CNDX for 21-27 Nov not checked",
+  "LSE venue incident check was limited",
+  "Vanguard Funds plc AGM on 10 Dec (background)",
+  "IBKR November metrics due about 1-2 Dec; Nasdaq-100 reconstitution in December (after the window)"
+ ],
+ "verifier_changes": [
+  "No group score of +/-2 and no severity of 2 or more were submitted, so no downgrade was needed. All scores stay at 0.",
+  "global_equity confidence lowered from medium to low because the pillar is unsaturated (cap).",
+  "Spot-checked 5 cited URLs, all confirmed: the EDGAR submissions feed (latest filing is the 10-Q of 2026-11-05; no 8-K after 10-15), the EDGAR full-text search (0 hits for 21-27 Nov), the Investegate VWRA feed (NAV RNS on 23, 24, 25, 26 and 27 Nov), Reuters/AOL for France (the 'A+/A-1' quote is present) and Trefis IBKR ('The stock rose without company news' is present).",
+  "Renamed duplicate fact ids (F1-F7 were reused across explorers) to unique prefixes IB, WE, TR, AC, FR, IS and VN, and remapped group fact_ids.",
+  "Updated rationales and severity issues with round-2 findings: S&P affirmed France rather than downgrading it, Trefis attributes the IBKR fall to the broad market, the DIFC presence is an IBUK branch, and the XNAS notices are clean.",
+  "Dates that are retrieval dates (2026-11-29) are labelled as such and are not counted as in-window publication dates."
+ ]
 }

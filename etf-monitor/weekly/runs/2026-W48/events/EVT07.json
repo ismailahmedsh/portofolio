@@ -1,91 +1,70 @@
 {
  "pillar_id": "EVT07",
  "week": "2026-W48",
- "summary": "No sanctions, capital-control or market-access event touched a held or shortlisted line in 21-27 Nov. OFAC/OFSI/BIS actions hit only unlisted entities; EU 22nd package proposed only; MOFCOM rolled suspensions to Jan 2027 without retaliating. Open: IBKR permission for SPXS.L/XNAS.L, January 2027 US-China cliffs, UAE FATF/CBUAE status.",
+ "summary": "No sanctions, capital-control or market-access event restricted any held or shortlisted line in 21-27 Nov. BIS Entity-Listed Megaspeed and affiliates incl. Alibaba's Singapore unit (eff. 23 Nov); MOFCOM rolled the No. 46 suspension to 27 Jan 2027 with no countermeasure. All scores 0, max severity 1.",
  "events": [
-  {
-   "target": "IBKR access for UAE-resident to LSE UCITS ETFs (VWRA.L, SPXS.L, XNAS.L)",
-   "severity": 1,
-   "issue": "SPXS (conid 79000331) and XNAS (conid 555673102) found on LSEETF; account already holds 1 VWRA on LSEETF so LSE/KID gate passed for VWRA. Account-level permission/KID for SPXS and XNAS still not confirmed (no what-if preview run). Gate open for SPXS.L/XNAS.L.",
-   "url": "ibkr-connector://search_contracts?query=SPXS",
-   "date": "2026-11-29"
-  },
-  {
-   "target": "CBUAE capital controls / AED peg",
-   "severity": 1,
-   "issue": "Watch, MAC05 ON; peg deviation 0.0001 is noise; CBUAE page 403, unverified.",
-   "url": "https://www.centralbank.ae/en/news-and-publications/",
-   "date": "2026-11-29"
-  },
-  {
-   "target": "UAE FATF / AML status",
-   "severity": 1,
-   "issue": "Watch; post-Oct 2026 plenary status unverified (FATF pages 403).",
-   "url": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html",
-   "date": "2026-11-29"
-  },
-  {
-   "target": "NVDA",
-   "severity": 1,
-   "issue": "Watch: Huang reinstated 23 Nov after US government input; independent investigation continues; Q4 guide excludes China DC. Access unchanged.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-   "date": "2026-11-23"
-  },
   {
    "target": "ndx100",
    "severity": 1,
-   "issue": "Watch: MOFCOM 17 Nov countermeasure warning over BIS remote-access IFR not acted on as of 27 Nov; BIS added 7 MY/SG/TH chip-diversion entities 23/25 Nov.",
-   "url": "https://www.federalregister.gov/api/v1/documents/2026-23999.json?fields[]=abstract&fields[]=effective_on&fields[]=dates&fields[]=action",
+   "issue": "BIS Entity List adds Megaspeed (NVIDIA customer) and 6 affiliates in MY/SG/TH, presumption of denial",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
    "date": "2026-11-25"
-  },
-  {
-   "target": "US-China January 2027 cliffs (10 Jan No.58 / affiliates stay; 27 Jan No.46)",
-   "severity": 1,
-   "issue": "Watch: MOFCOM extended No.46 suspension only two months (No.59); KL extension talks ongoing with no date.",
-   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html",
-   "date": "2026-11-24"
   },
   {
    "target": "world",
    "severity": 1,
-   "issue": "EU 22nd Russia package proposed 23 Nov, not adopted; ~60 Russian banks and unnamed third-country evaders; watch annex.",
+   "issue": "Alibaba Singapore subsidiary Apex Entity-Listed; parent tradability unaffected",
+   "url": "https://www.investing.com/news/stock-market-news/factboxwhat-we-know-about-megaspeed-the-nvidia-customer-blacklisted-by-us-5047829",
+   "date": "2026-11-24"
+  },
+  {
+   "target": "ndx100",
+   "severity": 1,
+   "issue": "MOFCOM No. 59: No. 46 suspension rolled only to 27 Jan 2027; January cliffs live",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html",
+   "date": "2026-11-24"
+  },
+  {
+   "target": "NVDA",
+   "severity": 1,
+   "issue": "CEO reinstated; investigation continues; customer Megaspeed listed",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "date": "2026-11-23"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "EU 22nd Russia package proposed, not adopted",
    "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=STATEMENT/26/2563&language=en",
    "date": "2026-11-23"
   },
   {
-   "target": "world/sp500/ndx100 constituents (OFAC 18-23 Nov)",
+   "target": "SPXS.L",
+   "severity": 1,
+   "issue": "IBKR permission unconfirmed (resolves on LSEETF conid 79000331; VWRA already held)",
+   "url": "ibkr-connector://search_contracts?query=SPXS",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 1,
+   "issue": "IBKR permission unconfirmed (LSEETF conid 555673102)",
+   "url": "ibkr-connector://search_contracts?query=XNAS",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "world",
    "severity": 0,
-   "issue": "No listed constituent designated; restricted look-through ~0%.",
-   "url": "https://ofac.treasury.gov/recent-actions",
+   "issue": "OFAC 18-23 Nov actions name no listed constituent",
+   "url": "https://ofac.treasury.gov/recent-actions/20261123",
    "date": "2026-11-23"
   },
   {
-   "target": "UK OFSI",
+   "target": "VWRA.L",
    "severity": 0,
-   "issue": "Only Yemen humanitarian GL and FAQ update.",
-   "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611404204",
-   "date": "2026-11-24"
-  },
-  {
-   "target": "US venues",
-   "severity": 0,
-   "issue": "Scheduled Thanksgiving closure 26 Nov / early close 27 Nov; no incident.",
-   "url": "https://www.nyse.com/markets/hours-calendars",
-   "date": "2026-11-26"
-  },
-  {
-   "target": "VWRA.L, VUAA.L, CSPX.L, CNDX.L, SPXS.L, EQQU.L issuer notices",
-   "severity": 0,
-   "issue": "Investegate RNS (T3) shows NAV-only notices 23-27 Nov; no closure/merger/benchmark change. XNAS.L issuer not checked.",
-   "url": "https://www.investegate.co.uk/company/VWRA",
-   "date": "2026-11-27"
-  },
-  {
-   "target": "Ireland Finance (No.2) Bill 2026",
-   "severity": 0,
-   "issue": "Passed Dail 25 Nov, not enacted; s.739DA and 35% rate affect Irish-resident investors only, no fund-level change for non-Irish holders.",
-   "url": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
-   "date": "2026-11-25"
+   "issue": "CBUAE routine operations; no capital controls; peg intact",
+   "url": "https://centralbank.ae/media/31vjdrtx/m-bills-tender-announcement-23-nov-2026.pdf",
+   "date": "2026-11-23"
   }
  ]
 }

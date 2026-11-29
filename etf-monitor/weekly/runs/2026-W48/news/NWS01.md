@@ -1,28 +1,17 @@
-# NWS01 Global macro and central banks — 2026-W48 (Nov 21-27), verified
+# NWS01: Global macro and central banks, 2026-W48 (Nov 21-27)
 
-Status: unsaturated after 2 rounds and 12 explorers. All scores are capped at |1| with low confidence.
+Status: unsaturated (2 rounds, 12 explorers). Every score is capped at |1| with low confidence.
 
-## Scores
-- **govt_bonds -1 (low).** US data ran hot: core PCE 3.3% y/y, headline 3.8%, Q3 GDP 4.3%, claims 189k. FedWatch priced a December hike at 97% to about 100%. Yields barely moved: the 10y went from 4.92 to 4.94, with a 4.85 low. No 50bp hike is priced. The pack's IEF -5.69% vs world is the VT rebound (IEF +0.01%), not a bond selloff.
-- **All other groups 0 (low):** global_equity, us_large_broad, developed_ex_us, em_broad, gold_precious.
-  - Europe: energy-led disinflation, but the ECB reads hawkish.
-  - Japan: Tamura was hawkish, but JGB yields fell and USDJPY held near 159.5.
-  - EM: the Taiwan and Korea rebounds are T3-sourced and foreigners still sold. The Bank of Korea hiked.
-  - Gold: hit a 15-month low, then rebounded.
+**Scores**
+- govt_bonds 0 (low; was -1, set to 0 by cross-pillar synthesis because NWS02 owns and scores the US inflation/Fed-hike event). US data came in hot: core PCE was 3.3% y/y, with 0.3% m/m twice, and headline was 3.8%. Q3 GDP was 4.3% and claims were 189k. A December hike is priced at 97-100% (CNBC/FedWatch). Duration risk skews toward more hikes, but the 10y moved only from 4.92 to 4.94. The pack's IEF -5.69% vs world is a VT-rebound artefact.
+- 0 for global_equity, us_large_broad, developed_ex_us, em_broad and gold_precious.
+  - Europe: disinflation (France HICP 3.2%, Spain 4.1%) against a hawkish ECB account.
+  - Japan: Tamura is hawkish and Tokyo core CPI is 2.9%, but JGB yields fell.
+  - EM: the gain is a TAIEX rebound sourced only to T3.
+  - Gold: no in-window T2 source.
 
-## Severities
-All are 1 (watch items): NVDA governance and S&P CreditWatch, the Fed's December path, AI-linked credit, Taiwan/Korea tech flows, the BoJ, and the ECB. The pack-integrity note and CBUAE are 0.
+**Severities.** None reached 2. Six items are at 1: NVDA CreditWatch, the Fed December path, AI-credit CDS, Taiwan tech, the BoJ December meeting and the ECB path. Two are info only.
 
-## Verifier
-- No score was at ±2 and no severity at 2 or more, so no downgrades were needed.
-- I checked 4 URLs and confirmed the date and quote on each: BEA PCE, DOL claims, CNBC FedWatch and the Treasury par curve.
-- I lowered global_equity confidence from medium to low.
-- I applied the Nov 21-27 window. Items dated Nov 28-29 are flagged out of window.
+**Verifier.** There was nothing at +/-2 or severity 2+ to test. I spot-checked 5 URLs (BEA, DOL, Treasury, and CNBC on Nov 25 and Nov 27): all are dated in the window and contain the quotes verbatim, and none gives a 50bp split. I moved the window back to Nov 21-27 and lowered global_equity's confidence to low.
 
-## Open threads
-- Ueda on Nov 30
-- euro-area flash HICP
-- November payrolls
-- the FedWatch 50bp split
-- WGC October central-bank data
-- the Q3 PCE price inconsistency
+**Open threads.** Ueda's Nov 30 speech, euro-area HICP, payrolls, the FedWatch 50bp split, Korea and the dollar, gold drivers, UK/ECB pricing, and Nvidia's testimony.

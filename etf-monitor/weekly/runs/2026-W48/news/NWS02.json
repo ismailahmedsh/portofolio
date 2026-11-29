@@ -9,46 +9,51 @@
    "group": "govt_bonds",
    "score": 0,
    "confidence": "low",
-   "rationale": "Core PCE 3.3% y/y, 0.1pp above forecast (BEA T1, verified; CNBC T2, verified), strong GDP/claims: 25bp December hike fully priced. Offsets: 2027 third-hike odds cut to ~1-in-3 (CNBC verified), UMich 1y expectations 4.7% to 3.7%, solid 2/5/7y auctions (dealers 8-10%), 10y roughly flat over the window (4.92 to 4.94). Hawkish but priced; net 0. Pack IEF -5.69% is IEF relative to VT (+0.01% own vs VT +5.70%), not a bond selloff. Verifier capped confidence at low (pillar unsaturated).",
-   "falsifier": "-1: 50bp December hike priced or signalled, or 10y back above 5.1% on weak auctions/inflation. +1: one-and-done or pause signal on 9 Dec, or flight to quality from deeper credit/equity stress.",
+   "rationale": "October core PCE 3.3% y/y and Q3 GDP 4.3% keep a 25bp December hike priced (BEA T1 verified; CNBC T2 pricing quote could not be fetched, 403). Offsets: UMich 1y expectations fell 4.7% to 3.7% (verified), 2/5/7y auctions cleared at 4.700/4.719/4.708 with bid-to-cover 2.65/2.37/2.43 (TreasuryDirect verified), and the 10y par yield moved only 4.92 to 4.94 over the window (Treasury verified; H.15 shows 4.85 on 25 Nov). Hawkish policy is priced and offset: net 0. IEF's own week was +0.01%; its -5.69% pack print is relative to VT (+5.70%), not a data error.",
+   "falsifier": "-1: a 50bp December hike gets priced or signalled, or the 10y returns above 5.1% on weak auctions or inflation data. +1: a one-and-done or pause signal on 9 Dec, or credit/equity stress deepens into a flight to quality.",
    "fact_ids": [
+    "R1T1-F2",
     "R1T1-F4",
     "R1T1-F5",
     "R1T1-F6",
     "R1T1-F7",
+    "R1T1-F8",
     "R1T3-F1",
     "R1T3-F4",
     "R1T3-F6",
     "R1T3-F8",
     "R1T3-F13",
     "R1T3-F14",
-    "R2-RT-F6",
-    "R2-BUG-F1"
+    "R2R-F3",
+    "R2YB-F4"
    ],
-   "n_sources": 7
+   "n_sources": 6
   },
   {
    "group": "credit_bonds",
    "score": 0,
    "confidence": "low",
-   "rationale": "HY OAS 3.77% and CCC OAS 14.17% kept widening in the window (FRED verified: HY 3.52 on 19 Nov to 3.77 on 25-26 Nov, +54bp from 13 Nov 3.23); IG only ~+5bp and IG all-in yield -10bp. LQD own week +0.30% (pack -5.40% is relative to VT). All evidence is ICE/FRED price data; no non-price catalyst, default or BDC-gate source. Score 0 with negative lean for HY/CCC lines.",
-   "falsifier": "-1: dated default-rate rise, BDC/private-credit gates or bank-funding stress confirmed by two independent in-window sources, or HY OAS > 4% with IG following. Lean back to neutral: HY OAS < 3.4%.",
+   "rationale": "HY OAS 3.77% and CCC OAS 14.17% kept widening after the 20 Nov gap (ICE/FRED; verifier could not re-fetch FRED, so unconfirmed this pass), MAC02 credit-stress flag ON. IG OAS only +5bp and IG yields fell ~10bp; LQD own week +0.30% (verified), and its -5.40% pack print is relative to VT, not a data error. No non-price catalyst, default or BDC-gate source found (EDGAR proration search returned zero). Score 0 with negative lean for HY/CCC lines.",
+   "falsifier": "-1: a dated default-rate rise, BDC/private-credit gates, non-accrual jumps or bank-funding stress confirmed by two independent in-window sources, or HY OAS above 4% with IG following. Lean back to neutral: HY OAS below 3.4%.",
    "fact_ids": [
     "R1T2-F1",
     "R1T2-F2",
     "R1T2-F3",
     "R1T2-F4",
     "R1T2-F6",
-    "R2-BUG-F2"
+    "R2C-F1",
+    "R2C-F2",
+    "R2C-F3",
+    "R2YB-F1"
    ],
-   "n_sources": 2
+   "n_sources": 3
   },
   {
    "group": "us_large_broad",
    "score": 0,
    "confidence": "low",
-   "rationale": "Strong growth data (GDP 4.3%, profits +$206bn, durables ex-transport +0.5%, claims 189k) against a Fed hiking into strength with 10y ~4.85-4.94%. S&P 500 +3.9% rebound after -8.6% is a price move that CNBC notes often fails. Net 0.",
-   "falsifier": "-1: more hawkish FOMC than priced, credit widening spreading to earnings/defaults, or hyperscaler capex cut. +1: profit beats with falling yields and HY tightening.",
+   "rationale": "Strong growth data (GDP 4.3%, profits +$206bn, core durables +0.5%, claims 189k) against a Fed hiking into strength with the 10y near 4.85-4.94%. The S&P 500 rebound of ~+3.9% after -8.6% is a price move and CNBC notes such bounces often fail. Net 0.",
+   "falsifier": "-1: a more hawkish FOMC than priced, credit widening spreading to an earnings or default catalyst, or a hyperscaler capex cut. +1: a profit beat with yields falling and HY tightening.",
    "fact_ids": [
     "R1T3-F4",
     "R1T3-F5",
@@ -65,13 +70,16 @@
    "group": "tech_ai_semis",
    "score": 0,
    "confidence": "low",
-   "rationale": "Huang reinstated 23 Nov (NVIDIA T1, verified; CNBC T2) removes a governance tail, but investigations stay open with no findings, the BIS remote-access rule (background, 19 Nov) is unquantified, and the rebound has priced much of the relief. On the rates lens, real yields eased but a hike is fully priced. 0 with positive lean; scored elsewhere to avoid double-counting.",
-   "falsifier": "+1: investigation closes cleanly or 1 Dec UBS appearance reaffirms guidance with small BIS impact. -1: adverse findings, DOJ/BIS action, revenue-guidance cut, or real yields > 2.9% after FOMC.",
+   "rationale": "Nvidia reinstated Huang on 23 Nov (Nvidia T1, verified) and added export-control oversight, removing a governance tail; but the independent and government investigations remain open and the BIS remote-access rule (effective 19 Nov, background) is unquantified. The rebound has largely priced the relief; on this pillar's rates lens real yields eased but a hike is priced. 0 with positive lean, avoiding double count with equity/event pillars.",
+   "falsifier": "+1: investigation closes cleanly or guidance is reaffirmed at the 1 Dec UBS event with small BIS impact. -1: adverse findings or DOJ/BIS action, a revenue-guide cut from the BIS rule, or real yields back above 2.9% after the FOMC.",
    "fact_ids": [
     "R1T5-F1",
     "R1T5-F2",
+    "R1T5-F3",
     "R1T5-F4",
-    "R2-NV-F4",
+    "R2N-F1",
+    "R2N-F3",
+    "R2N-F9",
     "R1T3-F10"
    ],
    "n_sources": 3
@@ -80,15 +88,12 @@
    "group": "utilities_realestate",
    "score": 0,
    "confidence": "low",
-   "rationale": "XLU own week +2.44%; the pack's -3.26% is relative to VT (+5.70%), so no unexplained drop. R2 found T3 trade-press context (Utility Dive, single source family): Vistra says load queues overstated and ERCOT prices falling (negative), versus TVA $1.7B data-center tariff deal and Microsoft data-center grid filings (positive). Mixed, one source family, no T1/T2; lower yields mildly supportive. 0.",
-   "falsifier": "-1: dated hyperscaler data-center/PPA cancellation, adverse large-load tariff ruling or capex cuts from two independent sources. +1: yields keep falling with confirmed new power-demand contracts.",
+   "rationale": "No in-window source on a utilities or AI power-demand catalyst. XLU's own week was +2.44% (no price-base bug); its -3.26% pack print is relative to VT +5.70%. Lower nominal and real yields are mildly supportive, but price and rate moves alone do not set a score. Fewer than 2 valid dated catalyst sources: 0, low.",
+   "falsifier": "-1: a dated data-center or PPA cancellation, a large-load tariff ruling, or capex cuts reported by two sources. +1: yields keep falling with confirmed new power-demand contracts.",
    "fact_ids": [
-    "R2-UT-F1",
-    "R2-UT-F2",
-    "R2-UT-F3",
-    "R2-UT-F4",
-    "R2-BUG-F6",
-    "R1T3-F12"
+    "R1T3-F12",
+    "R1T3-F10",
+    "R2YB-F6"
    ],
    "n_sources": 1
   },
@@ -96,68 +101,69 @@
    "group": "gold_precious",
    "score": 0,
    "confidence": "low",
-   "rationale": "WGC 23 Nov weekly: gold -8.9% and NA ETF outflows -12t in the week to 20 Nov were de-leveraging, not rates. In the window real yields fell (DFII10 2.77 to 2.73) and GLD rose +3.57% own. Against: real yields still high, hike fully priced, WGC flags a USD base as a headwind. Net 0.",
-   "falsifier": "-1: WGC 30 Nov weekly shows broadening outflows and a clean break of $3,500, or real yields > 2.975% after FOMC. +1: sustained ETF inflows plus rising central-bank buying and a softer dollar.",
+   "rationale": "WGC 23 Nov weekly (verified) confirms gold -8.9% and North America ETF outflows of -12t, attributed to de-leveraging, not rates; yields fell 5-20bp and real yields eased to 2.73% by 25 Nov. GLD own week +3.57%. Central-bank bid intact (background). Against that: real yields still high, December hike priced, WGC flags a USD base. Net 0.",
+   "falsifier": "-1: WGC 30 Nov weekly shows outflows broadening with a clean break of $3,500, or real yields above 2.975% after the FOMC. +1: sustained ETF inflows plus confirmed central-bank buying and a softer dollar.",
    "fact_ids": [
     "R1T6-F1",
     "R1T6-F2",
     "R1T6-F4",
     "R1T6-F6",
+    "R1T6-F7",
     "R1T6-F8",
+    "R1T6-F11",
     "R1T3-F10",
-    "R1T3-F11",
-    "R2-BUG-F7"
+    "R2YB-F5"
    ],
    "n_sources": 4
   }
  ],
  "severities": [
   {
-   "target": "Pack data: IEF 1-week return (govt_bonds proxy)",
+   "target": "Pack data: IEF 1-week figure (govt_bonds proxy)",
    "severity": 0,
-   "issue": "Verifier: no data error. Pack -5.69% is IEF relative to VT (+0.01% own minus VT +5.70%), bases on 2026-11-20 (R2 recompute). The R1 stale-base hypothesis is withdrawn. The z of -2.55 reflects the world rebound, not a bond move.",
-   "url": "https://finance.yahoo.com/quote/IEF/history/",
+   "issue": "Withdrawn by verifier. -5.69% is IEF own return (+0.01%) minus VT (+5.70%), not a stale-base bug. The 91.66/97.19 match was coincidental. No data error; the z of -2.55 reflects the equity rebound.",
+   "url": "https://finance.yahoo.com/quote/VT/history/",
    "date": "2026-11-27"
   },
   {
-   "target": "Pack data: LQD 1-week return (credit_bonds proxy)",
+   "target": "Pack data: LQD 1-week figure (credit_bonds proxy)",
    "severity": 0,
-   "issue": "Verifier: no data error. Pack -5.40% is LQD +0.30% own minus VT +5.70%. Consistent with ICE IG yields falling ~10bp.",
+   "issue": "Withdrawn by verifier. LQD own week +0.30% (103.69 to 104.00) minus VT +5.70% = -5.40%. Consistent with ICE IG data; no data error.",
    "url": "https://finance.yahoo.com/quote/LQD/history/",
    "date": "2026-11-27"
   },
   {
    "target": "US HY / CCC credit",
    "severity": 1,
-   "issue": "HY OAS 3.77% and CCC OAS 14.17%, widening after the 20 Nov gap (FRED verified). MAC02 ON. Catalyst unidentified. Watch.",
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-10-25&coed=2026-11-28",
+   "issue": "HY OAS 3.77% and CCC OAS 14.17%, still widening after the 20 Nov gap. MAC02 ON. Catalyst unidentified. Watch.",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2026-10-25&coed=2026-11-28",
    "date": "2026-11-26"
   },
   {
    "target": "US Treasury duration / December FOMC",
    "severity": 1,
-   "issue": "25bp hike on 8-9 Dec fully priced after core PCE 3.3% y/y (CNBC verified; article does not mention 50bp). Watch dots/guidance and any 50bp pricing.",
-   "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+   "issue": "25bp hike on 8-9 Dec priced after core PCE 3.3% y/y (BEA verified). Watch dots, guidance and any 50bp pricing.",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
    "date": "2026-11-25"
   },
   {
    "target": "NVDA (held)",
    "severity": 1,
-   "issue": "CEO reinstated; independent and government investigations continue with no findings (verified). Watch.",
+   "issue": "CEO reinstated, but independent and government investigations continue with no findings. New export-control committee and CCO search. Watch.",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
    "date": "2026-11-23"
   },
   {
    "target": "JGB super-long / BoJ path",
    "severity": 1,
-   "issue": "40y bid-to-cover 2.63 vs 3.10 in September; Tamura calls for reaching ~2% neutral soon. Watch December MPM.",
+   "issue": "40y bid-to-cover 2.63 vs 3.10 in September; Tamura called for reaching ~2% neutral soon. Watch December MPM spillover to global term premium.",
    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261125.htm",
    "date": "2026-11-25"
   },
   {
    "target": "gold_precious / GLD",
    "severity": 1,
-   "issue": "NA ETF outflows -12t and gold -8.9% in week to 20 Nov on de-leveraging; WGC calls outflows modest. Watch.",
+   "issue": "North America ETF outflows -12t and gold -8.9% in week to 20 Nov on de-leveraging; WGC calls outflows modest. Watch.",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
    "date": "2026-11-23"
   }
@@ -165,35 +171,35 @@
  "facts": [
   {
    "id": "R1T1-F1",
-   "claim": "IEF NAV $91.6252 on 27 Nov 2026 (-0.44% d/d); close 91.66; duration 6.79y, YTM 4.80%.",
+   "claim": "IEF closed $91.66 on 27 Nov 2026; NAV $91.6252, -0.44% on the day; eff. duration 6.79y, YTM 4.80%.",
    "date": "2026-11-27",
-   "source": "iShares IEF page",
+   "source": "iShares IEF product page",
    "url": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf",
-   "quote": "NAV as of Nov 27, 2026 $91.6252",
+   "quote": "NAV as of Nov 27, 2026 $91.6252 ... 1 Day NAV Change as of Nov 27, 2026 $-0.40(-0.44%)",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T1-F2",
-   "claim": "IEF closes 91.65 (20 Nov) to 91.66 (27 Nov): own 1w return about +0.01%.",
+   "claim": "IEF daily closes 20 Nov 91.65 to 27 Nov 91.66: own 1-week price return about +0.01%; no distribution in window.",
    "date": "2026-11-27",
-   "source": "Yahoo Finance chart API",
+   "source": "Yahoo Finance chart API (IEF)",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1794614400&period2=1796256000&interval=1d&events=div",
-   "quote": "2026-11-20 close 91.65; 2026-11-27 close 91.66",
+   "quote": "2026-11-20 close 91.6500015258789; 2026-11-27 close 91.66000366210938",
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T1-F3",
-   "claim": "[SUPERSEDED by R2-BUG-F1] R1 hypothesis that pack IEF -5.69% used a 21 Nov 2025 base (97.19). R2 showed the pack figure is IEF minus VT (+0.01 - 5.70), not a stale base.",
+   "claim": "[REFUTED by verifier] Lead claimed the pack IEF -5.69% used a stale 21 Nov 2025 base (97.19). The match was coincidental: the pack figure is IEF own return (+0.01%) minus VT (+5.70%).",
    "date": "2025-11-21",
-   "source": "Yahoo Finance chart API 2025",
+   "source": "Yahoo Finance chart API (IEF), 2025 series",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1763337600&period2=1764460800&interval=1d",
-   "quote": "2025-11-21 close 97.19",
+   "quote": "2025-11-21 close 97.19000244140625",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
@@ -201,151 +207,151 @@
   },
   {
    "id": "R1T1-F4",
-   "claim": "Treasury par curve: 10y 4.92 (20 Nov) to 4.94 (27 Nov); 2y 4.63 to 4.69.",
+   "claim": "Treasury par curve: 10y 4.92% (20 Nov) to 4.94% (27 Nov); 2y 4.63% to 4.69%. Big rally came on 20 Nov, before the window.",
    "date": "2026-11-27",
-   "source": "US Treasury par yield curve",
+   "source": "US Treasury Daily Par Yield Curve Rates",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
    "quote": "11/27/2026 | 4.69 | 4.74 | 4.82 | 4.94 | 5.33",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F5",
-   "claim": "2y auction 23 Nov: high yield 4.700%, btc 2.65, dealers ~10%.",
-   "date": "2026-11-23",
-   "source": "Treasury auction results",
-   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261123_3.pdf",
-   "quote": "Bid-to-Cover Ratio ... = 2.65",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F6",
-   "claim": "5y auction 24 Nov: high yield 4.719%, btc 2.37, dealers ~9%.",
-   "date": "2026-11-24",
-   "source": "Treasury auction results",
-   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261124_3.pdf",
-   "quote": "Bid-to-Cover Ratio ... = 2.37",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F7",
-   "claim": "7y auction 25 Nov: high yield 4.708%, btc 2.43, dealers ~8.5%; WI tail unverified.",
-   "date": "2026-11-25",
-   "source": "Treasury auction results",
-   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261125_3.pdf",
-   "quote": "Bid-to-Cover Ratio ... = 2.43",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F8",
-   "claim": "TreasuryDirect API confirms 2y/5y/7y high yields 4.700/4.719/4.708.",
-   "date": "2026-11-25",
-   "source": "TreasuryDirect API",
-   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&days=14",
-   "quote": "'highYield': '4.708', 'bidToCoverRatio': '2.43'",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F9",
-   "claim": "Background: Waller said a 50bp December hike should be considered.",
-   "date": "2026-11-10",
-   "source": "Fed Board speech, Waller",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-   "quote": "a 50 basis point hike ... should be considered at the December meeting",
-   "tier": "T1",
-   "kind": "opinion",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F10",
-   "claim": "Background: Cook skeptical one 25bp September hike is enough.",
-   "date": "2026-11-20",
-   "source": "Fed Board speech, Cook",
-   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "quote": "I am skeptical that September's single 1/4 point rate increase will be enough",
-   "tier": "T1",
-   "kind": "opinion",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R1T1-F11",
-   "claim": "Only Board speech in window: Bowman 25 Nov on supervision.",
-   "date": "2026-11-25",
-   "source": "Fed Board speeches index",
-   "url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
-   "quote": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R1T2-F1",
-   "claim": "HY OAS 3.52 (19 Nov), 3.76 (20), 3.63 (23), 3.72 (24), 3.77 (25-26 Nov); +54bp from 13 Nov 3.23 (verifier: R1 said 3.20).",
-   "date": "2026-11-26",
-   "source": "FRED ICE BofA BAMLH0A0HYM2",
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-10-25&coed=2026-11-28",
-   "quote": "2026-11-25,3.77",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
    "verified": true
   },
   {
-   "id": "R1T2-F2",
-   "claim": "CCC OAS 13.61 (19 Nov) to 14.17 (25-26 Nov).",
+   "id": "R1T1-F5",
+   "claim": "2y note auction 23 Nov: $69bn, high yield 4.700%, bid-to-cover 2.65, dealers ~10%.",
+   "date": "2026-11-23",
+   "source": "Treasury auction results (2-Year)",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261123_3.pdf",
+   "quote": "Bid-to-Cover Ratio: $182,770,733,600/$69,000,146,300 = 2.65",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R1T1-F6",
+   "claim": "5y note auction 24 Nov: $70bn, high yield 4.719%, bid-to-cover 2.37, dealers ~9%.",
+   "date": "2026-11-24",
+   "source": "Treasury auction results (5-Year)",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261124_3.pdf",
+   "quote": "Bid-to-Cover Ratio: $165,594,763,200/$70,000,038,200 = 2.37",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R1T1-F7",
+   "claim": "7y note auction 25 Nov: $44bn, high yield 4.708%, bid-to-cover 2.43, dealers ~8.5%. Tails vs when-issued unverified.",
+   "date": "2026-11-25",
+   "source": "Treasury auction results (7-Year)",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261125_3.pdf",
+   "quote": "Bid-to-Cover Ratio: $106,923,349,000/$44,000,060,900 = 2.43",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R1T1-F8",
+   "claim": "TreasuryDirect API confirms high yields 2y 4.700 / 5y 4.719 / 7y 4.708 and bid-to-cover 2.65/2.37/2.43.",
+   "date": "2026-11-25",
+   "source": "TreasuryDirect securities auctioned API",
+   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&days=14",
+   "quote": "'securityTerm': '7-Year' ... 'highYield': '4.708', 'bidToCoverRatio': '2.43'",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "R1T1-F9",
+   "claim": "Background: Waller leaned to a 25bp December hike and said 50bp should be considered.",
+   "date": "2026-11-10",
+   "source": "Federal Reserve Board speech, Waller",
+   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+   "quote": "I believe a 50 basis point hike in the policy rate should be considered at the December meeting.",
+   "tier": "T1",
+   "kind": "opinion",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R1T1-F10",
+   "claim": "Background: Cook doubts a single September hike is enough.",
+   "date": "2026-11-20",
+   "source": "Federal Reserve Board speech, Cook",
+   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+   "quote": "I am skeptical that September's single 1/4 point rate increase will be enough to change the path of inflation.",
+   "tier": "T1",
+   "kind": "opinion",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R1T1-F11",
+   "claim": "Only Board speech in window was Bowman on supervision (25 Nov); no Board monetary-policy speech in window.",
+   "date": "2026-11-25",
+   "source": "Federal Reserve Board 2026 speeches index",
+   "url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
+   "quote": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R1T2-F1",
+   "claim": "ICE BofA US HY OAS 3.52% (19 Nov), 3.76% (20 Nov), 3.63% (23 Nov), 3.77% (25-26 Nov); +57bp from 3.20% low on 13 Nov.",
    "date": "2026-11-26",
-   "source": "FRED ICE BofA BAMLH0A3HYC",
+   "source": "FRED / ICE BofA BAMLH0A0HYM2",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-10-25&coed=2026-11-28",
+   "quote": "2026-11-25,3.77",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R1T2-F2",
+   "claim": "ICE BofA CCC & Lower OAS 13.61% (19 Nov) to 14.02% (20 Nov) to 14.17% (25-26 Nov), widest in sample.",
+   "date": "2026-11-26",
+   "source": "FRED / ICE BofA BAMLH0A3HYC",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2026-10-25&coed=2026-11-28",
    "quote": "2026-11-25,14.17",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T2-F3",
-   "claim": "IG OAS 0.94 to 0.99; BBB 1.17 to 1.24; BB 2.10 to 2.28.",
+   "claim": "IG OAS only 0.94% to 0.99%; BBB 1.17% to 1.24%; BB 2.10% to 2.28%.",
    "date": "2026-11-26",
-   "source": "FRED ICE BofA BAMLC0A0CM",
+   "source": "FRED / ICE BofA BAMLC0A0CM",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-10-25&coed=2026-11-28",
    "quote": "2026-11-25,0.99",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T2-F4",
-   "claim": "IG effective yield 5.91 (19 Nov) to 5.81 (25-26 Nov).",
+   "claim": "IG effective yield 5.91% (19 Nov) to 5.81% (25-26 Nov).",
    "date": "2026-11-26",
-   "source": "FRED ICE BofA BAMLC0A0CMEY",
+   "source": "FRED / ICE BofA BAMLC0A0CMEY",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CMEY&cosd=2026-11-12&coed=2026-11-28",
    "quote": "2026-11-25,5.81",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T2-F5",
-   "claim": "10y CMT 4.85 on 25 Nov vs 5.04 on 19 Nov.",
+   "claim": "10y CMT yield 4.85% on 25 Nov vs 5.04% on 19 Nov.",
    "date": "2026-11-25",
    "source": "FRED DGS10",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-12&coed=2026-11-28",
@@ -353,37 +359,37 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T2-F6",
-   "claim": "LQD NAV 103.85 on 27 Nov (-0.33% d/d).",
+   "claim": "LQD NAV $103.85 on 27 Nov, -0.33% on the day; YTD NAV TR -1.76%.",
    "date": "2026-11-27",
-   "source": "iShares LQD page",
+   "source": "iShares LQD product page",
    "url": "https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf",
    "quote": "\"name\":\"NAV as of\",\"value\":\"103.85\"",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T2-F7",
-   "claim": "STLFSI4 jumped to -0.0697 (week of 20 Nov) from -0.8658; NFCI barely moved.",
+   "claim": "St. Louis Fed FSI jumped -0.8658 to -0.0697 (week of 20 Nov); NFCI barely moved. Background, pre-window.",
    "date": "2026-11-20",
-   "source": "FRED STLFSI4",
+   "source": "FRED STLFSI4 / NFCI",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2026-10-20&coed=2026-11-28",
    "quote": "2026-11-20,-0.0697",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F1",
-   "claim": "October core PCE +0.3% m/m, 3.3% y/y; released 25 Nov.",
+   "claim": "October PCE +0.3% m/m; core +0.3% m/m and 3.3% y/y. Released 25 Nov.",
    "date": "2026-11-25",
-   "source": "BEA",
+   "source": "BEA Personal Income and Outlays",
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
    "quote": "Excluding food and energy, the PCE price index increased 3.3 percent from one year ago.",
    "tier": "T1",
@@ -397,11 +403,11 @@
    "date": "2026-11-25",
    "source": "BEA",
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "quote": "the PCE price index for October increased 3.8 percent",
+   "quote": "From the same month one year ago, the PCE price index for October increased 3.8 percent",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T3-F3",
@@ -409,87 +415,87 @@
    "date": "2026-11-25",
    "source": "BEA",
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "quote": "Personal income increased $201.8 billion (0.7 percent at a monthly rate)",
+   "quote": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F4",
    "claim": "Q3 real GDP second estimate 4.3%, revised up 0.9pp.",
    "date": "2026-11-25",
-   "source": "BEA GDP 2nd estimate",
+   "source": "BEA GDP second estimate",
    "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "quote": "Real GDP was revised up 0.9 percentage point from the advance estimate",
+   "quote": "Real GDP was revised up 0.9 percentage point from the advance estimate, primarily reflecting upward revisions to investment and consumer spending.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F5",
-   "claim": "Q3 corporate profits +$206.0bn.",
+   "claim": "Q3 corporate profits +$206.0bn after +$384.0bn in Q2.",
    "date": "2026-11-25",
-   "source": "BEA GDP 2nd estimate",
+   "source": "BEA GDP second estimate",
    "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "quote": "increased $206.0 billion in the third quarter",
+   "quote": "increased $206.0 billion in the third quarter, compared with an increase of $384.0 billion in the second quarter",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F6",
    "claim": "Initial claims 189,000 week ending 21 Nov.",
    "date": "2026-11-25",
-   "source": "US DoL",
+   "source": "US DOL weekly claims",
    "url": "https://www.dol.gov/ui/data.pdf",
-   "quote": "the advance figure for seasonally adjusted initial claims was 189,000",
+   "quote": "In the week ending November 21, the advance figure for seasonally adjusted initial claims was 189,000",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F7",
-   "claim": "October durable goods +0.2%, ex-transport +0.5%.",
+   "claim": "October durable goods +0.2%; ex-transport +0.5%.",
    "date": "2026-11-25",
-   "source": "US Census",
+   "source": "Census advance durable goods",
    "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
    "quote": "increased $0.8 billion or 0.2 percent to $346.7 billion",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F8",
-   "claim": "UMich Nov final: 1y expectations 3.7% from 4.7%; release date not shown on page.",
+   "claim": "UMich Nov final: 1y inflation expectations 4.7% to 3.7%; release date assumed in window.",
    "date": "2026-11-25",
-   "source": "UMich Surveys of Consumers",
+   "source": "University of Michigan Surveys of Consumers",
    "url": "https://www.sca.isr.umich.edu/",
    "quote": "Median year-ahead inflation expectations plunged from 4.7% last month to 3.7% this month.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T3-F9",
-   "claim": "UMich long-run expectations 3.3% from 3.5%.",
+   "claim": "UMich long-run expectations 3.5% to 3.3%.",
    "date": "2026-11-25",
-   "source": "UMich",
+   "source": "University of Michigan Surveys of Consumers",
    "url": "https://www.sca.isr.umich.edu/",
-   "quote": "Long-run inflation expectations ticked down from 3.5% in October to 3.3%",
+   "quote": "Long-run inflation expectations ticked down from 3.5% in October to 3.3%, higher than their 2024 range of 2.8% to 3.2%.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T3-F10",
-   "claim": "10y TIPS real yield 2.73% on 25 Nov (2.77 on 20 Nov).",
+   "claim": "10y TIPS real yield 2.88% (19 Nov), 2.77% (20 Nov), 2.73% (25 Nov).",
    "date": "2026-11-25",
    "source": "FRED DFII10",
    "url": "https://fred.stlouisfed.org/series/DFII10",
@@ -497,11 +503,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F11",
-   "claim": "10y breakeven stable 2.12-2.15%.",
+   "claim": "10y breakeven stable at 2.12-2.15%.",
    "date": "2026-11-27",
    "source": "FRED T10YIE",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
@@ -509,11 +515,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F12",
-   "claim": "10y nominal 5.04 (19 Nov), 4.92 (20 Nov), 4.85 (25 Nov).",
+   "claim": "10y nominal 5.04% (19 Nov) to 4.92% (20 Nov) to 4.85% (25 Nov).",
    "date": "2026-11-25",
    "source": "FRED DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10",
@@ -521,11 +527,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T3-F13",
-   "claim": "Core PCE 0.1pp above forecast; 25bp hike at 8-9 Dec FOMC fully priced. Article does not mention 50bp.",
+   "claim": "Core PCE 0.1pp above forecast; market fully prices 25bp hike at 8-9 Dec FOMC.",
    "date": "2026-11-25",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
@@ -533,11 +539,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": false
   },
   {
    "id": "R1T3-F14",
-   "claim": "Odds of a third hike in 2027 cut to ~1-in-3 from 50-50 (CME FedWatch).",
+   "claim": "Odds of a third hike in 2027 fell to about 1 in 3 from 50-50.",
    "date": "2026-11-25",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
@@ -545,107 +551,107 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": false
   },
   {
    "id": "R1T3-F15",
-   "claim": "CNBC column: Warsh needs to hike.",
+   "claim": "CNBC column argues Warsh needs to hike.",
    "date": "2026-11-25",
-   "source": "CNBC opinion",
+   "source": "CNBC (opinion)",
    "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
    "quote": "Why Greenspan could bet on productivity — and Warsh needs to hike",
    "tier": "T2",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F1",
-   "claim": "40y JGB auction 25 Nov: btc ~2.63 (Sep 3.10), highest yield 4.090%.",
+   "claim": "MOF 40y JGB auction 25 Nov: bid-to-cover ~2.63 (Sep 3.10), highest yield 4.090%.",
    "date": "2026-11-25",
-   "source": "MOF Japan",
+   "source": "Ministry of Finance Japan",
    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261125.htm",
-   "quote": "40-Year 19 ... 786.5 299.6 94.35 4.090%",
+   "quote": "40-Year 19 11/25/2026 11/26/2026 3/20/2066 3.8% 786.5 299.6 94.35 4.090% 5.7142%",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F2",
-   "claim": "Background: MOF 40y auction announcement 18 Nov.",
+   "claim": "Background: MOF announced ~300bn yen 40y reopening on 18 Nov.",
    "date": "2026-11-18",
-   "source": "MOF Japan",
+   "source": "Ministry of Finance Japan",
    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261118e.htm",
    "quote": "Offering Amount: About 300 billion yen",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F3",
-   "claim": "JGB curve rallied 20-26 Nov: 2y 1.826 to 1.747, 10y 2.838 to 2.704.",
+   "claim": "JGB curve rallied 20-26 Nov: 2y 1.826% to 1.747%, 10y 2.838% to 2.704%; 40y ~flat.",
    "date": "2026-11-26",
-   "source": "MOF JGB yields CSV",
+   "source": "MOF JGB benchmark yields CSV",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "quote": "2026/11/26,1.606,1.747,...,2.704,...",
+   "quote": "2026/11/26,1.606,1.747,1.826,...,2.704,...,4.049",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F4",
-   "claim": "BoJ Tamura: bring policy rate to neutral (~2%) soon.",
+   "claim": "BoJ's Tamura (26 Nov): policy rate ~1.25% well below ~2% neutral; should reach neutral soon.",
    "date": "2026-11-26",
-   "source": "BoJ speech Tamura",
+   "source": "Bank of Japan speech, Tamura",
    "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261126a1.pdf",
-   "quote": "the Bank needs to bring the policy interest rate to the neutral level soon",
+   "quote": "I believe that the Bank needs to bring the policy interest rate to the neutral level soon.",
    "tier": "T1",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F5",
-   "claim": "Background: Ueda Diet statement, continued hikes.",
+   "claim": "Background: Ueda (19 Nov) says BoJ will keep raising rates.",
    "date": "2026-11-19",
-   "source": "BoJ",
+   "source": "Bank of Japan, Ueda statement",
    "url": "https://www.boj.or.jp/en/mopo/diet/d_state/dst261119a.htm",
    "quote": "the Bank will continue to raise the policy interest rate",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F6",
-   "claim": "Bund 10y 3.39 (20 Nov), 3.30 (25 Nov), 3.36 (27 Nov).",
+   "claim": "Bund 10y 3.39% (20 Nov), 3.30% (25 Nov), 3.36% (27 Nov).",
    "date": "2026-11-27",
-   "source": "Bundesbank API",
+   "source": "Deutsche Bundesbank statistics API",
    "url": "https://api.statistiken.bundesbank.de/rest/data/BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A?format=csv&lastNObservations=12&lang=en",
    "quote": "2026-11-25,3.30,",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F7",
-   "claim": "Gilt 10y par 5.2072 (20 Nov) to 5.0986 (25 Nov); no UK fiscal event in window.",
+   "claim": "Gilt 10y par yield 5.352% (17 Nov) to 5.0986% (25 Nov); no UK fiscal event in window.",
    "date": "2026-11-25",
-   "source": "BoE IUDMNPY",
+   "source": "Bank of England Database IUDMNPY",
    "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Nov/2026&Dateto=28/Nov/2026&SeriesCodes=IUDMNPY&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
    "quote": "25 Nov 2026,5.0986",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F8",
-   "claim": "Background: OBR, UK borrowing Apr-Oct GBP111.3bn, 7.3bn below prior year.",
+   "claim": "Background: UK borrowing first 7 months of 2026-27 GBP111.3bn, 7.3bn below a year earlier.",
    "date": "2026-11-20",
    "source": "OBR",
    "url": "https://obr.uk/",
@@ -653,23 +659,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T4-F9",
-   "claim": "BoJ review of JGB market-making published 27 Nov (content unread).",
+   "claim": "BoJ review of JGB market-making published 27 Nov (content not read).",
    "date": "2026-11-27",
-   "source": "BoJ",
+   "source": "Bank of Japan",
    "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
-   "quote": "Developments in JGB Market-Making Business by Securities Companies",
+   "quote": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F1",
-   "claim": "Nvidia board reinstated Huang as CEO 23 Nov; Kress back to CFO.",
+   "claim": "Nvidia board reinstated Huang as President, CEO and director; Kress stays CFO, Jones stays Chair.",
    "date": "2026-11-23",
    "source": "NVIDIA Newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -681,7 +687,7 @@
   },
   {
    "id": "R1T5-F2",
-   "claim": "Independent and government investigations continue; no findings reported.",
+   "claim": "Independent investigation continues; government inquiries ongoing; no findings reported.",
    "date": "2026-11-23",
    "source": "NVIDIA Newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -693,7 +699,7 @@
   },
   {
    "id": "R1T5-F3",
-   "claim": "Export-control committee; Chief Compliance Officer search.",
+   "claim": "New National Security and Export Control Committee; Chief Compliance Officer search.",
    "date": "2026-11-23",
    "source": "NVIDIA Newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -701,11 +707,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F4",
-   "claim": "S&P 500 +3.9% for the week into Friday after -8.6% prior week; bounces often fail.",
+   "claim": "S&P 500 +3.9% for the week into Friday after -8.6% prior week; Huang return helped; CNBC warns bounces often fail.",
    "date": "2026-11-27",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/27/this-weeks-bounce-following-a-rapid-correction-may-not-hold-history-shows.html",
@@ -713,11 +719,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F5",
-   "claim": "S&P 500 fell 8.6% in week to 20 Nov.",
+   "claim": "S&P 500 fell 8.6% in week ending 20 Nov after 6 Oct record.",
    "date": "2026-11-27",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/27/this-weeks-bounce-following-a-rapid-correction-may-not-hold-history-shows.html",
@@ -725,11 +731,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F6",
-   "claim": "Jefferies: tech dip a buying opportunity (dated 28 Nov, outside window).",
+   "claim": "Jefferies calls tech dip a rare buying opportunity (dated 28 Nov, outside window).",
    "date": "2026-11-28",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
@@ -737,23 +743,23 @@
    "tier": "T2",
    "kind": "opinion",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F7",
-   "claim": "Background: BIS remote-access rule (FR 2026-23529).",
+   "claim": "Background: BIS interim final rule on remote access to advanced chips (FR 2026-23529).",
    "date": "2026-11-16",
-   "source": "BIS",
+   "source": "US Bureau of Industry and Security",
    "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
    "quote": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T5-F8",
-   "claim": "Background: Nvidia Q3 FY27 results 17 Nov.",
+   "claim": "Background: Nvidia Q3 FY2027 results on 17 Nov.",
    "date": "2026-11-17",
    "source": "NVIDIA Newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
@@ -761,119 +767,119 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F1",
-   "claim": "WGC: gold -8.9% in week to 20 Nov on cross-market de-leveraging.",
+   "claim": "WGC 23 Nov: gold -8.9% in week to 20 Nov, attributed to cross-market de-leveraging.",
    "date": "2026-11-23",
-   "source": "WGC Weekly Markets Monitor",
+   "source": "World Gold Council Weekly Markets Monitor",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
-   "quote": "A tumultuous week saw the XAU gold price fall -8.9%",
+   "quote": "A tumultuous week saw the XAU gold price fall -8.9% to Friday's New York close.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T6-F2",
-   "claim": "Gold ETF outflows: North America -12t in week to 20 Nov; modest.",
+   "claim": "Gold ETF outflows: North America -12t in week to 20 Nov; WGC calls outflows modest.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
-   "quote": "last week North America dominated (-12t)",
+   "quote": "last week North America dominated (-12t). However, the outflows from 'sticky' gold ETFs have been modest",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T6-F3",
-   "claim": "COMEX spec positioning -75t by 17 Nov.",
+   "claim": "COMEX speculative positioning -75t by 17 Nov; OI -35t by 20 Nov.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
-   "quote": "fell a combined -75t by Tuesday 17 November",
+   "quote": "managed money, other reportables and non-reportables fell a combined -75t by Tuesday 17 November",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F4",
-   "claim": "US/EU 10y yields fell 5-20bp; dollar +0.5% only.",
+   "claim": "US/European 10y yields fell 5-20bp in the selloff week; dollar only ~+0.5%.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
    "quote": "US and European 10-year yields fell between 5–20bp",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T6-F5",
-   "claim": "WGC: risks to gold roughly balanced.",
+   "claim": "WGC sees risks to gold roughly balanced near term.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
    "quote": "leave risks to gold roughly balanced over the coming days",
    "tier": "T1",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F6",
-   "claim": "WGC technicals: testing $3,500; USD base a headwind.",
+   "claim": "WGC technicals: gold testing $3,500; negative broader bias on USD base.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
-   "quote": "the USD having in our view completed a major base",
+   "quote": "our broader concern remains negative with the USD having in our view completed a major base",
    "tier": "T1",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F7",
-   "claim": "WGC: 10y real yield capped below 2.975% YTD high.",
+   "claim": "WGC: 10y US real yield fell after being capped below 2.975% YTD high.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
-   "quote": "capped ahead of their 2.975% y-t-d high",
+   "quote": "10yr US Real (and bond) yields fell last week after being capped ahead of their 2.975% y-t-d high",
    "tier": "T1",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
    "id": "R1T6-F8",
-   "claim": "DFII10 2.77 (20 Nov), 2.73 (25 Nov).",
+   "claim": "DFII10 2.92% (16 Nov) to 2.77% (20 Nov) to 2.73% (25 Nov).",
    "date": "2026-11-25",
    "source": "FRED DFII10",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-11-10&coed=2026-11-28",
-   "quote": "2026-11-25,2.73",
+   "quote": "2026-11-20,2.77 ... 2026-11-25,2.73",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F9",
-   "claim": "DGS10 4.92 (20 Nov), 4.85 (25 Nov).",
+   "claim": "DGS10 5.15% (13 Nov) to 4.92% (20 Nov) to 4.85% (25 Nov).",
    "date": "2026-11-25",
    "source": "FRED DGS10",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-10&coed=2026-11-28",
-   "quote": "2026-11-25,4.85",
+   "quote": "2026-11-20,4.92 ... 2026-11-25,4.85",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F10",
-   "claim": "Broad dollar 123.60 on 20 Nov (latest).",
+   "claim": "Broad dollar index 122.11 (10 Nov) to 123.60 (20 Nov); window data not yet out.",
    "date": "2026-11-20",
    "source": "FRED DTWEXBGS",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-11-10&coed=2026-11-28",
@@ -881,59 +887,83 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F11",
-   "claim": "Background: PBoC +26t gold in October.",
+   "claim": "Background: PBoC +26t gold in October, 24th straight month.",
    "date": "2026-11-17",
-   "source": "WGC",
+   "source": "World Gold Council China update",
    "url": "https://www.gold.org/goldhub/gold-focus/2026/11/china-gold-market-update-robust-demand-october",
    "quote": "reported a 26t gold addition during October",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
    "id": "R1T6-F12",
-   "claim": "WGC: uncertainty draws central banks and households to gold.",
+   "claim": "WGC: uncertainty historically draws central banks and households to gold.",
    "date": "2026-11-23",
-   "source": "WGC",
+   "source": "World Gold Council",
    "url": "https://www.gold.org/goldhub/gold-focus/2026/11/golds-role-ai-driven-economy-direct-and-indirect-effects",
    "quote": "periods of uncertainty have historically drawn both central banks and households toward gold",
    "tier": "T1",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-CR-F1",
-   "claim": "CCC OAS 14.17% on 26 Nov (same ICE family; not independent).",
+   "id": "R2C-F1",
+   "claim": "CCC & Lower OAS 14.17% on 25-26 Nov vs 13.10% on 16 Nov; largest day +41bp on 20 Nov.",
    "date": "2026-11-26",
-   "source": "FRED",
-   "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-   "quote": "2026-11-26: 14.17",
+   "source": "FRED BAMLH0A3HYC",
+   "url": "https://fred.stlouisfed.org/data/BAMLH0A3HYC.txt",
+   "quote": "2026-11-26 14.17",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-RT-F1",
-   "claim": "Duplicate of R1T3-F2: headline PCE 3.8% y/y.",
+   "id": "R2C-F2",
+   "claim": "HY OAS 3.77% on 25-26 Nov vs 3.20% on 12 Nov.",
+   "date": "2026-11-26",
+   "source": "FRED BAMLH0A0HYM2",
+   "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2.txt",
+   "quote": "2026-11-26: 3.77",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R2C-F3",
+   "claim": "EDGAR full-text: zero 8-K/SC TO-I/A filings 21-27 Nov with 'tender offer' + 'repurchase requests' + 'prorated' (negative result for that phrasing only).",
+   "date": "2026-11-27",
+   "source": "SEC EDGAR full-text search",
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22repurchase%20requests%22%20prorated&dateRange=custom&startdt=2026-11-21&enddt=2026-11-27&forms=8-K,SC%20TO-I/A",
+   "quote": "\"total\":{\"value\":0}",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R2R-F1",
+   "claim": "BEA October PCE: headline 0.3% m/m, 3.8% y/y; core 0.3% m/m, 3.3% y/y (duplicate of R1T3-F1/F2).",
    "date": "2026-11-25",
    "source": "BEA",
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "quote": "the PCE price index for October increased 3.8 percent",
+   "quote": "From the same month one year ago, the PCE price index for October increased 3.8 percent.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
-   "id": "R2-RT-F2",
-   "claim": "Duplicate of R1T3-F1: core PCE 3.3% y/y.",
+   "id": "R2R-F2",
+   "claim": "Core PCE 3.3% y/y (duplicate of R1T3-F1).",
    "date": "2026-11-25",
    "source": "BEA",
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
@@ -944,248 +974,116 @@
    "verified": true
   },
   {
-   "id": "R2-RT-F3",
-   "claim": "Duplicate of R1T3-F3.",
+   "id": "R2R-F3",
+   "claim": "H.15: on 25 Nov the 10y fell 4.91 to 4.85, 2y 4.63 to 4.61, 30y 5.30 to 5.24; EFFR 3.88.",
    "date": "2026-11-25",
-   "source": "BEA",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "quote": "Personal income increased $201.8 billion",
+   "source": "Federal Reserve H.15",
+   "url": "https://www.federalreserve.gov/releases/h15/",
+   "quote": "10-year | 4.92 | 4.92 | 4.91 | 4.85",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
-   "id": "R2-RT-F4",
-   "claim": "7y auction 4.708%, ~19bp below October's 4.894%; tail not established.",
-   "date": "2026-11-25",
-   "source": "TreasuryDirect API",
-   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&pagesize=8",
-   "quote": "7-Year | 2026-11-25 | highYield 4.708 | bidToCoverRatio 2.43",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-RT-F5",
-   "claim": "5y 4.719% (~13bp below Oct 4.845%); 2y 4.700%.",
-   "date": "2026-11-24",
-   "source": "TreasuryDirect API",
-   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&pagesize=8",
-   "quote": "5-Year | 2026-11-24 | 4.719 | 2.37",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-RT-F6",
-   "claim": "Yields fell into 25 Nov (10y 4.85) and reversed to 4.94 on 27 Nov; week roughly flat.",
-   "date": "2026-11-27",
-   "source": "US Treasury par curve",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
-   "quote": "11/27/2026 | 4.69 | 4.74 | 4.94 | 5.33",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F1",
-   "claim": "Vistra CEO: load queues overstated, esp. ERCOT; Vistra -14% since 3 Nov.",
-   "date": "2026-11-24",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
-   "quote": "load interconnect queues were overstated across the country and especially in ERCOT",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F2",
-   "claim": "ERCOT power prices trending lower despite load-growth expectations.",
-   "date": "2026-11-24",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
-   "quote": "power prices there have been trending lower",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F3",
-   "claim": "TVA $1.7B data-center payments under new large-load tariff.",
-   "date": "2026-11-24",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
-   "quote": "The new tariff took effect Oct. 1 and will be phased in through 2029.",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F4",
-   "claim": "Cheyenne Light filed FERC agreements for 3 Microsoft data centers; warns of demand shortfall risk.",
-   "date": "2026-11-25",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
-   "quote": "those protections may not fully mitigate the impact of reduced customer demand",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F5",
-   "claim": "Background: 191 GW planned data center capacity at risk after midterms.",
-   "date": "2026-11-17",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/data-center-slowdown-raises-risks-for-utility-investments/874924/",
-   "quote": "An estimated 191 GW of planned data center capacity faces new risk",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-UT-F6",
-   "claim": "Background: PJM advocates seek delay of 2029/30 capacity auction.",
-   "date": "2026-11-19",
-   "source": "Utility Dive",
-   "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/",
-   "quote": "State ratepayer advocates have joined the PJM Interconnection's market monitor",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-BUG-F1",
-   "claim": "Internal recompute: pack 1w figures are own return minus VT (+5.70%): IEF -5.69, LQD -5.40, XLU -3.26, GLD -2.13. Bases are 2026-11-20; no year-offset bug in W48.",
+   "id": "R2R-F4",
+   "claim": "[SUPERSEDED] fiscaldata auctions_query showed no November coupon results; TreasuryDirect API (R1T1-F8) does show them, so this is a publication lag, not a contradiction.",
    "date": "2026-11-29",
-   "source": "Internal pack recompute",
-   "url": "https://finance.yahoo.com/quote/VT/history/",
-   "quote": "Nov 27, 2026 150.18 ... Nov 20, 2026 142.08",
-   "tier": "T3",
+   "source": "US Treasury Fiscal Data",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?sort=-auction_date&page[size]=15&fields=security_type,security_term,auction_date,high_yield,bid_to_cover_ratio",
+   "quote": "Note | 9-Year 10-Month | 2026-10-07 | 5.3000 | 2.770000",
+   "tier": "T1",
    "kind": "fact",
-   "in_window": true,
-   "verified": false
+   "in_window": false,
+   "verified": null
   },
   {
-   "id": "R2-BUG-F2",
-   "claim": "LQD 103.69 (20 Nov) to 104.00 (27 Nov): +0.30%.",
+   "id": "R2YB-F1",
+   "claim": "LQD close 103.69 (20 Nov) to 104.00 (27 Nov), +0.30%; pack base is the 2026 close, not 2025.",
    "date": "2026-11-27",
-   "source": "Yahoo LQD history",
+   "source": "Yahoo Finance LQD",
    "url": "https://finance.yahoo.com/quote/LQD/history/",
-   "quote": "Nov 20, 2026 | ... | 103.69",
+   "quote": "Nov 20, 2026: ... Close 103.69",
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
-   "id": "R2-BUG-F3",
-   "claim": "LQD NAV 103.8552 on 27 Nov; no 20 Nov NAV on page.",
+   "id": "R2YB-F2",
+   "claim": "LQD NAV 103.8552 on 27 Nov; 20 Nov NAV not on issuer page.",
    "date": "2026-11-27",
-   "source": "iShares LQD page",
+   "source": "iShares LQD product page",
    "url": "https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf",
-   "quote": "\"name\":\"NAV as of\",\"value\":\"103.85\"",
+   "quote": "NAV as ofNov 27, 2026 ... $103.8552",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-BUG-F4",
-   "claim": "IEF NAV 91.6252 on 27 Nov.",
+   "id": "R2YB-F3",
+   "claim": "IEF NAV 91.6252 on 27 Nov; IEF flat on the week (+0.01%).",
    "date": "2026-11-27",
-   "source": "iShares IEF page",
+   "source": "iShares IEF product page",
    "url": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf",
-   "quote": "1 Day NAV Change as of Nov 27, 2026 ... -0.40(-0.44%)",
+   "quote": "NAV as ofNov 27, 2026",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-BUG-F5",
-   "claim": "IEF 91.65 (20 Nov) to 91.66 (27 Nov).",
+   "id": "R2YB-F4",
+   "claim": "VT 142.08 (20 Nov) to 150.18 (27 Nov), +5.70%. Pack 'vs world' = own minus VT: IEF -5.69, LQD -5.40, XLU -3.26, GLD -2.13. The IEF/LQD prints are relative-return artifacts of the equity rebound, not a stale base.",
    "date": "2026-11-27",
-   "source": "Yahoo IEF history",
-   "url": "https://finance.yahoo.com/quote/IEF/history/",
-   "quote": "Nov 20, 2026 | 91.65 ... Nov 27, 2026 | 91.66",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-BUG-F6",
-   "claim": "XLU 42.69 to 43.73: +2.44%.",
-   "date": "2026-11-27",
-   "source": "Yahoo XLU history",
-   "url": "https://finance.yahoo.com/quote/XLU/history/",
-   "quote": "Nov 27, 2026: 43.73 ... Nov 20, 2026: 42.69",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-BUG-F7",
-   "claim": "GLD 322.87 to 334.40: +3.57%.",
-   "date": "2026-11-27",
-   "source": "Yahoo GLD history",
-   "url": "https://finance.yahoo.com/quote/GLD/history/",
-   "quote": "Nov 27, 2026 | 334.40 ... Nov 20, 2026 | 322.87",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-BUG-F8",
-   "claim": "VT +5.70% (~2.7 sigma) drives IEF/LQD relative-z flags; W47 cache since rebuilt.",
-   "date": "2026-11-27",
-   "source": "Yahoo VT history",
+   "source": "Yahoo Finance VT",
    "url": "https://finance.yahoo.com/quote/VT/history/",
-   "quote": "Nov 23, 2026 | 148.21 | Nov 20, 2026 | 142.08",
+   "quote": "Nov 20, 2026 | 142.08 | 142.08",
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
-   "id": "R2-BUG-F9",
-   "claim": "LQD 30-day SEC yield 5.93% as of 25 Nov.",
+   "id": "R2YB-F5",
+   "claim": "GLD 322.87 (20 Nov) to 334.40 (27 Nov), +3.57%; no year-offset base.",
+   "date": "2026-11-27",
+   "source": "Yahoo Finance GLD",
+   "url": "https://finance.yahoo.com/quote/GLD/history/",
+   "quote": "| Nov 20, 2026 | 326.98 | 328.60 | 320.95 | 322.87 |",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R2YB-F6",
+   "claim": "XLU NAV 43.60 / price 43.61 on 25 Nov; cache 1-week own return +2.44%; no year-offset base.",
    "date": "2026-11-25",
-   "source": "iShares LQD page",
-   "url": "https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf",
-   "quote": "\"name\":\"30 Day SEC Yield as of\",\"value\":\"5.93%\"",
+   "source": "State Street XLU page",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-utilities-select-sector-spdr-etf-xlu",
+   "quote": "Fund Market Price as of Nov 25 2026",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-NV-F1",
-   "claim": "Huang reinstated effective immediately, unanimous vote.",
+   "id": "R2N-F1",
+   "claim": "Nvidia reinstated Huang as President, CEO and director.",
    "date": "2026-11-23",
    "source": "NVIDIA press release",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-   "quote": "effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer",
+   "quote": "Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": true
   },
   {
-   "id": "R2-NV-F2",
-   "claim": "Committee investigation will proceed to conclusion.",
+   "id": "R2N-F2",
+   "claim": "Independent committee investigation will proceed to conclusion.",
    "date": "2026-11-23",
    "source": "NVIDIA press release",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -1193,23 +1091,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-NV-F3",
-   "claim": "Board: reinstatement poses no national security risk.",
-   "date": "2026-11-23",
-   "source": "NVIDIA press release",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-   "quote": "the Board is confident that Mr. Huang's reinstatement poses no national security risk",
-   "tier": "T1",
-   "kind": "opinion",
-   "in_window": true,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F4",
-   "claim": "Government probes remain open; CCO hire.",
+   "id": "R2N-F3",
+   "claim": "Board says no national security risk; government inquiries ongoing.",
    "date": "2026-11-23",
    "source": "NVIDIA press release",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -1220,8 +1106,32 @@
    "verified": true
   },
   {
-   "id": "R2-NV-F5",
-   "claim": "UBS conference presentation 1 Dec (outside window).",
+   "id": "R2N-F4",
+   "claim": "New Chief Compliance Officer role; export-control committee.",
+   "date": "2026-11-23",
+   "source": "NVIDIA press release",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "quote": "NVIDIA is commencing a search to fill a new position, Chief Compliance Officer",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R2N-F5",
+   "claim": "NVIDIA 8-Ks with Item 5.02 on 12 Nov and 23 Nov (filing text not read).",
+   "date": "2026-11-23",
+   "source": "SEC EDGAR NVIDIA filings",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=10",
+   "quote": "2026-11-23 | 5.02, 9.01",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "R2N-F6",
+   "claim": "NVIDIA at UBS Global Technology and AI Conference on 1 Dec (after window).",
    "date": "2026-11-19",
    "source": "NVIDIA press release",
    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322",
@@ -1229,113 +1139,125 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-NV-F6",
-   "claim": "BIS rule 2026-23529 effective 19 Nov (background).",
-   "date": "2026-11-19",
-   "source": "Federal Register",
-   "url": "https://www.federalregister.gov/api/v1/documents/2026-23529.json",
-   "quote": "This rule is effective November 19, 2026.",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F7",
-   "claim": "Rule licenses exports to ID/MY/SG/TH/BR; rescinds AI Diffusion Rule.",
-   "date": "2026-11-19",
-   "source": "Federal Register",
-   "url": "https://www.federalregister.gov/api/v1/documents/2026-23529.json",
-   "quote": "to Indonesia, Malaysia, Singapore, Thailand, or Brazil",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F8",
-   "claim": "Remote-access trigger >12,000,000 aggregate TPP.",
-   "date": "2026-11-19",
-   "source": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
-   "quote": "more than 12,000,000 ``aggregate TPP''",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F9",
-   "claim": "90-day licensing window; en-route shipments saved to 21 Dec.",
-   "date": "2026-11-19",
-   "source": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
-   "quote": "completed no later than on December 21, 2026",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F10",
-   "claim": "BIS: rule not significant under E.O. 12866.",
-   "date": "2026-11-19",
-   "source": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
-   "quote": "this rule has been determined to be not significant",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": false
-  },
-  {
-   "id": "R2-NV-F11",
-   "claim": "Q4 FY27 guide $130.0B +/-3%, assumes no China DC compute revenue.",
+   "id": "R2N-F7",
+   "claim": "Q3 FY27 revenue $115.8B (+103% y/y); Q4 guide $130.0B +/-3%.",
    "date": "2026-11-17",
-   "source": "NVIDIA results",
+   "source": "NVIDIA Q3 FY2027 release",
    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
    "quote": "Revenue is expected to be $130.0 billion, plus or minus 3%.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
   },
   {
-   "id": "R2-NV-F12",
-   "claim": "Oversight committee set up 17 Nov; Kress already interim CEO.",
+   "id": "R2N-F8",
+   "claim": "Q4 outlook assumes no China data center compute revenue.",
    "date": "2026-11-17",
-   "source": "NVIDIA press release",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
-   "quote": "Interim CEO, Colette Kress, on day-to-day operations.",
+   "source": "NVIDIA Q3 FY2027 release",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+   "quote": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": null
+  },
+  {
+   "id": "R2N-F9",
+   "claim": "BIS remote-access rule effective 19 Nov 2026; comments close 19 Jan 2027.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/api/v1/documents/2026-23529.json?fields[]=dates&fields[]=comments_close_on&fields[]=effective_on&fields[]=raw_text_url&fields[]=action&fields[]=abstract",
+   "quote": "Effective date: This rule is effective November 19, 2026.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R2N-F10",
+   "claim": "Rule restricts exports to overseas data centers supplying compute to D:5/Macau-headquartered firms.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/api/v1/documents/2026-23529.json?fields[]=dates&fields[]=comments_close_on&fields[]=effective_on&fields[]=raw_text_url&fields[]=action&fields[]=abstract",
+   "quote": "to overseas data centers that remotely supply significant volumes of compute",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R2N-F11",
+   "claim": "License requirement for advanced chips to Indonesia, Malaysia, Singapore, Brazil, Thailand.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
+   "quote": "to or within Indonesia, Malaysia, Singapore, Brazil, and Thailand",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R2N-F12",
+   "claim": "Savings clause for shipments completed by 21 Dec 2026.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
+   "quote": "completed no later than on December 21, 2026",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R2N-F13",
+   "claim": "BIS expects ~100 extra licenses a year; not significant under E.O. 12866.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
+   "quote": "BIS expects an annual increase of approximately 100 licenses",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "R2N-F14",
+   "claim": "Prohibited remote access defined as >12,000,000 aggregate TPP.",
+   "date": "2026-11-19",
+   "source": "Federal Register 2026-23529",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt",
+   "quote": "more than 12,000,000 'aggregate TPP'",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
   }
  ],
  "open_threads": [
   "Credit catalyst for the 20 Nov HY/CCC gap and non-price credit sources (defaults, BDC gates, bank funding)",
-  "December FOMC 25 vs 50bp pricing (CME FedWatch/OIS) and T2 wire confirmation of auction tails",
-  "Utilities: T1/T2 confirmation of data-center demand slowdown vs new large-load contracts",
-  "Pack relative-return convention: z-score flags on bond lines driven by VT +5.70%; consider own-return gating",
+  "December FOMC 25 vs 50bp pricing from CME FedWatch or OIS; T2 wire confirmation of PCE reaction and auction tails (CNBC returned 403 to verifier)",
+  "Utilities / AI power-demand catalyst (no source yet)",
   "Sovereign rating actions 21 and 27 Nov (US, France, UK, Italy)",
-  "Nvidia investigation outcome and 1 Dec UBS appearance; BIS rule revenue exposure",
+  "Nvidia investigation outcome, 1 Dec UBS conference, BIS rule revenue exposure",
   "WGC 30 Nov weekly: gold ETF flows 23-27 Nov and $3,500 support",
   "Cause of the 20 Nov bond rally (2y -13bp, 10y -12bp)",
-  "BoJ December MPM hike odds after Tamura; JGB super-long supply response"
+  "BoJ December MPM hike odds after Tamura; JGB super-long supply response",
+  "Re-fetch FRED ICE BofA OAS series (unreachable from verifier this pass)"
  ],
  "verifier_changes": [
-  "No +/-2 scores and no severity >= 2 were submitted, so no mandatory downgrades applied.",
-  "Spot-checked 4 cited URLs: BEA PCE release (25 Nov, 3.3% core quote present), CNBC PCE article (25 Nov, 25bp fully priced and 1-in-3 quotes present, no 50bp mention), NVIDIA reinstatement release (23 Nov, quote present), FRED HY OAS CSV (3.77 on 25-26 Nov confirmed).",
-  "Corrected R1T2-F1: 13 Nov HY OAS is 3.23%, not 3.20% (move from low is +54bp, not +57bp).",
-  "Capped govt_bonds confidence medium -> low (pillar unsaturated); all scores already within |1|.",
-  "Severity for IEF pack data lowered 1 -> 0 and rewritten: R2 recompute shows the -5.69% is a relative-to-VT figure, not a stale-base bug; R1T1-F3 marked superseded.",
-  "Severity for LQD pack data lowered 1 -> 0: -5.40% = LQD +0.30% minus VT +5.70%; not a data error.",
-  "utilities_realestate rationale updated with R2 Utility Dive facts (T3, one source family) and XLU own +2.44%; stays 0/low with n_sources 1.",
-  "credit_bonds and tech_ai_semis rationales updated to cite own-return and verified facts; renamed duplicate fact IDs with round/thread prefixes (R1Tn-, R2-RT-, R2-UT-, R2-BUG-, R2-NV-).",
-  "Missing counter-fact search not required (no +/-2); noted that no in-window T2 wire on 50bp December risk was found."
+  "No +/-2 scores and no severity >=2 in the lead result, so no score or severity lowered on those rules.",
+  "govt_bonds confidence lowered medium -> low (pillar stopped unsaturated: cap |1| and low confidence).",
+  "Refuted the lead's 'IEF/LQD stale-base data error': VT rose +5.70% (142.08 to 150.18); pack figures are own return minus VT (IEF +0.01-5.70=-5.69; LQD +0.30-5.70=-5.40). Round 2 (R2YB-F4) already showed this; verifier re-fetched VT, IEF and LQD from Yahoo and confirmed.",
+  "IEF and LQD pack-data severities lowered 1 -> 0 (withdrawn); R1T1-F3 marked refuted; govt_bonds, credit_bonds and utilities rationales rewritten to remove the data-error claim. The 'no unexplained price jumps' gate concern is withdrawn.",
+  "Verified on page: BEA PCE quotes (3.3% core, 3.8% headline), NVIDIA reinstatement quotes, TreasuryDirect auction high yields and bid-to-cover, Treasury par curve 10y 4.92 -> 4.94, H.15 10y 4.85 on 25 Nov, UMich 4.7% -> 3.7%, WGC -8.9% / -12t / 2.975% quotes.",
+  "Not confirmed: CNBC PCE article (HTTP 403) so R1T3-F13/F14 verified=false; FRED CSV and .txt endpoints unreachable, so ICE OAS facts left unverified. Neither changes a score (all 0).",
+  "R2R-F4 (fiscaldata shows no November auctions) marked superseded: TreasuryDirect API shows the 23-25 Nov results, so it is a publication lag.",
+  "Duplicate lead fact ids (F1.. reused across explorers) renamed to R1T1..R1T6, R2C, R2R, R2YB, R2N prefixes matching group fact_ids.",
+  "utilities_realestate kept at 0/low: fewer than 2 valid dated sources."
  ]
 }

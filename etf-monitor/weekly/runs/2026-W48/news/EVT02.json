@@ -9,17 +9,16 @@
    "group": "global_equity",
    "score": 0,
    "confidence": "low",
-   "rationale": "VWRA issuer page (27 Nov 2026, verifier-confirmed) shows 0.14% OCF, physical sampling, LSE listing intact, no notice. The 10 Dec AGM circular (T1, dated 6 Nov) conforms an existing 10% gate to UCITS VI and adds no swing pricing or anti-dilution levy. Cheaper twin Xtrackers 1C at 0.07% is 7 bp below, under trigger. Fees/structure change line choice, not return vs world.",
-   "falsifier": "Post-AGM prospectus adds swing pricing/levies or new gating on VWRA, a Vanguard fee/structure notice, or Section 899 revival.",
+   "rationale": "Verifier-confirmed VWRA issuer page (NAV at closure 27 Nov 2026): OCF 0.14%, physical sampling, LSE listing intact, no notice. Only pending item is the 10 Dec AGM (T1 circular, 6 Nov) conforming Articles to UCITS VI liquidity tools; the 10% gate shown is a standard primary-market (AP) gate. Cheaper twin Xtrackers 1C 0.07% is 7 bp below, under trigger. Fees/structure affect line choice, not return vs world. Confidence capped low (pillar unsaturated).",
+   "falsifier": "Post-AGM prospectus introduces swing pricing, anti-dilution levies or a new gate affecting VWRA dealing; a Vanguard fee/structure notice; or Section 899 revival.",
    "fact_ids": [
     "EVT02-T1-F1",
     "EVT02-T1-F2",
+    "EVT02-T1-F9",
     "EVT02-T6-F1",
-    "EVT02-R2-V1",
-    "EVT02-R2-V3",
-    "EVT02-R2-V4",
-    "EVT02-T1-F8",
-    "EVT02-T4-F1"
+    "EVT02-T9-F2",
+    "EVT02-T4-F1",
+    "EVT02-T4-F2"
    ],
    "n_sources": 5
   },
@@ -27,33 +26,36 @@
    "group": "us_large_broad",
    "score": 0,
    "confidence": "low",
-   "rationale": "No in-window fee, counterparty or replication notice for SPXS or S&P 500 UCITS peers. SPXS all-in 0.12% (issuer factsheets) vs SPY5 0.03%, but realised tracking difference favours SPXS (-0.4% vs -0.2%), so the cost gap does not translate into a substitute case. SPY waiver to Feb 2027 is background. Material is background, not return-relevant.",
-   "falsifier": "A dated 21-27 Nov Invesco/State Street notice changes fee or replication, or Section 899 is revived after side-by-side stalls.",
+   "rationale": "No in-window fee, counterparty or replication notice for SPXS or S&P 500 UCITS peers (DWS/Invesco null checks). SPXS all-in 0.12% (issuer factsheets Sep 2025/Jun 2026) vs SPY5 0.03% (9 bp, under trigger), and third-party return data show SPXS ahead of SPY5/CSPX over 2025 and 3y via the gross-TR swap. VUAA 0.07%, HSPD 0.09%; SPY waiver to 1 Feb 2027. Background only; no bearing on S&P 500 return vs world. Confidence capped low.",
+   "falsifier": "A dated 21-27 Nov Invesco or State Street notice changes a fee or replication, or Congress moves on Section 899 after a partner backs away from side-by-side.",
    "fact_ids": [
     "EVT02-T2-F1",
     "EVT02-T2-F2",
     "EVT02-T2-F7",
     "EVT02-T2-F10",
-    "EVT02-R2-S4",
-    "EVT02-R2-S6",
-    "EVT02-T2-F11"
+    "EVT02-T2-F11",
+    "EVT02-T8-F1",
+    "EVT02-T8-F6",
+    "EVT02-T10-F3",
+    "EVT02-T4-F3"
    ],
-   "n_sources": 6
+   "n_sources": 7
   },
   {
    "group": "tech_ai_semis",
    "score": 0,
    "confidence": "low",
-   "rationale": "No in-window development touches Nasdaq-100 fundamentals, policy or flows. XNAS 0.20%; cheapest twins UBS and Amundi Core at 0.13% (UBS KID and Oct factsheet confirm 0.13%, not 0.10%), so the gap is 7 bp, under the 10 bp trigger. EQQQ/CNDX remain 0.30%. Foreign side-by-side progress (Sweden, France Senate) is mildly supportive but immaterial in one week.",
-   "falsifier": "Issuer-confirmed UBS or other Nasdaq-100 UCITS fee cut to 0.10% or below, an in-window XNAS structural notice, or EU/France rejection of side-by-side relief.",
+   "rationale": "No in-window development on Nasdaq-100 fundamentals, policy or flows. XNAS 0.20% physical; cheapest twins (UBS, Amundi Core) 0.13% across several third-party sources, 7 bp below XNAS, under the 10 bp trigger. Amundi 0.22% is the hedged/swap classes. EQQQ/CNDX 0.30%. DWS notice index shows no XNAS notice. Confidence capped low.",
+   "falsifier": "UBS KID shows 0.10% (selection issue only), an issuer-confirmed in-window Nasdaq-100 UCITS structural change, or France/EU rejects side-by-side relief.",
    "fact_ids": [
     "EVT02-T3-F1",
-    "EVT02-R2-U1",
-    "EVT02-R2-U2",
-    "EVT02-R2-U3",
     "EVT02-T3-F2",
+    "EVT02-T3-F4",
     "EVT02-T3-F6",
-    "EVT02-T4-F2"
+    "EVT02-T3-F7",
+    "EVT02-T7-F1",
+    "EVT02-T7-F3",
+    "EVT02-T10-F1"
    ],
    "n_sources": 6
   }
@@ -62,134 +64,99 @@
   {
    "target": "VWRA.L",
    "severity": 0,
-   "issue": "OCF 0.14% (cut from 0.19% effective 28 Jul 2026), physical sampling, accumulating, LSE listing intact as at 27 Nov 2026; no notice in window (verifier-confirmed).",
+   "issue": "OCF 0.14% (cut from 0.19% eff. 28 Jul 2026), physical sampling, accumulating, LSE listing intact as at 27 Nov 2026 (verifier-confirmed). No notice in window.",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
    "date": "2026-11-27"
   },
   {
-   "target": "world",
+   "target": "VWRA.L",
    "severity": 1,
-   "issue": "Watch: Vanguard Funds plc AGM 10 Dec 2026, Special Resolution 3 (UCITS VI LMT). T1 circular shows an existing 10% redemption gate conformed, no swing pricing or anti-dilution levy in the M&A mark-up; operational LMT choice comes later in the prospectus.",
+   "issue": "Watch: Vanguard Funds plc AGM 10 Dec 2026, Resolution 3 conforms Articles to UCITS VI liquidity management tools. Circular (6 Nov) shows a standard 10% primary-market gate; no tool activation on VWRA announced. Re-check post-AGM prospectus for swing pricing/levies.",
    "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
    "date": "2026-11-06"
   },
   {
-   "target": "Xtrackers FTSE All-World 1C (IE000L6ZMMC4)",
+   "target": "world",
    "severity": 0,
-   "issue": "0.07% TER per justETF, 7 bp below VWRA, under the 10 bp trigger; DWS confirmation pending.",
+   "issue": "Xtrackers FTSE All-World 1C (IE000L6ZMMC4) TER 0.07%, 7 bp below VWRA, under the 10 bp trigger; ~EUR 242m; DWS confirmation pending. Invesco FWRA at 0.15% is not cheaper.",
    "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000L6ZMMC4",
    "date": "2026-10-29"
   },
   {
-   "target": "Invesco FTSE All-World (FWRA)",
-   "severity": 0,
-   "issue": "Issuer factsheet 0.15%, 1 bp above VWRA; not a cheaper substitute.",
-   "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVII015_A_USD/KA/2026-06-30",
-   "date": "2026-06-30"
-  },
-  {
    "target": "SPXS.L",
-   "severity": 0,
-   "issue": "0.05% OCF + 0.07% swap fee = 0.12% all-in, 9 bp above SPY5; realised tracking difference -0.4% (2024, 2025) vs SPY5 -0.2%, so no substitute case. No in-window notice found; RNS check incomplete.",
+   "severity": 1,
+   "issue": "Watch: OCF 0.05% + swap fee 0.07% = 0.12% all-in, 9 bp above SPY5 (0.03%), just under trigger; realised returns favour SPXS (gross-TR swap). No in-window notice; SPXS 2026 supplement not found.",
    "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVI011_A_USD/KA/2026-06-30",
    "date": "2026-06-30"
   },
   {
-   "target": "SPY5",
+   "target": "sp500",
    "severity": 0,
-   "issue": "0.03% TER since 1 Nov 2023, current at 31 Oct 2026; distributing line.",
+   "issue": "SPY5 0.03% (since Nov 2023), VUAA 0.07%, HSPD 0.09%, CSPX 0.07%; no in-window fee change. SPY (US-domiciled, excluded) waiver to 1 Feb 2027.",
    "url": "https://www.ssga.com/uk/en_gb/intermediary/etfs/state-street-spdr-sp-500-ucits-etf-dist-spy5-gy",
    "date": "2026-10-31"
   },
   {
    "target": "XNAS.L",
    "severity": 0,
-   "issue": "0.20% TER, physical; cheapest twins 0.13% are 7 bp cheaper, trigger not met. DWS notice unverified at T1.",
-   "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE000XC52910",
-   "date": "2026-10-29"
+   "issue": "TER 0.20%, physical. Cheapest twins UBS/Amundi Core at 0.13% (7 bp cheaper), trigger not met. DWS notice index shows no XNAS notice through 17 Nov; none found 21-27 Nov.",
+   "url": "https://etf.deutsche-am.com/en-no/information/etf-documents/notice-to-shareholders/",
+   "date": "2026-11-17"
   },
   {
-   "target": "UBS Nasdaq-100 UCITS ETF Acc (IE000SB4G4I4)",
+   "target": "ndx100",
    "severity": 0,
-   "issue": "Resolved: KID (20 Apr 2026) and factsheet (31 Oct 2026) give 0.13%, not 0.10%; gap to XNAS 7 bp, substitute rule not triggered.",
-   "url": "https://api.fundinfo.com/document/544cf8f3a672b342e1772bdb64a99aaf_148219/MR_DE_en_IE000SB4G4I4_YES_2026-10-31.pdf?apiKey=53baf9a3-cd29-4548-8a18-1bb76473cc9d",
-   "date": "2026-10-31"
-  },
-  {
-   "target": "Amundi Core Nasdaq-100 Acc (IE000A2YGZU5)",
-   "severity": 0,
-   "issue": "0.13% unhedged Acc; 0.22% is hedged/swap classes. ~EUR 9m AUM: liquidity/closure risk as substitute.",
-   "url": "https://www.test.de/Fonds-im-Test-Fuenf-Punkte-fuer-die-Besten-4331006-detail/investmentfonds2015projekt!IE000A2YGZU5/",
-   "date": "2026-08-31"
+   "issue": "UBS Nasdaq-100 Acc (IE000SB4G4I4) 0.13% per several third-party pages (extraETF stamped 25 Nov); 0.10% rendering unconfirmed. If KID showed 0.10%, gap to XNAS would be exactly 10 bp. Amundi Core 0.13% but ~EUR 9m AUM.",
+   "url": "https://extraetf.com/ch/etf-profile/IE000SB4G4I4",
+   "date": "2026-11-25"
   },
   {
    "target": "ndx100",
    "severity": 1,
-   "issue": "Invesco EQQQ and iShares CNDX still at 0.30%, 17 bp above cheapest twins; no UCITS response to US fee war.",
+   "issue": "Invesco EQQQ and iShares CNDX remain at 0.30%, 17 bp above cheapest twins; no Invesco UCITS response to fee war found.",
    "url": "https://www.justetf.com/ch-en/etf-profile.html?isin=IE0032077012",
    "date": "2026-10-27"
   },
   {
-   "target": "SPY",
-   "severity": 0,
-   "issue": "0.0945% cap under trustee waiver to 1 Feb 2027; US-domiciled, structurally excluded.",
-   "url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022316/d77353dex99a96.htm",
-   "date": "2026-01-23"
-  },
-  {
    "target": "sp500",
    "severity": 1,
-   "issue": "Watch, unchanged: US-domiciled lines for UAE non-treaty owner (30% WHT, US$60k NRA estate threshold, not indexed). No bill in window; Irish UCITS preference holds.",
-   "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
-   "date": "2026-09-29"
-  },
-  {
-   "target": "world",
-   "severity": 0,
-   "issue": "Section 899 dormant while side-by-side progresses (Sweden passed 25 Nov; France Senate amendment I-2770 25 Nov, not final). Notice 2026-61 extends 871(m) relief; treaty 15% WHT unchallenged.",
+   "issue": "Watch, unchanged: US-domiciled lines for UAE non-treaty owner (30% withholding, US$60k NRA estate threshold, not indexed). No bill in window; Irish UCITS preference holds. Section 899 dormant (Sweden passed side-by-side 25 Nov; France Senate amendment pending); Notice 2026-61 extends 871(m) relief.",
    "url": "https://oecdpillars.com/pillar-two-developments-tracker-2026/",
-   "date": "2026-11-27"
+   "date": "2026-11-25"
   },
   {
    "target": "QYLD.L",
    "severity": 0,
-   "issue": "TER and ongoing charges 0.45% (issuer page 25 Nov 2026, verifier-confirmed); 20 Nov roll near the money, strategy unchanged. Seed 0.45%; allocation 0%.",
-   "url": "https://globalxetfs.eu/en/funds/QYLD",
-   "date": "2026-11-25"
-  },
-  {
-   "target": "QYLU.L",
-   "severity": 0,
-   "issue": "Same fund as QYLD (USD Acc class): 0.45%. Information only.",
+   "issue": "Global X Nasdaq 100 Covered Call UCITS: TER/ongoing charges 0.45% as of 25 Nov 2026 (verifier-confirmed); 20 Nov roll strike 25850 vs ref 25832.90, strategy unchanged. Seed 0.45% for QYLD.L and QYLU.L. Allocation 0%, information only.",
    "url": "https://globalxetfs.eu/en/funds/QYLD",
    "date": "2026-11-25"
   },
   {
    "target": "IB1T.L",
    "severity": 0,
-   "issue": "0.15% waiver extended to 31 Dec 2027, 0.25% from 1 Jan 2028 (issuer page 27 Nov 2026, verifier-confirmed). Crypto excluded.",
+   "issue": "iShares page: TER 0.15% waiver to 31 Dec 2027, 0.25% from 1 Jan 2028 (verifier-confirmed). Seed 0.15%. Crypto excluded by owner.",
    "url": "https://www.ishares.com/uk/professionals/en/products/337088",
    "date": "2026-11-27"
   },
   {
    "target": "BTCW.L",
    "severity": 0,
-   "issue": "0.15% waiver to 31 Dec 2026, steps to 0.25% from 1 Jan 2027 unless extended; notice unfetched (403). Crypto excluded.",
+   "issue": "Seed 0.15% (waiver to 31 Dec 2026), steps to 0.25% from 1 Jan 2027 unless extended; notice not fetchable (403). Crypto excluded.",
    "url": "https://www.wisdomtree.com/gb/important-notices/2026/q1/wisdomtree-issuer-x-limited-announces-extension-of-waiver-in-management-fees",
    "date": "2026-03-26"
   },
   {
-   "target": "IBKR (commissions, FX, KID access)",
+   "target": "IBKR",
    "severity": 0,
-   "issue": "No in-window change found; IBKR pages returned 403, unverified.",
-   "url": "https://www.interactivebrokers.com/support/faq/content/1136192471",
-   "date": ""
+   "issue": "No in-window change to commissions, FX or KID access found; IBKR pages returned 403, so unverified at T1.",
+   "url": "https://www.daytrading.com/interactive-brokers-announces-simple-new-stock-pricing-system-in-europe",
+   "date": "2026-11-09"
   }
  ],
  "facts": [
   {
    "id": "EVT02-T1-F1",
-   "claim": "VWRA issuer page: OCF/TER 0.14%, NAV at closure 27 Nov 2026, no notice posted.",
+   "claim": "VWRA issuer page: OCF 0.14%, physical sampling, NAV at closure 27 Nov 2026, no notice posted.",
    "date": "2026-11-27",
    "source": "Vanguard UK",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
@@ -197,11 +164,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T1-F2",
-   "claim": "VWRA replication is physical, representative sampling.",
+   "claim": "VWRA invests physically in a representative sample of index constituents; OCF 0.14%.",
    "date": "2026-11-27",
    "source": "Vanguard UK",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
@@ -209,11 +176,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T1-F3",
-   "claim": "Background: FTSE All-World UCITS OCF cut 0.19% to 0.14% (effective ~28 Jul 2026).",
+   "claim": "Background: FTSE All-World UCITS ETF OCF cut 0.19% to 0.14% effective ~28 Jul 2026.",
    "date": "2026-08-02",
    "source": "Vanguard Switzerland",
    "url": "https://www.ch.vanguard/en/private-investor/insights/we-are-lowering-fees-on-one-of-our-most-popular-etfs",
@@ -221,11 +188,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F4",
-   "claim": "Background: Vanguard Funds plc AGM 10 Dec 2026 votes on UCITS VI liquidity-related constitutional changes; index/fees/distribution unchanged.",
+   "claim": "Investor Choice Programme registration from 16 Nov; AGM 10 Dec on UCITS VI constitutional changes; no change to index, fees or distribution.",
    "date": "2026-11-11",
    "source": "boerse-global.de",
    "url": "https://www.boerse-global.de/vanguard-ftse-all-world-etf-investor-choice-programme-ab-16-november/841610",
@@ -233,11 +200,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F5",
-   "claim": "Invesco FTSE All-World Acc factsheet (30 Jun 2026): ongoing charge 0.15%.",
+   "claim": "Invesco FTSE All-World Acc factsheet: ongoing charge 0.15%, physical.",
    "date": "2026-06-30",
    "source": "Invesco factsheet (analizy.pl mirror)",
    "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVII015_A_USD/KA/2026-06-30",
@@ -245,11 +212,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F6",
-   "claim": "Invesco UK page advertises FTSE All-World at 0.15% (stale stamp).",
+   "claim": "Invesco UK page advertises FTSE All-World ETF at 0.15% (stale stamp).",
    "date": "2025-01-27",
    "source": "Invesco UK",
    "url": "https://invesco.com/uk/en/invesco-ftse-all-world-ucits-etf.html",
@@ -257,23 +224,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F7",
-   "claim": "HL lists Invesco FTSE All-World Acc OCF 0.15% (undated figure).",
-   "date": "",
+   "claim": "HL lists Invesco FTSE All-World Acc OCF/TER 0.15% (undated).",
+   "date": "2026-11-29",
    "source": "Hargreaves Lansdown",
    "url": "https://www.hl.co.uk/shares/shares-search-results/i/invesco-ftse-all-world-ucits-etf-usd-acc/share-research",
    "quote": "Ongoing Charge (OCF/TER)0.15%",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F8",
-   "claim": "Background: Xtrackers FTSE All-World 1C (IE000L6ZMMC4) TER 0.07%, cheapest FTSE All-World tracker; DWS confirmation not fetched.",
+   "claim": "Xtrackers FTSE All-World 1C (IE000L6ZMMC4) TER 0.07%, cheapest FTSE All-World tracker; DWS release not fetched.",
    "date": "2026-10-29",
    "source": "justETF",
    "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000L6ZMMC4",
@@ -281,11 +248,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T1-F9",
-   "claim": "EDGAR: no Vanguard World Fund 497 since 17 Sep 2026 (null for VT in window).",
+   "claim": "No Form 497 by Vanguard World Fund (VT) since 17 Sep 2026: no VT supplement in window (null check).",
    "date": "2026-09-17",
    "source": "SEC EDGAR",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000052848&type=497&dateb=&owner=include&count=40",
@@ -293,11 +260,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F1",
-   "claim": "SPXS factsheet 30 Jun 2026: OCF 0.05% plus swap fee 0.07%.",
+   "claim": "SPXS factsheet: OCF 0.05% plus swap fee 0.07% (0.04% figure is stale 2024).",
    "date": "2026-06-30",
    "source": "Invesco factsheet",
    "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVI011_A_USD/KA/2026-06-30",
@@ -305,7 +272,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F2",
@@ -317,11 +284,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F3",
-   "claim": "SPXS swap fee already 0.07% in Sep 2025 factsheet.",
+   "claim": "Swap fee already 0.07% in Sep 2025 factsheet; no new change.",
    "date": "2025-09-30",
    "source": "Invesco factsheet",
    "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVI011_A_USD/KA/2025-09-30",
@@ -329,23 +296,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F4",
-   "claim": "SPXS unfunded swap with five counterparties.",
-   "date": "",
+   "claim": "SPXS unfunded swap, TER 0.05%, five counterparties.",
+   "date": "2026-11-29",
    "source": "justETF",
    "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
    "quote": "BofA Merrill Lynch|Goldman Sachs|J.P. Morgan|Morgan Stanley|Nomura",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F5",
-   "claim": "Invesco Markets plc umbrella prospectus dated 9 Sep 2026; SPXS 2026 supplement not found.",
+   "claim": "Invesco Markets plc umbrella prospectus dated 9 Sep 2026; SPXS supplement not found.",
    "date": "2026-09-09",
    "source": "Borsa Italiana",
    "url": "https://www.borsaitaliana.it/CAETF/2026-10618-SUPPLEMENTS-81fd96d7-8e2d-49dc-9b51-9ce352e43eea.pdf",
@@ -353,19 +320,19 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F6",
-   "claim": "SPY5 TER cut to 0.03% effective 1 Nov 2023.",
+   "claim": "SPY5 TER cut 0.09% to 0.03% effective 1 Nov 2023 (background).",
    "date": "2023-10-23",
-   "source": "State Street press release",
+   "source": "State Street",
    "url": "https://newsroom.statestreet.com/press-releases/press-release-details/2023/State-Street-Global-Advisors-reduces-TERs-on-SPDR-SP-500-ETFs/default.aspx",
    "quote": "effective from Wednesday 1 November 2023",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F7",
@@ -377,35 +344,35 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F8",
-   "claim": "HSPD OCF 0.090% (31 Oct 2026).",
+   "claim": "HSPD OCF 0.090% (31 Oct 2026 factsheet).",
    "date": "2026-10-31",
-   "source": "HSBC AM factsheet",
+   "source": "HSBC AM",
    "url": "https://www.assetmanagement.hsbc.co.uk/api/v1/download/document/ie00b5kqng97/gb/en/factsheet",
-   "quote": "Ongoing charge figure² 0.090%",
+   "quote": "Ongoing charge figure 0.090%",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F9",
    "claim": "XSPU TER 0.15%, unfunded swaps.",
-   "date": "",
+   "date": "2026-11-29",
    "source": "justETF",
    "url": "https://www.justetf.com/de-en/etf-profile.html?isin=LU0490618542",
    "quote": "The ETF's TER (total expense ratio) amounts to 0.15% p.a.",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F10",
-   "claim": "VUAA OCF/TER 0.07% (snapshot 31 Oct 2026).",
+   "claim": "VUAA OCF/TER 0.07% (31 Oct 2026 snapshot).",
    "date": "2026-10-31",
    "source": "Vanguard UK",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9694/sp-500-ucits-etf-usd-accumulating",
@@ -413,11 +380,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T2-F11",
-   "claim": "SPY expense cap 0.0945% via trustee waiver to 1 Feb 2027.",
+   "claim": "SPY trustee fee waiver caps expenses at 0.0945% until 1 Feb 2027 (Jan 2026 filing).",
    "date": "2026-01-23",
    "source": "SEC EDGAR",
    "url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022316/d77353dex99a96.htm",
@@ -425,11 +392,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F1",
-   "claim": "UBS Nasdaq-100 Acc 0.13% TER on page with price stamp 25.11.2026, CHF 562m.",
+   "claim": "UBS Nasdaq-100 Acc (IE000SB4G4I4) TER 0.13%, physical, CHF 562m; page stamped 25 Nov 2026.",
    "date": "2026-11-25",
    "source": "extraETF",
    "url": "https://extraetf.com/ch/etf-profile/IE000SB4G4I4",
@@ -437,7 +404,7 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F2",
@@ -449,7 +416,7 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F3",
@@ -461,23 +428,23 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F4",
-   "claim": "Amundi 0.22% belongs to CHF-hedged/swap classes.",
-   "date": "",
+   "claim": "0.22% belongs to Amundi CHF-hedged and swap classes, not unhedged Acc.",
+   "date": "2026-11-29",
    "source": "justETF",
    "url": "https://www.justetf.com/en-be/etf-profile.html?isin=IE0005KLWSI2",
    "quote": "The ETF's TER (total expense ratio) amounts to 0.22% p.a.",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F5",
-   "claim": "Stiftung Warentest: Amundi Core Nasdaq-100 Acc ongoing charges 0.13%.",
+   "claim": "Stiftung Warentest: Amundi Core Nasdaq-100 Acc ongoing charges 0.13% (31 Aug 2026).",
    "date": "2026-08-31",
    "source": "test.de",
    "url": "https://www.test.de/Fonds-im-Test-Fuenf-Punkte-fuer-die-Besten-4331006-detail/investmentfonds2015projekt!IE000A2YGZU5/",
@@ -485,11 +452,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F6",
-   "claim": "EQQQ TER 0.30%, no fee cut.",
+   "claim": "EQQQ TER 0.30%, ~EUR 11.8bn; no fee cut.",
    "date": "2026-10-27",
    "source": "justETF",
    "url": "https://www.justetf.com/ch-en/etf-profile.html?isin=IE0032077012",
@@ -497,19 +464,19 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T3-F7",
-   "claim": "Cross-issuer table: UBS/Amundi 0.13% cheapest; XNAS 0.20%; EQQQ/CNDX 0.30% (undated).",
-   "date": "",
+   "claim": "Cross-issuer table: cheapest Nasdaq-100 UCITS at 0.13%, XNAS 0.20%, EQQQ/CNDX 0.30% (undated).",
+   "date": "2026-11-29",
    "source": "bull-run.org",
    "url": "https://bull-run.org/etfs/index/NASDAQ100",
    "quote": "| Amundi Core Nasdaq-100 UCITS ETF USD Acc | IE000A2YGZU5 | Ireland | 0.13% | — | XETRA |",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F1",
@@ -521,11 +488,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": "page_reachable_quote_not_located"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F2",
-   "claim": "France's Senate adopted amendment I-2770 restoring elective side-by-side relief (not final).",
+   "claim": "French Senate adopted amendment I-2770 restoring side-by-side relief (not final).",
    "date": "2026-11-27",
    "source": "oecdpillars.com",
    "url": "https://oecdpillars.com/pillar-two-developments-tracker-2026/",
@@ -533,11 +500,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F3",
-   "claim": "Background: Section 899 dropped after G7 pledge; revival threatened if Europe fails to exempt US firms.",
+   "claim": "Background: Section 899 dropped after G7 pledge; revivable if Europe fails to exempt US firms.",
    "date": "2025-09-12",
    "source": "Real Estate Roundtable",
    "url": "https://www.rer.org/treasury-briefs-lawmakers-on-ob3-act-tax-cuts-as-section-899-debate-resurfaces/",
@@ -545,11 +512,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F4",
-   "claim": "IRS Notice 2026-61 extends 871(m) transition relief two years.",
+   "claim": "IRS Notice 2026-61 extends 871(m) phase-in relief two years.",
    "date": "2026-09-21",
    "source": "IRS",
    "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
@@ -557,11 +524,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F5",
-   "claim": "NRA estate threshold US$60k, not indexed.",
+   "claim": "NRA estate threshold US$60k, not indexed; no bill in window.",
    "date": "2026-09-29",
    "source": "Taxes for Expats",
    "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
@@ -569,11 +536,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T4-F6",
-   "claim": "Irish UCITS pay 15% US dividend WHT under treaty.",
+   "claim": "Irish UCITS pay 15% US dividend withholding under treaty; unchanged.",
    "date": "2026-07-15",
    "source": "Taxes for Expats",
    "url": "https://www.taxesforexpats.com/articles/investments/ucits-etf-withholding-tax.html",
@@ -581,23 +548,23 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T5-F1",
-   "claim": "Global X Nasdaq 100 Covered Call UCITS (QYLD/QYLU): TER 0.45%, ongoing charges 0.45%, swap fee -0.02%, as of 25 Nov 2026.",
+   "claim": "Global X Nasdaq 100 Covered Call UCITS (QYLD/QYLU): TER and ongoing charges 0.45% as of 25 Nov 2026; swap fee -0.02%.",
    "date": "2026-11-25",
    "source": "Global X ETFs Europe",
    "url": "https://globalxetfs.eu/en/funds/QYLD",
-   "quote": "Total Expense Ratio 0.45 % Ongoing Charges ? 0.45 %",
+   "quote": "Total Expense Ratio: 0.45% ... Ongoing Charges: 0.45%",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T5-F2",
-   "claim": "QYLU LN = USD Acc IE00BM8R0H36; QYLD LN = USD Dist IE00BM8R0J59, monthly distributions.",
+   "claim": "QYLU LN = USD Acc IE00BM8R0H36; QYLD LN = USD Dist IE00BM8R0J59, monthly.",
    "date": "2026-11-25",
    "source": "Global X ETFs Europe",
    "url": "https://globalxetfs.eu/en/funds/QYLD",
@@ -605,23 +572,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T5-F3",
-   "claim": "Strategy unchanged; 20 Nov roll reference 25832.90, new strike 25850.00 (near the money).",
+   "claim": "20 Nov 2026 roll: reference 25832.90, strike 25850.00; strategy unchanged.",
    "date": "2026-11-20",
    "source": "Global X ETFs Europe",
    "url": "https://globalxetfs.eu/en/funds/QYLD",
    "quote": "follows a synthetic strategy, in which the Fund seeks to replicate a buy-write index by selling covered calls",
    "tier": "T1",
    "kind": "fact",
-   "in_window": false,
-   "verified": "confirmed_by_verifier"
+   "in_window": true,
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T5-F4",
-   "claim": "IB1T TER waiver to 0.15% runs to 31 Dec 2027.",
+   "claim": "IB1T TER waiver to 31 Dec 2027 at 0.15%; earlier snippets said 31 Dec 2026.",
    "date": "2026-11-27",
    "source": "iShares UK",
    "url": "https://www.ishares.com/uk/professionals/en/products/337088",
@@ -629,7 +596,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T5-F5",
@@ -641,25 +608,25 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "confirmed_by_verifier"
+   "verified": "confirmed"
   },
   {
    "id": "EVT02-T5-F6",
    "claim": "BTCW TER 0.15% (undated).",
-   "date": "",
+   "date": "2026-11-29",
    "source": "justETF",
    "url": "https://www.justetf.com/en/etf-profile.html?isin=GB00BJYDH287",
    "quote": "The ETN's TER (total expense ratio) amounts to 0.15% p.a.",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T5-F7",
-   "claim": "Background: BTCW waiver extended to 31 Dec 2026; 0.25% from 1 Jan 2027 (notice page 403, snippet only).",
+   "claim": "BTCW waiver extended to 31 Dec 2026; 0.25% thereafter (notice 403, snippet only).",
    "date": "2026-03-26",
-   "source": "WisdomTree (unfetched)",
+   "source": "WisdomTree",
    "url": "https://www.wisdomtree.com/gb/important-notices/2026/q1/wisdomtree-issuer-x-limited-announces-extension-of-waiver-in-management-fees",
    "quote": "wisdomtree issuer x limited announces extension of waiver in management fees",
    "tier": "T1",
@@ -669,7 +636,7 @@
   },
   {
    "id": "EVT02-T6-F1",
-   "claim": "VWRA LSE listing continues among six venues; no delisting/merger notice (27 Nov 2026).",
+   "claim": "VWRA page (27 Nov 2026): ISIN IE00BK5BQT80, LSE among six venues, OCF 0.14%, no delisting/merger notice.",
    "date": "2026-11-27",
    "source": "Vanguard UK",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/vanguard-ftse-all-world-ucits-etf-usd-accumulating",
@@ -677,11 +644,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T6-F2",
-   "claim": "Background: Amundi delists 26 classes from LSE effective 9 Nov 2026; not a liquidation.",
+   "claim": "Amundi delisting 26 classes from LSE effective 9 Nov 2026; not a liquidation.",
    "date": "2026-08-03",
    "source": "WebDisclosure",
    "url": "https://www.webdisclosure.com/article/amundi-asset-management-to-delist-26-ucits-etf-classes-from-lse-wgCHRYTTkE2",
@@ -689,11 +656,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
    "id": "EVT02-T6-F3",
-   "claim": "Background: Investment Week on Amundi LSE delistings; no Vanguard/Invesco/Xtrackers line named.",
+   "claim": "Investment Week on Amundi LSE delistings; no Vanguard/Invesco/Xtrackers line named.",
    "date": "2026-08-03",
    "source": "Investment Week",
    "url": "https://www.investmentweek.co.uk/news/4533807/amundi-delists-26-etf-share-classes-usd79m-global-tracker-london-market",
@@ -701,210 +668,315 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
-   "id": "EVT02-R2-U1",
-   "claim": "UBS Nasdaq-100 Acc PRIIPs KID (20 Apr 2026): costs 0.13% p.a., not 0.10%.",
-   "date": "2026-04-20",
-   "source": "UBS AM KID (fundinfo)",
-   "url": "https://api.fundinfo.com/document/d7712edf3091cfdcd76df20a95d7f062_93072/PRP_DE_de_IE000SB4G4I4_YES_2026-04-20.pdf?apiKey=53baf9a3-cd29-4548-8a18-1bb76473cc9d",
-   "quote": "0.13% des Wertes Ihrer Anlage pro Jahr.",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-U2",
-   "claim": "UBS monthly factsheet 31 Oct 2026: TER (flat fee) 0.13%.",
+   "id": "EVT02-T7-F1",
+   "claim": "justETF: UBS Nasdaq-100 Acc TER 0.13%; factsheet 31 Oct 2026.",
    "date": "2026-10-31",
-   "source": "UBS AM factsheet (fundinfo)",
-   "url": "https://api.fundinfo.com/document/544cf8f3a672b342e1772bdb64a99aaf_148219/MR_DE_en_IE000SB4G4I4_YES_2026-10-31.pdf?apiKey=53baf9a3-cd29-4548-8a18-1bb76473cc9d",
-   "quote": "TER (flat fee) 0.13%",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-U3",
-   "claim": "finanzen.net (price stamp 27.11.26) lists TER 0.13%.",
-   "date": "2026-11-27",
-   "source": "finanzen.net",
-   "url": "https://www.finanzen.net/etf/ubs-nasdaq-100-ucits-etf-usd-acc-ie000sb4g4i4",
-   "quote": "Total Expense Ratio (TER) 0,13 %",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": true,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-U4",
-   "claim": "justETF: UBS Nasdaq-100 Acc TER 0.13%.",
-   "date": "2026-10-30",
    "source": "justETF",
-   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000SB4G4I4",
+   "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE000SB4G4I4",
    "quote": "The ETF's TER (total expense ratio) amounts to 0.13% p.a.",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
-   "id": "EVT02-R2-S1",
-   "claim": "SPXS TER 0.05%, unfunded swap, ~EUR 36.5bn.",
-   "date": "2026-10-29",
-   "source": "justETF",
-   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
-   "quote": "TER (total expense ratio) amounts to 0.05% p.a.",
+   "id": "EVT02-T7-F2",
+   "claim": "test.de: UBS Nasdaq-100 USD acc ongoing charges 0.13% (31 Dec 2025).",
+   "date": "2025-12-31",
+   "source": "test.de",
+   "url": "https://www.test.de/Fonds-im-Test-Fuenf-Punkte-fuer-die-Besten-4331006-detail/investmentfonds2015projekt!IE000SB4G4I4/",
+   "quote": "0,13 % (31.12.2025)",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
-   "id": "EVT02-R2-S2",
-   "claim": "CSPX TER 0.07%, physical.",
-   "date": "",
-   "source": "justETF",
-   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B5BMR087",
-   "quote": "The ETF's TER (total expense ratio) amounts to 0.07% p.a.",
+   "id": "EVT02-T7-F3",
+   "claim": "extraETF: UBS Nasdaq-100 Acc TER 0.13%; 25 Nov stamp may relate to performance only.",
+   "date": "2026-11-25",
+   "source": "extraETF",
+   "url": "https://extraetf.com/etf-profile/IE000SB4G4I4",
+   "quote": "Der UBS Nasdaq-100 UCITS ETF (Acc) hat eine Gesamtkostenquote (TER) in Höhe von 0,13 % p.a.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T7-F4",
+   "claim": "HL: QQQA OCF/TER 0.13% (undated).",
+   "date": "2026-11-29",
+   "source": "Hargreaves Lansdown",
+   "url": "https://www.hl.co.uk/shares/shares-search-results/u/ubs-nasdaq-100-ucits-etf-usd-acc-gbp/company-information",
+   "quote": "Ongoing Charge (OCF/TER)0.13%",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
   },
   {
-   "id": "EVT02-R2-S3",
-   "claim": "SPY5 TER 0.03%, physical.",
-   "date": "2026-10-30",
-   "source": "justETF",
-   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B6YX5C33",
-   "quote": "The ETF's TER (total expense ratio) amounts to 0.03% p.a.",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-S4",
-   "claim": "SPXS yearly tracking difference -0.4% in 2025 and 2024 (outperformed index).",
-   "date": "",
-   "source": "trackingdifferences.com",
-   "url": "https://www.trackingdifferences.com/ETF/ISIN/IE00B3YCGJ38",
-   "quote": "2025: -0,4",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-S5",
-   "claim": "CSPX yearly TD -0.2% 2020-2025.",
-   "date": "",
-   "source": "trackingdifferences.com",
-   "url": "https://www.trackingdifferences.com/ETF/ISIN/IE00B5BMR087",
-   "quote": "Je weiter rechts er ist, desto größer (schlechter) ist die Tracking Difference.",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-S6",
-   "claim": "SPY5 yearly TD -0.2% 2025 and 2024.",
-   "date": "",
-   "source": "trackingdifferences.com",
-   "url": "https://www.trackingdifferences.com/ETF/ISIN/IE00B6YX5C33",
-   "quote": "Die Fondsgesellschaft SPDR weist eine Gesamtkostenquote (TER) von 0,03% pro Jahr aus.",
-   "tier": "T3",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "EVT02-R2-V1",
-   "claim": "Vanguard Funds plc circular/AGM notice dated 6 Nov 2026; AGM 10 Dec 2026, proxy deadline 9 Dec.",
-   "date": "2026-11-06",
-   "source": "Vanguard Funds plc circular",
-   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
-   "quote": "on 10 December 2026 at 3.00 pm (Irish time)",
+   "id": "EVT02-T7-F5",
+   "claim": "UBS 5 May 2026 fee cuts did not include Nasdaq-100.",
+   "date": "2026-05-05",
+   "source": "UBS AM",
+   "url": "https://www.ubs.com/ch/en/assetmanagement/about/news/2026-news-articles/etfs-and-core-range.html",
+   "quote": "UBS Core MSCI USA UCITS ETF 0.06% 0.03%",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "confirmed_by_verifier"
+   "verified": "not_checked"
   },
   {
-   "id": "EVT02-R2-V2",
-   "claim": "Special Resolution 3 amends M&A for UCITS VI LMT rules (Directive 2024/927); industry-wide.",
+   "id": "EVT02-T8-F1",
+   "claim": "SPXS swaps reference S&P 500 gross TR; swap fee set against gross index (withholding edge).",
+   "date": "2026-11-25",
+   "source": "WebEconomia",
+   "url": "https://www.webeconomia.it/etf/scheda/invesco-sp-500-ucits-etf-9/",
+   "quote": "La commissione di swap pagata dal fondo è relativa a questo indice di rendimento totale lordo",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F2",
+   "claim": "SPXS TER 0.05%; manager may receive up to 0.035% of swap notional from counterparties.",
+   "date": "2026-11-25",
+   "source": "WebEconomia",
+   "url": "https://www.webeconomia.it/etf/scheda/invesco-sp-500-ucits-etf-9/",
+   "quote": "il Gestore può ricevere un contributo commissionale annuale fino allo 0,035% dell'importo nozionale",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F3",
+   "claim": "CSPX TER 0.07% (third party).",
+   "date": "2026-11-29",
+   "source": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B5BMR087",
+   "quote": "TER 0.07% p.a. Distribution policy Accumulating Replication Physical Fund size EUR 135,557 m",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F4",
+   "claim": "SPXS EUR returns 2025 +4.12%, 2024 +32.86%.",
+   "date": "2026-11-29",
+   "source": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
+   "quote": "1 year +14.16% 3 years +65.80% 5 years +74.67% Since inception (MAX) +891.11% 2025 +4.12% 2024 +32.86%",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F5",
+   "claim": "CSPX EUR returns 2025 +3.96%, 3y +65.03%; SPXS ahead ~16 bp (2025), ~77 bp cum 3y, -4 bp trailing 1y.",
+   "date": "2026-11-29",
+   "source": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B5BMR087",
+   "quote": "1 year +14.20% 3 years +65.03% 5 years +73.08% Since inception (MAX) +832.30% 2025 +3.96% 2024 +32.62%",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F6",
+   "claim": "SPY5 2025 +3.97%, 3y +65.12%; SPXS ahead ~15 bp (2025), ~68 bp cum 3y, ~1 bp trailing 1y.",
+   "date": "2026-11-29",
+   "source": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B6YX5C33",
+   "quote": "The performance numbers include distributions/dividends (if there are any). By default, the total performance of the ETF is displayed.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F7",
+   "claim": "extraETF SPXS headline TD -0.31%, period unspecified; unusable for trigger.",
+   "date": "2026-11-29",
+   "source": "extraETF",
+   "url": "https://extraetf.com/de/etf-profile/IE00B3YCGJ38?tab=td",
+   "quote": "berechnet anhand der Index- und NAV-Kurse in USD",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T8-F8",
+   "claim": "Invesco Markets plc prospectus 9 Sep 2026; SPXS supplement not found.",
+   "date": "2026-09-09",
+   "source": "Borsa Italiana",
+   "url": "https://www.borsaitaliana.it/CAETF/2026-10618-SUPPLEMENTS-81fd96d7-8e2d-49dc-9b51-9ce352e43eea.pdf",
+   "quote": "the Prospectus is dated 9 September 2026",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T9-F1",
+   "claim": "Vanguard Funds plc AGM circular dated 6 Nov 2026; AGM 10 Dec 2026, proxy deadline 9 Dec.",
    "date": "2026-11-06",
-   "source": "Vanguard Funds plc circular",
+   "source": "Vanguard Funds plc",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "Ireland, on 10 December 2026 at 3.00 pm (Irish time)",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "page_exists_text_not_extractable"
+  },
+  {
+   "id": "EVT02-T9-F2",
+   "claim": "Resolution 3 amends M&A for UCITS VI LMT requirements; no tool activated on a named fund.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc",
    "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
    "quote": "The proposed updates will incorporate enhanced provisions relating to liquidity management tools for the purposes of effective liquidity risk management.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "page_exists_text_not_extractable"
   },
   {
-   "id": "EVT02-R2-V3",
-   "claim": "Existing 10% redemption gate (Art. 21(k)) is conformed, not newly introduced.",
+   "id": "EVT02-T9-F3",
+   "claim": "Marked-up Articles include a 10% primary-market redemption gate (standard; APs only; new vs existing unclear).",
    "date": "2026-11-06",
-   "source": "Vanguard Funds plc circular",
+   "source": "Vanguard Funds plc",
    "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
-   "quote": "the Manager may reduce each such request for redemption or conversion of Participating Shares of the relevant Fund pro rata",
+   "quote": "represent 10% or more of the Net Asset Value of the Fund in question or 10% or more of the total number of Participating Shares",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "page_exists_text_not_extractable"
   },
   {
-   "id": "EVT02-R2-V4",
-   "claim": "Suspension article reworded to apply equally to all classes; no swing pricing or anti-dilution levy in mark-up.",
+   "id": "EVT02-T9-F4",
+   "claim": "Amended Articles effective [ ] December 2026, after vote.",
    "date": "2026-11-06",
-   "source": "Vanguard Funds plc circular",
+   "source": "Vanguard Funds plc",
    "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
-   "quote": "Any such suspension of the valuation, or issue, redemption and conversion of Shares shall apply equally to all Classes of the relevant Fund.",
+   "quote": "effective [ ] December 2026",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "partially_confirmed_terms_absent"
+   "verified": "page_exists_text_not_extractable"
   },
   {
-   "id": "EVT02-R2-V5",
-   "claim": "Amended M&A effective on an unfixed December 2026 date; operational LMT choice comes later in the prospectus.",
-   "date": "2026-11-06",
-   "source": "Vanguard Funds plc circular",
-   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
-   "quote": "10 December 2026, effective [ ] December 2026",
+   "id": "EVT02-T9-F5",
+   "claim": "Investor Choice notice (10 Nov 2026): proxy-voting programme ~1 Mar-30 Jun 2027; no fee/index/dealing change.",
+   "date": "2026-11-10",
+   "source": "Vanguard Funds plc",
+   "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+   "quote": "The Investor Choice Programme is expected to begin on or around 1 March 2027 (the \"Effective Date\") and end on 30 June 2027.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T10-F1",
+   "claim": "DWS notice index: no notice dated 21-27 Nov; latest 16-17 Nov, none on Nasdaq 100 (first page only).",
+   "date": "2026-11-17",
+   "source": "DWS Xtrackers",
+   "url": "https://etf.deutsche-am.com/en-no/information/etf-documents/notice-to-shareholders/",
+   "quote": "16/11/2026 – Xtrackers (IE) plc – Borsa Italiana share class delistings",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T10-F2",
+   "claim": "16 Nov Xtrackers delisting notice covers ten ESG/green funds on Borsa Italiana; not XNAS.",
+   "date": "2026-11-16",
+   "source": "Xtrackers (IE) plc",
+   "url": "https://etf.deutsche-am.com/download/asset/63fa2b27-45f4-4acc-8138-6a308c378be5",
+   "quote": "For the avoidance of doubt, the De-listing Share Classes will not be terminated or compulsorily redeemed.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T10-F3",
+   "claim": "Invesco Markets plc routine NAV RNS 24 Nov for a sister fund; no SPXS structural notice found.",
+   "date": "2026-11-24",
+   "source": "6ix.com RNS relay",
+   "url": "https://6ix.com/news/net-asset-values-31825",
+   "quote": "NAV PER SHARE: USD:99.4739",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T11-F1",
+   "claim": "IBKR European pricing: 3 EUR/GBP up to 6,000 then 0.05%; no new change.",
+   "date": "2026-11-09",
+   "source": "DayTrading.com",
+   "url": "https://www.daytrading.com/interactive-brokers-announces-simple-new-stock-pricing-system-in-europe",
+   "quote": "The broker's fees stay standard at 3 EUR/GBP for any trade worth up to 6,000 EUR/GBP",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T11-F2",
+   "claim": "IBKR UAE clients can fund in AED via FAB account.",
+   "date": "2026-11-15",
+   "source": "BrokerMatch.ae",
+   "url": "https://www.brokermatch.ae/articles/interactive-brokers-launches-aed-funding-uae",
+   "quote": "UAE clients fund in dirhams through an AED account IBKR holds with First Abu Dhabi Bank.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "EVT02-T11-F3",
+   "claim": "IBKR: retail clients trade PRIIPs only when a KID is available (non-EEA application unclear).",
+   "date": "2026-10-07",
+   "source": "Banker on Wheels",
+   "url": "https://www.bankeronwheels.com/kid-etf-registration-priips-ucits/",
+   "quote": "Retail clients can trade packaged retail products only if an appropriate KID is available.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
   }
  ],
  "open_threads": [
-  "XNAS.L and SPXS.L issuer/RNS notices 21-27 Nov unverified at T1",
+  "UBS Nasdaq-100 Acc KID ongoing charges (0.13% vs rumoured 0.10%)",
+  "SPXS 2026 supplement and realised tracking difference vs SPY5/CSPX",
+  "Post-AGM (10 Dec) Vanguard prospectus: any swing pricing/anti-dilution levy on VWRA",
+  "Invesco RNS/shareholder notices for SPXS 21-27 Nov not found at T1",
   "IBKR pricing, FX and KID-access pages returned 403",
-  "Vanguard prospectus update after the 10 Dec AGM: which LMTs (swing pricing, levies) are actually adopted for VWRA",
-  "France Finance Bill amendment I-2770 final vote and EU status: condition for reviving Section 899",
-  "Xtrackers FTSE All-World 1C 0.07% DWS confirmation and tracking difference vs VWRA",
-  "BTCW waiver ends 31 Dec 2026 (crypto excluded)",
-  "IB1T waiver extension: dated notice not found (crypto excluded)",
-  "Global X ICAV supplementary prospectus of 1 Oct 2026 not read",
-  "Amundi LSE delisting list (effective 9 Nov): check substitutes lost an LSE line",
-  "CSPX TER 0.07% issuer confirmation; SPXS 2026 fund supplement not found"
+  "France Finance Bill amendment I-2770 final vote; condition for Section 899 revival",
+  "Xtrackers FTSE All-World 1C 0.07% issuer confirmation",
+  "BTCW waiver ends 31 Dec 2026; IB1T extension press release not found (crypto excluded)",
+  "Global X ICAV supplementary prospectus of 1 Oct 2026 not read"
  ],
  "verifier_changes": [
-  "No score was +/-2 and no severity was 2+, so no mandatory downgrades; all three group scores stay 0.",
-  "Confidence lowered high -> low on global_equity, us_large_broad, tech_ai_semis (pillar stopped unsaturated: cap |1|, low).",
-  "Spot-checked 6 cited URLs (VWRA page, Global X QYLD page, iShares IB1T page, Vanguard AGM circular PDF, oecdpillars tracker, extraETF UBS page): all reachable (HTTP 200); quotes and in-window dates confirmed for VWRA 0.14%/27 Nov, QYLD 0.45%/25 Nov and 20 Nov roll, IB1T waiver to 31 Dec 2027, France I-2770 25 Nov, UBS 0.13%/25.11.2026, AGM 10 Dec. Sweden 25 Nov quote not located in the page text; circular has no swing-pricing/anti-dilution wording.",
-  "UBS Nasdaq-100 0.10% thread closed: round-2 KID and Oct factsheet give 0.13%; severity stays 0, open thread removed.",
-  "Vanguard AGM severity 1 kept but re-sourced from T3 boerse-global to the T1 circular; issue text updated (existing gate conformed, no swing pricing/levy).",
-  "SPXS severity lowered 1 -> 0: round-2 tracking-difference data (SPXS -0.4% vs SPY5 -0.2%) removes the near-trigger concern.",
-  "Duplicate fact IDs (F1.. repeated per thread) renamed to EVT02-T1..T6 / EVT02-R2-U/S/V; group fact_ids remapped; tech group adds UBS KID facts.",
-  "Facts without a page date set date='' and in_window=false; justETF 'date' 2026-11-29 retrieval stamps removed.",
-  "Severity targets mapped to line tickers or sleeves (world/sp500/ndx100) where possible."
+  "No score of +/-2 and no severity of 2+ in the lead result, so no downgrades of that kind were needed.",
+  "Confidence lowered from high to low on global_equity, us_large_broad and tech_ai_semis (pillar unsaturated cap); all scores stay 0 (within |1| cap).",
+  "Spot-checked 4 URLs: Vanguard VWRA page (0.14%, physical sampling, 'At closure 27 Nov 2026' for NAV confirmed; OCF itself undated on page), Global X QYLD page (0.45% TER/OC dated 25 Nov 2026, 20 Nov roll strike 25850 confirmed), iShares IB1T page (waiver to 31 Dec 2027 and 0.25% from 1 Jan 2028 quotes confirmed verbatim, price 27 Nov 2026), Vanguard AGM circular PDF (exists; text not extractable by fetch tool, quotes unverified).",
+  "Replaced the T3 boerse-global URL on the VWRA AGM watch with the T1 issuer circular (dated 6 Nov 2026), reflecting the explorer finding that the gate is a standard 10% primary-market gate.",
+  "Assigned unique fact IDs EVT02-T{explorer}-F{n}; lead facts had duplicate F-numbers across explorers.",
+  "Added the SPXS-vs-SPY5/CSPX realised-return facts and the DWS null check to us_large_broad and tech_ai_semis fact_ids; each group has 2+ valid dated sources.",
+  "Event targets normalised to line tickers or sleeve names (world/sp500/ndx100)."
  ]
 }

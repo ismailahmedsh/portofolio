@@ -1,6 +1,7 @@
 {
   "pillar_id": "NWS13",
   "week": "2026-W48",
+  "window": "2026-11-21/2026-11-27",
   "saturated": false,
   "rounds": 2,
   "explorers": 10,
@@ -9,8 +10,8 @@
       "group": "energy_oil",
       "score": 0,
       "confidence": "low",
-      "rationale": "The November slide was supply-driven: the war premium unwound as Gulf exports recovered (still about 24% below pre-war per CNBC/Kpler) and surplus forecasts firmed. US demand held, with T1 product supplied at 21.24 mb/d. Bearish supply evidence: record US output of 14.07 mb/d, a commercial build and a faster SPR draw (T1, verified). Upside risk: in-window Hormuz mine strikes (T2 CNBC 24 Nov, verified) and an in-window price rebound. The OPEC+ Q1 2027 rollover is a T3-relayed leak only. The two-way risks offset. Confidence was capped at low because the pillar is unsaturated.",
-      "falsifier": "-1 if the official OPEC+ outcome is a surprise hike or quota breakdown, or if T2 sources confirm normalised Hormuz flows while the SPR draw continues. +1 if Houthi strikes disrupt loadings at Yanbu or Jeddah, or T2 confirms a material fall in Hormuz transits.",
+      "rationale": "Unchanged at 0. The November slide was supply-driven (a Gulf war-premium unwind with recovering exports). US demand held (product supplied 21.24 mb/d, T1), and record US output, a commercial build and a faster SPR draw add bearish supply evidence. Against that, in-window Hormuz mine strikes (CNBC 24 Nov, verified) and a late-week rebound left Brent slightly up for the week. The OPEC+ Q1 2027 rollover is a T3-relayed leak only. Confidence was capped from medium to low because the pillar is unsaturated.",
+      "falsifier": "-1 if the official OPEC+ outcome is a surprise hike, quota breakdown or Iraq exit, or if T2 confirms Hormuz flows normalising while the SPR draw continues. +1 if Houthi strikes disrupt Yanbu or Jeddah loadings, or Hormuz transits fall materially on T2 confirmation.",
       "fact_ids": [
         "O-F1",
         "O-F2",
@@ -34,8 +35,8 @@
       "group": "commodities_broad",
       "score": 0,
       "confidence": "low",
-      "rationale": "Energy dominates the broad baskets and its picture is balanced, with an in-window rebound. Base metals were mixed (LME copper +0.7%, aluminium -6.3%, T3). Precious metals bounced from 15-month lows against a hawkish Fed and a strong dollar (T3). No BCOM or GSCI index-level source was found.",
-      "falsifier": "-1 if T2 confirms an oil surplus together with a sustained dollar rally after a hawkish 9 Dec FOMC. +1 on a confirmed Gulf or Red Sea supply shock or a sizeable China stimulus.",
+      "rationale": "Energy dominates the broad baskets and its picture is balanced: a supply-driven slide with an in-window rebound. Base metals were mixed (copper ~flat, aluminium -6.3%, T3), and precious metals bounced from 15-month lows against a hawkish Fed and a strong dollar (T3). No index-level source was found.",
+      "falsifier": "-1 on T2-confirmed oil surplus plus a sustained dollar rally after a hawkish 9 Dec FOMC. +1 on a confirmed Gulf or Red Sea supply shock or a sizeable China stimulus.",
       "fact_ids": [
         "O-F1",
         "O-F9",
@@ -52,8 +53,8 @@
       "group": "materials_mining_metals",
       "score": 0,
       "confidence": "low",
-      "rationale": "Chinese construction demand is weak in T1 background data (FAI -8.1%, property investment -21.6%, new starts -24.4%). NBS shows spot copper down 1.8%. No stimulus is visible after 10 Nov. LME copper was flat with rising stocks and aluminium fell 6% (T3). Unchanged from last week.",
-      "falsifier": "+1 if T1 or T2 confirms a late-November China property or infrastructure package or an earlier Section 232 refined-copper tariff. -1 if T2 ties the 25 Nov metals drop to a China-negative policy.",
+      "rationale": "T1 China construction data are weak (FAI -8.1%, property investment -21.6%, new starts -24.4%), and NBS spot copper fell 1.8% for 11-20 Nov. No stimulus was found. LME copper was flat with rising stocks and aluminium fell 6% (T3). Unchanged.",
+      "falsifier": "+1 if T1 or T2 confirms a late-November State Council or Politburo property or infrastructure package, or an earlier Section 232 refined-copper tariff. -1 if T2 ties the 25 Nov metals drop to China-negative policy.",
       "fact_ids": [
         "C-F1",
         "C-F2",
@@ -69,8 +70,8 @@
       "group": "gold_precious",
       "score": 0,
       "confidence": "low",
-      "rationale": "All in-window evidence is T3 (Kitco). The hawkish headwinds (97% priced hike, PCE 3.8%, dollar near a 22-month high) are offset by the bounce from a 15-month low, a hike that looks fully priced, and no confirmed official selling (RBI unchanged). The WGC November data are not yet out.",
-      "falsifier": "-1 if T1 or T2 confirms sovereign selling or WGC shows large western ETF outflows. +1 on a dovish 9 Dec FOMC with falling TIPS yields and a dollar reversal.",
+      "rationale": "All in-window evidence is T3 (Kitco). The headwinds are hawkish: a December hike ~97% priced, GDP 4.3%, PCE 3.8% and the dollar near a 22-month high. Against that, gold bounced from its 15-month low, the hike is already priced, and RBI holdings are unchanged. Sovereign selling is unconfirmed, and WGC November data are not yet out.",
+      "falsifier": "-1 if T1 or T2 confirms sovereign selling or WGC November shows large western ETF outflows. +1 if the 9 Dec FOMC delivers a dovish hike or pause with falling TIPS yields.",
       "fact_ids": [
         "P-F1",
         "P-F2",
@@ -89,8 +90,8 @@
       "group": "clean_energy_thematic",
       "score": 0,
       "confidence": "low",
-      "rationale": "Kazatomprom saw three executive exits, a KNB probe and 3Q26 accounts published without the auditor's report (T1, verified), but it reaffirmed 2026 guidance. Uranium spot eased to 89.40 and lithium fell about 16% m/m (T3). These are small, mixed signals for a mostly solar, wind and utilities basket.",
-      "falsifier": "+1 (mild) if Kazatomprom cuts guidance or delays deliveries and term prices jump. -1 if lithium impairments coincide with a rate-driven selloff in renewables.",
+      "rationale": "Kazatomprom governance shock in T1 releases: three executive exits, a KNB probe and 3Q26 accounts without an auditor's report (verified). Guidance is reaffirmed and operations are said to be unaffected. Uranium spot eased and lithium fell ~16% m/m (T3). These are small, mixed signals for a basket made up mostly of solar, wind and utilities.",
+      "falsifier": "+1 (mild) if Kazatomprom cuts 2026/27 guidance or delays deliveries and term prices jump. -1 if the lithium slide triggers impairments alongside a rate-driven renewables selloff.",
       "fact_ids": [
         "U-F1",
         "U-F2",
@@ -108,21 +109,21 @@
     {
       "target": "Persian Gulf / Red Sea crude export routes (Hormuz, Saudi Red Sea ports)",
       "severity": 1,
-      "issue": "Hormuz tanker mine strikes are confirmed in window by T2 (CNBC 24 Nov, attributed to IRGC claims). The Houthi threat to Jeddah and all Saudi Red Sea ports is confirmed on the CNBC 29 Nov page, but that page is dated after the window, is T2 rather than T1, and does not mention a Houthi strike on a Saudi refinery or Yanbu. Lowered from 2 to 1 by the verifier. Supply-side tail risk for energy_oil and commodities_broad.",
+      "issue": "Lowered from 2 to 1 by the verifier. Near-daily Hormuz mine strikes (CNBC 24 Nov, verified in window), and the Houthis threatened Jeddah and all Saudi Red Sea ports (CNBC 29 Nov, verified but outside the window). The cited 29 Nov page does not mention a Houthi strike on a Saudi refinery; that claim rests only on T3 Oilprice. There is no T1 quote, and the counter-fact search on Hormuz flow recovery could not be run (search cap). Supply-side tail risk for energy_oil and commodities_broad.",
       "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
       "date": "2026-11-29"
     },
     {
       "target": "OPEC+ cohesion / Iraq and Kazakhstan quota baseline",
       "severity": 1,
-      "issue": "Iraq rejects the 4.9 mb/d audit and wants about 6 mb/d, and Kazakhstan wants a higher rating too. Reuters says the US encouraged Iraq and Venezuela to consider leaving OPEC. The Q1 2027 rollover is only a T3-relayed leak.",
+      "issue": "Iraq rejects the 4.9 mb/d audited capacity and seeks ~6 mb/d, with Kazakhstan also pushing. Reuters says the US encouraged Iraq and Venezuela to consider leaving OPEC. The Q1 2027 rollover is a leak only (T3 relay).",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
       "date": "2026-11-27"
     },
     {
       "target": "US Strategic Petroleum Reserve",
       "severity": 1,
-      "issue": "The SPR draw sped up to about 2.6-3.2 mb a week in November (273.465 mb on 20 Nov, 138 mb below a year ago; T1 verified). No DOE end date. Watch for an end or refill announcement.",
+      "issue": "SPR draw sped up to ~2.6-3.2 mb a week (273.465 mb on 20 Nov, verified in EIA table1). No DOE end date or schedule. An end or refill announcement would remove ~0.4 mb/d of supply.",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
       "date": "2026-11-25"
     },
@@ -136,21 +137,21 @@
     {
       "target": "Reported sovereign gold selling (Poland/Saudi)",
       "severity": 1,
-      "issue": "Unconfirmed: comes from a single Kitco survey comment. RBI holdings are unchanged. Watch for T2, IMF or WGC confirmation.",
+      "issue": "Unconfirmed sovereign selling cited in the Kitco survey; RBI holdings unchanged. Watch for T2 or IMF/WGC confirmation.",
       "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600",
       "date": "2026-11-27"
     },
     {
       "target": "Kazatomprom governance",
       "severity": 1,
-      "issue": "KNB probe into the former COO, three executives exiting, and 3Q26 statements without the auditor's report (T1 verified). Guidance reaffirmed.",
+      "issue": "KNB probe into the former COO, three executive exits, and 3Q26 statements without an auditor's report (verified: the auditor needs more time because of the internal and law-enforcement inquiries). 2026 guidance reaffirmed.",
       "url": "https://www.kazatomprom.kz/en/media/view/finansovie_rezultati_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
       "date": "2026-11-27"
     },
     {
       "target": "Lithium producers",
       "severity": 0,
-      "issue": "Chinese carbonate down about 16% m/m on restarts. Information only.",
+      "issue": "Chinese carbonate ~-16% m/m on restarts such as Bald Hill. No curtailments found. Information only.",
       "url": "https://tradingeconomics.com/commodity/lithium",
       "date": "2026-11-27"
     }
@@ -158,7 +159,7 @@
   "facts": [
     {
       "id": "O-F1",
-      "claim": "OPEC+ agreed in principle to roll over Q1 2027 quotas before the 29 Nov meeting. This is a Reuters leak relayed by T3 and was not an official decision.",
+      "claim": "OPEC+ agreed in principle to roll over Q1 2027 quotas (Reuters leak).",
       "date": "2026-11-27",
       "source": "Oilprice.com (citing Reuters)",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
@@ -166,11 +167,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F2",
-      "claim": "The collective 31.01 mb/d OPEC+ target is reported unchanged for Q1 2027.",
+      "claim": "Collective 31.01 mb/d target reported unchanged for Q1 2027.",
       "date": "2026-11-27",
       "source": "Oilprice.com",
       "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
@@ -178,11 +179,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F3",
-      "claim": "An OPEC+ capacity audit puts Iraq at 4.9 mb/d. Iraq wants about 6 mb/d and Kazakhstan is also pushing for a higher rating.",
+      "claim": "Audit pegs Iraq capacity at 4.9 mb/d vs ~6 mb/d sought; Kazakhstan also pushes for higher rating.",
       "date": "2026-11-25",
       "source": "Oilprice.com (citing Reuters)",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Kazakhstan-Joins-Iraq-in-Pushing-OPEC-for-a-Higher-Capacity-Rating.html",
@@ -190,11 +191,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F4",
-      "claim": "Reuters reported that the US encouraged Iraq and Venezuela to consider leaving OPEC. Iraq's oil ministry opposed the idea.",
+      "claim": "Reuters: US encouraged Iraq and Venezuela to consider leaving OPEC; Iraq oil ministry opposed.",
       "date": "2026-11-27",
       "source": "Oilprice.com (citing Reuters)",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
@@ -202,11 +203,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F5",
-      "claim": "EIA WPSR, week to 20 Nov: US commercial crude rose 1.110 mb to 418.906 mb and the SPR fell 2.896 mb.",
+      "claim": "US commercial crude +1.110 mb to 418.906 mb (wk to 20 Nov); SPR -2.896 mb.",
       "date": "2026-11-25",
       "source": "US EIA WPSR Table 1",
       "url": "https://ir.eia.gov/wpsr/table1.csv",
@@ -214,35 +215,36 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": true,
+      "verification_note": "EIA WPSR table1.csv fetched: 418.906/417.797/+1.110 and SPR 273.465/-2.896 confirmed (wk 11/20/26)."
     },
     {
       "id": "O-F6",
-      "claim": "US crude field production reached a record 14,065 kb/d in the week to 20 Nov.",
+      "claim": "US crude field production record 14,065 kb/d (wk to 20 Nov).",
       "date": "2026-11-25",
-      "source": "US EIA",
+      "source": "US EIA WCRFPUS2",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
       "quote": "11/20/2026: 14,065",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F7",
-      "claim": "US product supplied rose to 21,239 kb/d in the week to 20 Nov.",
+      "claim": "US product supplied 21,239 kb/d (wk to 20 Nov), up from 20,376.",
       "date": "2026-11-25",
-      "source": "US EIA",
+      "source": "US EIA WRPUPUS2",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WRPUPUS2&f=W",
       "quote": "11/20/2026: 21,239",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F8",
-      "claim": "Baker Hughes, 25 Nov: oil rigs rose 1 to 470 and the total was flat at 607.",
+      "claim": "Baker Hughes 25 Nov: total 607 unchanged, oil rigs +1 to 470.",
       "date": "2026-11-25",
       "source": "Oilprice.com (Baker Hughes data)",
       "url": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-Steady-as-Oil-Production-Hits-Fifth-Straight-Record.html",
@@ -250,23 +252,24 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F9",
-      "claim": "FRED Brent spot was 92.76 on 20 Nov, 91.20 on 23 Nov and 91.80 on 24 Nov.",
+      "claim": "FRED Brent spot 92.76 (20 Nov), 91.20 (23 Nov), 91.80 (24 Nov).",
       "date": "2026-11-24",
-      "source": "FRED DCOILBRENTEU",
+      "source": "FRED / EIA DCOILBRENTEU",
       "url": "https://fred.stlouisfed.org/data/DCOILBRENTEU.txt",
       "quote": "2026-11-24 91.80",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": false,
+      "verification_note": "FRED .txt fetched but only the first half of the file (to 2006) was readable; Nov 2026 values not confirmed in this pass (header shows range to 2026-11-24)."
     },
     {
       "id": "O-F10",
-      "claim": "On 24 Nov oil inched lower even though Iran's IRGC said three tankers hit mines in Hormuz.",
+      "claim": "24 Nov: oil inched lower despite Iran reporting three tankers hit mines in Hormuz; Brent ~$89.2, WTI ~$80.1.",
       "date": "2026-11-24",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
@@ -274,11 +277,12 @@
       "tier": "T2",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": true,
+      "verification_note": "CNBC 24 Nov fetched: date and quote confirmed; Brent 89.2/WTI 80.1 confirmed."
     },
     {
       "id": "O-F11",
-      "claim": "Crude rebounded on 26 Nov after Hormuz mine strikes and a reported Houthi attack on a Saudi refinery. Brent was 95.30.",
+      "claim": "Crude rebounded 26 Nov on Hormuz mine strikes and Houthi attack on Saudi refinery; Brent $95.30.",
       "date": "2026-11-25",
       "source": "Oilprice.com",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Rallies-as-Hormuz-Mine-Strikes-Rattle-Global-Markets.html",
@@ -286,11 +290,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F12",
-      "claim": "On 27 Nov Brent closed at 95.44 and WTI at 83.08. Kpler puts Middle East exports about 24% below pre-war levels.",
+      "claim": "Brent closed 27 Nov at $95.44, WTI $83.08; Kpler ME exports 12.8 mb/d, ~24% below pre-war.",
       "date": "2026-11-28",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
@@ -298,11 +302,11 @@
       "tier": "T2",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F13",
-      "claim": "Oil was set for a slight weekly gain, ending a three-week losing streak.",
+      "claim": "Oil set for slight weekly gain to 27 Nov, ending three-week losing streak.",
       "date": "2026-11-27",
       "source": "Oilprice.com",
       "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
@@ -310,11 +314,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F14",
-      "claim": "Background: Brent fell 5% in the week to 20 Nov as Gulf flows recovered.",
+      "claim": "Background: Brent -5% in week to 20 Nov as recovering Gulf flows outweighed tanker attacks.",
       "date": "2026-11-20",
       "source": "Oilprice.com",
       "url": "https://oilprice.com/Energy/Crude-Oil/Tankers-Are-Being-Hit-Daily-So-Why-Is-Oil-Falling.html",
@@ -322,11 +326,11 @@
       "tier": "T3",
       "kind": "opinion",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F15",
-      "claim": "Background: the EIA STEO sees Brent near $100 for the rest of 2026 and averaging $77 in 2027.",
+      "claim": "Background: EIA Nov STEO sees Brent ~$100 rest of 2026, avg $77 in 2027.",
       "date": "2026-11-10",
       "source": "US EIA STEO",
       "url": "https://www.eia.gov/outlooks/steo/",
@@ -334,11 +338,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "O-F16",
-      "claim": "After the window (29 Nov), the Houthis threatened Jeddah and all Saudi Red Sea ports. Same article: Iranian media report a tanker on fire after a mine strike in Hormuz.",
+      "claim": "Post-window 29 Nov: coalition struck Houthi targets; Houthis threatened Jeddah and all Saudi Red Sea ports.",
       "date": "2026-11-29",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
@@ -346,107 +350,109 @@
       "tier": "T2",
       "kind": "fact",
       "in_window": false,
-      "verified": true
+      "verified": true,
+      "verification_note": "CNBC 29 Nov fetched: Jeddah quote confirmed; dated 29 Nov (outside window)."
     },
     {
       "id": "G-F1",
-      "claim": "SPR stood at 273.465 mb on 20 Nov. The November draw is about 2.6-3.2 mb a week.",
+      "claim": "SPR 273.465 mb (wk to 20 Nov) from 282.184 on 30 Oct; ~2.6-3.2 mb/wk draws in November.",
       "date": "2026-11-25",
-      "source": "US EIA WCSSTUS1",
+      "source": "EIA WCSSTUS1",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
       "quote": "11/20 | 273,465",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": true,
+      "verification_note": "SPR 273.465 independently matched in EIA table1.csv."
     },
     {
       "id": "G-F2",
-      "claim": "WPSR highlights: SPR at 273.5 mb, against 411.4 mb a year ago.",
+      "claim": "WPSR: SPR 273.5 mb vs 276.4 a week earlier and 411.4 a year earlier.",
       "date": "2026-11-25",
-      "source": "US EIA WPSR highlights",
+      "source": "EIA WPSR highlights",
       "url": "https://www.eia.gov/petroleum/supply/weekly/pdf/highlights.pdf",
       "quote": "Crude Oil in SPR 273.5 276.4 411.4",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "G-F3",
-      "claim": "Commercial crude was 418.9 mb, below the 426.9 mb of a year ago. Four-week refinery utilisation was 95.7%.",
+      "claim": "Commercial crude 418.9 mb vs 426.9 a year ago; refinery utilisation 95.7% (4-wk).",
       "date": "2026-11-25",
-      "source": "US EIA WPSR highlights",
+      "source": "EIA WPSR highlights",
       "url": "https://www.eia.gov/petroleum/supply/weekly/pdf/highlights.pdf",
       "quote": "Crude Oil (Excluding SPR)2 418.9 417.8 426.9",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "G-F4",
-      "claim": "WTI Cushing was 87.59 on 20 Nov, against 91.96 on 13 Nov.",
+      "claim": "WTI Cushing $87.59 on 20 Nov vs $91.96 on 13 Nov.",
       "date": "2026-11-25",
-      "source": "US EIA WPSR highlights",
+      "source": "EIA WPSR highlights",
       "url": "https://www.eia.gov/petroleum/supply/weekly/pdf/highlights.pdf",
       "quote": "WTI Crude Oil - Cushing (Dollars per Barrel) 87.59 91.96 58.86",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "G-F5",
-      "claim": "EIA Brent spot (RBRTED) was 91.20 and 91.80 on 23-24 Nov. This is a price move only.",
+      "claim": "Brent spot 91.20/91.80 on 23-24 Nov, down from 115-130 in October.",
       "date": "2026-11-24",
-      "source": "US EIA RBRTED",
+      "source": "EIA RBRTED",
       "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
       "quote": "2026 Nov-23 to Nov-27 | 91.20 | 91.80",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "G-F6",
-      "claim": "The DOE SPR Quick Facts page gives no release schedule or end date.",
+      "claim": "DOE SPR Quick Facts (updated 9 Nov): 281.8 mb at 30 Oct; no release schedule or end date published.",
       "date": "2026-11-09",
-      "source": "US DOE",
+      "source": "US DOE OPR",
       "url": "https://www.energy.gov/hgeo/opr/spr-quick-facts",
       "quote": "Crude Oil Inventory by Site (as of October 30, 2026)",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "G-F7",
-      "claim": "The STEO assumes Middle East output outside Iran returns to pre-conflict levels by mid-2027.",
+      "claim": "Background: STEO assumes ME output ex-Iran returns to pre-conflict levels by mid-2027.",
       "date": "2026-11-10",
-      "source": "US EIA STEO",
+      "source": "EIA STEO",
       "url": "https://www.eia.gov/outlooks/steo/",
       "quote": "We assume most Middle East production outside Iran to return to pre-conflict averages by the middle of next year.",
       "tier": "T1",
       "kind": "opinion",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F1",
-      "claim": "Gold hit a 15-month low near $3,426 on 25 Nov and then rebounded.",
+      "claim": "Gold hit 15-month low ~$3,426 on 25 Nov, rebounded to ~$3,685; silver ~$38 to >$44.50.",
       "date": "2026-11-27",
-      "source": "Kitco",
+      "source": "Kitco News",
       "url": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
       "quote": "Gold and silver bounce from 15-month lows, but Fed risks loom large",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F2",
-      "claim": "Jefferies via Kitco: a December 25bp hike is 97% priced.",
+      "claim": "Jefferies: 97% implied probability of a December 25bp hike.",
       "date": "2026-11-27",
       "source": "Kitco citing Jefferies",
       "url": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
@@ -454,23 +460,23 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F3",
-      "claim": "The dollar index is near a 22-month high.",
+      "claim": "Dollar index near a 22-month high.",
       "date": "2026-11-27",
-      "source": "Kitco",
+      "source": "Kitco News",
       "url": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
       "quote": "hovering near a 22-month high",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F4",
-      "claim": "On 27 Nov gold was about $3,653 and silver about $43.62. The market is tilted toward a hike at the 8-9 Dec FOMC.",
+      "claim": "27 Nov: gold ~$3,653 (+2.45%), silver ~$43.62; futures tilted to Dec 8-9 hike.",
       "date": "2026-11-27",
       "source": "Kitco PM",
       "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
@@ -478,23 +484,23 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F5",
-      "claim": "US Q3 GDP was revised to 4.3% and PCE inflation is 3.8% y/y.",
+      "claim": "Q3 GDP revised to 4.3%; PCE 3.8% y/y, core 3.3%.",
       "date": "2026-11-25",
-      "source": "Kitco",
+      "source": "Kitco News",
       "url": "https://www.kitco.com/news/article/2026-11-25/gold-prices-drop-another-1-us-q3-gdp-revised-43-contained-pce-inflation",
       "quote": "the PCE price index increased 3.8%, up from 3.6% in September",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F6",
-      "claim": "On 23 Nov gold rebounded 2.75% as hike bets were pared.",
+      "claim": "23 Nov: gold +2.75% to ~$3,635 as hike bets pared.",
       "date": "2026-11-23",
       "source": "Kitco PM",
       "url": "https://www.kitco.com/news/article/2026-11-23/gold-silver-prices-see-sharp-rebounds-ai-shares-rally-renewed-fed",
@@ -502,35 +508,35 @@
       "tier": "T3",
       "kind": "opinion",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F7",
-      "claim": "Gold rose 0.77% on the week. One analyst in the Kitco survey cites unconfirmed sovereign selling.",
+      "claim": "Gold week +0.77% to ~$3,653.55; survey 40% bull/33% bear; unconfirmed sovereign selling cited.",
       "date": "2026-11-27",
-      "source": "Kitco survey",
+      "source": "Kitco weekly survey",
       "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600",
       "quote": "it's credible that the sovereigns have been really stomping on gold",
       "tier": "T3",
       "kind": "opinion",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F8",
-      "claim": "A December hike has been priced in for at least a month.",
+      "claim": "December hike priced for at least a month (Colombo).",
       "date": "2026-11-27",
-      "source": "Kitco survey",
+      "source": "Kitco weekly survey",
       "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600",
       "quote": "A 25-basis point rate hike at this meeting has been priced in for at least a month now.",
       "tier": "T3",
       "kind": "opinion",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F9",
-      "claim": "RBI gold holdings are unchanged at 880.52t and 60t was repatriated.",
+      "claim": "RBI gold holdings unchanged at 880.52t end-September; 60.08t repatriated.",
       "date": "2026-11-26",
       "source": "Kitco citing RBI",
       "url": "https://www.kitco.com/news/article/2026-11-26/indias-central-bank-repatriates-another-60-tonnes-gold-2026-share-fx",
@@ -538,35 +544,35 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F10",
-      "claim": "WGC November ETF flow data were not yet published.",
+      "claim": "WGC ETF flow data cover October only; November not yet published.",
       "date": "2026-11-23",
-      "source": "WGC Goldhub",
+      "source": "World Gold Council",
       "url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
       "quote": "Monthly updates are usually available within one week of the previous month-end.",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "P-F11",
-      "claim": "The latest WGC central-bank statistics show holdings as of September 2026.",
+      "claim": "WGC central-bank stats as of September 2026; October not available.",
       "date": "2026-11-04",
-      "source": "WGC Goldhub",
+      "source": "World Gold Council",
       "url": "https://www.gold.org/goldhub/data/monthly-central-bank-statistics",
       "quote": "holdings are as of September 2026 for most countries",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F1",
-      "claim": "LME copper cash was 12,311.50 on 27 Nov, with stocks at 338,325 t.",
+      "claim": "LME copper cash 12,311.50 on 27 Nov; stocks 338,325 t.",
       "date": "2026-11-27",
       "source": "Westmetall (LME)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
@@ -574,11 +580,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F2",
-      "claim": "LME copper dipped to 11,703 on 25 Nov and was about +0.7% over the window.",
+      "claim": "LME copper 12,230.50 on 20 Nov, 11,703 on 25 Nov; window ~+0.7%, stocks +6,300 t.",
       "date": "2026-11-25",
       "source": "Westmetall (LME)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
@@ -586,11 +592,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F3",
-      "claim": "Background: LME copper fell from 13,375 on 16 Nov to 12,230.50 on 20 Nov.",
+      "claim": "Background: LME copper 13,375 (16 Nov) to 12,230.50 (20 Nov).",
       "date": "2026-11-16",
       "source": "Westmetall (LME)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
@@ -598,11 +604,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F4",
-      "claim": "NBS spot electrolytic copper was down 1.8% for 11-20 Nov.",
+      "claim": "NBS spot electrolytic copper 107,780.7 yuan/t for 11-20 Nov, -1.8%; aluminium -2.6%.",
       "date": "2026-11-24",
       "source": "NBS China",
       "url": "http://www.stats.gov.cn/english/PressRelease/202611/t20261123_1965936.html",
@@ -610,11 +616,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F5",
-      "claim": "China FAI fell 8.1% y/y in Jan-Oct.",
+      "claim": "China FAI -8.1% y/y Jan-Oct; infrastructure -5.1%, manufacturing -2.9%.",
       "date": "2026-11-17",
       "source": "NBS China",
       "url": "http://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965880.html",
@@ -622,11 +628,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F6",
-      "claim": "China property investment fell 21.6% in Jan-Oct.",
+      "claim": "China property investment -21.6% y/y Jan-Oct; new starts -24.4%.",
       "date": "2026-11-17",
       "source": "NBS China",
       "url": "http://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965879.html",
@@ -634,11 +640,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F7",
-      "claim": "China new starts fell 24.4% in Jan-Oct.",
+      "claim": "New starts floor space -24.4%, sales -13.7% Jan-Oct.",
       "date": "2026-11-17",
       "source": "NBS China",
       "url": "http://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965879.html",
@@ -646,11 +652,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F8",
-      "claim": "LME aluminium cash fell about 6.3% to 2,983 over the window.",
+      "claim": "LME aluminium 3,184.50 (20 Nov) to 2,983.00 (27 Nov), ~-6.3%.",
       "date": "2026-11-27",
       "source": "Westmetall (LME)",
       "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
@@ -658,11 +664,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "C-F9",
-      "claim": "The State Council page shows no release after 10 Nov.",
+      "claim": "State Council page shows no policy release after 10 Nov.",
       "date": "2026-11-10",
       "source": "State Council PRC",
       "url": "https://english.www.gov.cn/policies/latestreleases/",
@@ -670,11 +676,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F1",
-      "claim": "The KNB is investigating Kazatomprom's former COO. The company reaffirms 2026 guidance.",
+      "claim": "KNB probe into former Kazatomprom COO; 2026 guidance reaffirmed.",
       "date": "2026-11-25",
       "source": "Kazatomprom",
       "url": "https://www.kazatomprom.kz/en/media/view/ofitsialnoe_zayavlenie_ao_nak_kazatomprom",
@@ -682,11 +688,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F2",
-      "claim": "Kazatomprom ended the terms of its CCO and COO early.",
+      "claim": "CCO and COO terms ended early; no impact on operations claimed.",
       "date": "2026-11-25",
       "source": "Kazatomprom",
       "url": "https://www.kazatomprom.kz/en/media/view/__kazatomprom_announces_management_changes",
@@ -694,11 +700,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F3",
-      "claim": "Kazatomprom's CPO stepped down on 26 Nov.",
+      "claim": "Chief Procurement Officer stepped down 26 Nov.",
       "date": "2026-11-27",
       "source": "Kazatomprom",
       "url": "https://www.kazatomprom.kz/en/media/view/kazatomprom_obyavlyaet_ob_izmenenii_v_sostave_rukovodstva",
@@ -706,23 +712,23 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F4",
-      "claim": "The Kazatomprom board says operations are unaffected.",
+      "claim": "Board letter: operations unaffected, guidance unchanged.",
       "date": "2026-11-27",
-      "source": "Kazatomprom board",
+      "source": "Kazatomprom Board",
       "url": "https://www.kazatomprom.kz/en/media/view/obrashchenie_soveta_direktorov_ao_nak_kazatomprom",
       "quote": "We reaffirm that the Company's operations remain unaffected.",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F5",
-      "claim": "Kazatomprom published its 3Q26 statements without the auditor's report.",
+      "claim": "3Q26 statements published without independent auditor's report; guidance unchanged.",
       "date": "2026-11-27",
       "source": "Kazatomprom",
       "url": "https://www.kazatomprom.kz/en/media/view/finansovie_rezultati_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
@@ -730,11 +736,12 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": true,
+      "verification_note": "Kazatomprom 3Q26 page fetched: no-auditor-report quote and unchanged guidance confirmed; page shows 27 November."
     },
     {
       "id": "U-F6",
-      "claim": "Uranium spot was 89.40 on 27 Nov, down 2.3% m/m.",
+      "claim": "Uranium spot 89.40 USD/lb on 27 Nov, -2.3% m/m.",
       "date": "2026-11-27",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/commodity/uranium",
@@ -742,11 +749,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F7",
-      "claim": "Cameco October month-end prices: 91.55 spot and 98.00 long-term.",
+      "claim": "Cameco October month-end: spot 91.55, long-term 98.00.",
       "date": "2026-10-30",
       "source": "Cameco",
       "url": "https://www.cameco.com/invest/markets/uranium-price",
@@ -754,11 +761,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F8",
-      "claim": "Chinese lithium carbonate was 84,350 CNY/t, down 15.7% m/m on ample supply.",
+      "claim": "Chinese lithium carbonate 84,350 CNY/t on 27 Nov, -15.7% m/m; Bald Hill restart.",
       "date": "2026-11-27",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/commodity/lithium",
@@ -766,11 +773,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "U-F9",
-      "claim": "Trading Economics attributes lithium weakness to lower demand plus ample supply.",
+      "claim": "Lithium weakness tied to lower demand outlook plus ample supply.",
       "date": "2026-11-27",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/commodity/lithium",
@@ -778,11 +785,11 @@
       "tier": "T3",
       "kind": "opinion",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F1",
-      "claim": "FRED Brent was 91.80 on 24 Nov, against 128.12 on 26 Oct.",
+      "claim": "FRED Brent 91.80 on 24 Nov vs 128.12 on 26 Oct and 92.76 on 20 Nov.",
       "date": "2026-11-24",
       "source": "FRED DCOILBRENTEU",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
@@ -790,11 +797,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F2",
-      "claim": "FRED WTI fell from 87.59 on 20 Nov to 81.42 on 23 Nov.",
+      "claim": "FRED WTI 81.42 (23 Nov), 82.24 (24 Nov) vs 87.59 (20 Nov).",
       "date": "2026-11-24",
       "source": "FRED DCOILWTICO",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-10-25",
@@ -802,11 +809,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F3",
-      "claim": "The 5y breakeven was 2.16 on 27 Nov, against 2.47 on 26 Oct.",
+      "claim": "5y breakeven 2.16% on 27 Nov vs 2.47% on 26 Oct; low 2.11% on 24 Nov.",
       "date": "2026-11-27",
       "source": "FRED T5YIE",
       "url": "https://fred.stlouisfed.org/series/T5YIE",
@@ -814,11 +821,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F4",
-      "claim": "The 10y breakeven was 2.15 on 27 Nov.",
+      "claim": "10y breakeven 2.15% on 27 Nov vs 2.34% on 26 Oct.",
       "date": "2026-11-27",
       "source": "FRED T10YIE",
       "url": "https://fred.stlouisfed.org/series/T10YIE",
@@ -826,11 +833,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F5",
-      "claim": "The 2y Treasury yield was 4.61 on 25 Nov.",
+      "claim": "2y Treasury 4.61% on 25 Nov; flat over window.",
       "date": "2026-11-25",
       "source": "FRED DGS2",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-10-25",
@@ -838,49 +845,53 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F6",
-      "claim": "FactSet: in October, energy led upward revisions to Q4 EPS (+20.3%).",
+      "claim": "FactSet: October Q4 EPS revisions +1.4%, energy led +20.3% (pre-November oil drop).",
       "date": "2026-11-26",
-      "source": "FactSet",
+      "source": "FactSet Insight",
       "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
       "quote": "led by the Energy (+20.3%) sector",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     },
     {
       "id": "M-F7",
-      "claim": "FactSet has no energy-specific piece in the window.",
+      "claim": "FactSet earnings page: no energy-specific piece in window.",
       "date": "2026-11-26",
-      "source": "FactSet",
+      "source": "FactSet Insight",
       "url": "https://insight.factset.com/topic/earnings",
       "quote": "Analysts Increasing Quarterly EPS Estimates for S&P 500 for 3rd Straight Quarter",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": false
+      "verified": "unchecked"
     }
   ],
   "open_threads": [
-    "Official OPEC+ 29 Nov 2026 ministerial outcome (2027 quotas, Iraq/Kazakhstan baselines), with T2 confirmation",
-    "T2 confirmation of the reported Houthi strike on a Saudi refinery (not on the CNBC 29 Nov page). Also Hormuz transit data and the counter-fact on normalising flows (Kpler, IEA OMR)",
-    "CL=F 1w -6.77% against Brent's slight weekly gain: WTI FRED 87.59 to about 83, probably a roll or basis effect",
-    "Sovereign gold selling (NBP, SAMA) T2 check, WGC November ETF flows, October central-bank data, PBoC reserves",
+    "Official OPEC+ 29 Nov ministerial outcome (2027 quotas, Iraq/Kazakhstan baselines) with T2 confirmation",
+    "T2 confirmation plus counter-fact on Gulf/Red Sea supply: Hormuz transits, the claimed Houthi strike on a Saudi refinery (not on the cited CNBC 29 Nov page), Yanbu/Jeddah loadings, Sharara, IEA OMR surplus. The verifier's counter-fact search was blocked by the search cap.",
+    "CL=F 1w -6.77% vs Brent slight weekly gain: WTI 87.59 (20 Nov) to ~83 (27 Nov) vs Brent 92.76 to 95.44. Likely a roll or basis effect; sets no score.",
+    "FRED DCOILBRENTEU Nov 2026 values not re-confirmed by the verifier (file truncated in fetch); EIA table1 and CNBC prices corroborate the level.",
+    "Saudi Aramco January 2027 OSPs (early December)",
+    "Baker Hughes 21 Nov count (primary page 403)",
+    "WGC November ETF flows and October central-bank statistics; PBoC November reserves",
     "8-9 Dec FOMC outcome",
-    "China stimulus, Section 232 copper tariff timing, cause of the 25 Nov base-metals drop",
-    "Kazatomprom T2 reaction and Cameco November month-end term price",
-    "DOE SPR release schedule and end date",
-    "Saudi Aramco January OSPs, Baker Hughes 21 Nov count, SHFE/Yangshan copper"
+    "Kazatomprom: T2 reaction, term contracting and 2027 guidance; Cameco November month-end term price",
+    "Lithium: Albemarle/SQM responses and GFEX curtailment news",
+    "SHFE and bonded copper stocks, Yangshan premium; cause of the 25 Nov base-metals drop; China stimulus and Section 232 copper timing",
+    "S&P 500 energy EPS revisions in November",
+    "DOE SPR release schedule and end date"
   ],
   "verifier_changes": [
-    "Severity for Persian Gulf/Red Sea routes lowered 2 -> 1. The cited CNBC 29 Nov page exists and contains the Jeddah quote, but it is dated after the 21-27 Nov window, is T2 rather than T1, and does not mention a Houthi strike on a Saudi refinery or Yanbu. No confirmed T1 quote.",
-    "energy_oil confidence lowered medium -> low (unsaturated-pillar cap). All other groups already low.",
-    "No score was +/-2 and all scores are 0, so the |1| cap and the +/-2 counter-fact test change nothing.",
-    "Spot-checks verified: CNBC 24 Nov (Hormuz mines, quote present, in window); EIA WPSR table1.csv (418.906 / SPR 273.465, data to 20 Nov); EIA WCSSTUS1 matches; Kazatomprom 3Q26 release (27 Nov, auditor quote present). The FRED DCOILBRENTEU.txt fetch was truncated at 2006 and not verified in this pass.",
-    "Fact IDs were renumbered with group prefixes (O, G, P, C, U, M) to remove duplicate F-ids across explorers, matching the lead's fact_ids."
+    "Severity 'Persian Gulf / Red Sea crude export routes' lowered 2 -> 1. Source is T2 (CNBC), not T1. The cited page is dated 29 Nov, outside the 21-27 Nov window. The page does not mention the Houthi Saudi refinery strike claimed in the issue text. The counter-fact search on Hormuz flow normalisation could not be run (shared web-search cap reached).",
+    "energy_oil confidence lowered medium -> low (unsaturated-pillar cap).",
+    "No group carried a +/-2 score, so no +/-2 downgrade tests applied. All scores already within the |1| cap (all 0). All groups have >=2 valid dated sources, so no forced-zero changes.",
+    "Duplicate fact IDs from the explorers (F1..Fn repeated) were namespaced by explorer to match the lead's fact_ids: O = oil/OPEC, G = EIA/SPR, P = precious, C = China/base metals, U = uranium/lithium, M = FRED macro/FactSet.",
+    "URLs fetched and confirmed: CNBC 29 Nov (quote and date confirmed, refinery claim absent); CNBC 24 Nov (quote, date and prices confirmed); EIA WPSR table1.csv (commercial and SPR figures confirmed); Kazatomprom 3Q26 results (quote and guidance confirmed). FRED DCOILBRENTEU.txt reachable, but Nov 2026 rows not read (truncated); marked unverified."
   ]
 }

@@ -1,34 +1,19 @@
-# EVT09 Deposit-week calendar: 2026-W48 (verified)
+# EVT09 - Deposit-week calendar and market dislocations (2026-W48, Nov 21-27)
 
-Window: Nov 21-27. Unsaturated after 2 rounds and 10 explorers, so scores are capped at |1| with low confidence.
+Not saturated (2 rounds, 10 explorers).
 
-## Scores
-- **global_equity: 0 (low).** The VWRA.L order (3 units, about US$545) is due, with no confirmed conflict in Dec 1-4. MAC03 is off: VIX/VIX3M was 1.00 on Nov 27, after 1.16 on Nov 20 and 1.08 on Nov 25. Dec 2-3 is the clean window, between JOLTS (Dec 1) and payrolls (Dec 4). The FOMC (Dec 8-9) and CPI (Dec 10) come after it.
-- **us_large_broad: 0 (low).** No order is due, and SPY was flat against ACWI.
-- **tech_ai_semis: 0 (low).** No order is due. The NVDA investigation is still open, with issuer-only sources.
+**Scores:** global_equity 0, us_large_broad 0, tech_ai_semis 0 (all low confidence).
 
-## Severities
-There are five severity-1 items and none at 2 or above:
-- **AED wire vs. UAE National Day (Dec 2-3, unconfirmed).** Send the transfer by Nov 30.
-- **MAC03 Dec 1 close.** Check it against 1.05.
-- **Slip risk.** A one-week delay hits the FOMC and CPI.
-- **FTSE December review date.** It is unconfirmed.
-- **NVDA gap risk.**
+**Order week (Dec 1-4, VWRA.L, about US$545):** no conflict is confirmed.
+- MAC03 is off. The Cboe VIX/VIX3M ratio closed at 1.00 on Nov 27, down from 1.16 on Nov 20 and 1.08 on Nov 25.
+- The FTSE GEIS December quarterly changes take effect Dec 21. Verified in the T1 notice. The MSCI review takes effect at the Nov 30 close. Neither falls in the order window.
+- JOLTS is Dec 1 and payrolls are Dec 4. The FOMC (Dec 8-9) and CPI (Dec 10) come the following week, and the ECB, BoE and BoJ meet Dec 16-18. Dec 2-3 are the cleanest LSE sessions.
+- Vanguard's notices have no dealing impact. No outage or ETF dislocation was found.
 
-## Verifier
-- No +/-2 score or severity of 2 or more was submitted, so nothing was downgraded.
-- Confidence was capped at low.
-- 5 URLs were spot-checked and confirmed:
-  - the Cboe VIX and VIX3M CSVs (exact rows)
-  - the NVIDIA Nov 23 release
-  - the BLS schedule
-  - the NYSE hours page
-- Duplicate fact IDs were made unique.
+**Watch items (severity 1):**
+1. AED funding. The UAE private sector is on holiday Dec 2-3 (press reports, T3), and IBKR credits a SWIFT transfer in 1-4 business days. Send the transfer by Nov 30. If it is not credited by Dec 4, the order slips into the FOMC/CPI week; log that in REC05.
+2. The MAC03 close on Dec 1 against 1.05.
+3. Macro timing. A one-week delay would land on the FOMC and CPI.
+4. NVDA. Huang was reinstated on Nov 23, but the investigation and the government inquiries are still open. There is no T2 coverage yet.
 
-## Open threads
-- The MAC03 Dec 1 close
-- The UAE bank and UAEFTS closures, and IBKR's AED crediting time
-- The FTSE GEIS date
-- Invesco and iShares notices, and outages
-- T2 coverage of NVDA
-- The VIX holiday-row join in data_v3
+**Verifier:** no +/-2 score and no severity of 2+ needed checking. Four URLs were spot-checked and all were confirmed. Confidence was capped at low for every group. Duplicate fact IDs were renamed. The FTSE/MSCI severity was cut to 0 because the Dec 21 date is now confirmed.

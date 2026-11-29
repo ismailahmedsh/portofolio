@@ -9,25 +9,28 @@ Unsaturated after 2 rounds and 10 explorers, so scores are capped at |1| and con
 | tech_ai_semis | 0 | low |
 
 **What happened**
-- VWRA, SPXS, VUAA and HSPD published only NAV RNS. EDGAR shows nothing relevant for VT, VOO, IVV, SPY or SPYM.
-- IUSA was renamed "iShares Core S&P 500 UCITS ETF B". Label only: ISIN IE0031442068 is unchanged (verified). CSPX is unchanged.
-- The pending Vanguard addendum covers proxy voting, not a capped index.
-- NVIDIA reinstated Huang as CEO on 22 Nov (8-K) and the shares closed up 31%. Open probes and 1-3 Dec testimony offset this, so tech stays at 0.
-- The NDX methodology is unchanged since 1 May.
+- VWRA, SPXS, VUAA and HSPD had only NAV RNS (SPXS confirmed).
+- IUSA was renamed "iShares Core S&P 500 UCITS ETF B". This is a label change only: ISIN IE0031442068 and the ticker are unchanged (confirmed). CSPX is unchanged.
+- The Vanguard addendum covers Investor Choice proxy voting, not a capped index.
+- On 16 Nov, Xtrackers (IE) delisted 10 Borsa Italiana EUR lines. The Nasdaq 100 fund (XNAS) is not among them and no LSE line is affected.
+- NVIDIA's 8-K reinstates Huang as CEO, and NVDA closed up 31% that day (both confirmed). tech_ai_semis stays at 0: four probes open, testimony 1-3 Dec, 10-Q due about 4 Dec.
+- Tax rules unchanged: no US-Ireland protocol, NRA $60k, Section 1441 30%.
 
-**Severities:** none at 2 or higher. Rated 1:
-- XNAS: RNS unverified for 2 weeks.
-- FWRA: RNS unverified for 2 rounds.
-- NVDA: probes pending.
-- NDX December reconstitution.
+**Severities:** none at 2 or more. Four items are at 1:
+- FWRA: RNS feed unverified.
+- XNAS: RNS feed gap.
+- NDX December reconstitution: index-internal.
+- NVDA: open probes.
 
-**Verifier:** there were no ±2 scores or severity-2 items to test. Four URLs were spot-checked (NVDA 8-K, CNBC, CBS, iShares IUSA page) and all are confirmed. Changes: confidence caps, and fact IDs made unique.
+**Verifier**
+- There were no ±2 scores or 2+ severities to test. I spot-checked 5 URLs and all passed.
+- Confidence is capped at low.
+- Fact ids are now unique.
+- The treaty and NRA threads are closed for W48.
+- The brief still needs correcting: ACWD is SPDR, not Xtrackers.
 
-**Open:**
-- XNAS via Business Wire
-- FWRA RNS
-- Source of the US-Ireland treaty thread
-- Primary-source check of NRA estate tax
-- SPXS swap notices
-- NVDA 10-Q (about 4 Dec)
-- Brief fix: ACWD is SPDR, not Xtrackers
+**Open threads**
+- XNAS and FWRA LSE news feeds.
+- SPXS swap-counterparty notices on etf.invesco.com.
+- NVDA 10-Q and testimony.
+- NDX announcement on 11 Dec.

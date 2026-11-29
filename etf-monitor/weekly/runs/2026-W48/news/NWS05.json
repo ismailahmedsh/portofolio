@@ -1,6 +1,7 @@
 {
  "pillar_id": "NWS05",
  "week": "2026-W48",
+ "window": "2026-11-21/2026-11-27",
  "saturated": false,
  "rounds": 2,
  "explorers": 11,
@@ -165,7 +166,7 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": "confirmed"
   },
   {
    "id": "R1-F2",
@@ -177,7 +178,7 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": "confirmed"
   },
   {
    "id": "R1-F3",
@@ -689,7 +690,7 @@
    "date": "2026-11-25",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-   "quote": "the Fed looks like it has to hike — and maybe substantially",
+   "quote": "the Fed looks like it has to hike \u2014 and maybe substantially",
    "tier": "T2",
    "kind": "opinion",
    "in_window": true,
@@ -785,11 +786,12 @@
   "Basel III endgame/eSLR re-proposal status"
  ],
  "verifier_changes": [
-  "No score of +/-2 and no severity of 2+ in lead result; no downgrades required by the +/-2 or severity rules.",
-  "Unsaturated cap (|score|<=1, confidence low) applied: all five groups already 0/low, no change.",
-  "Every group has >=2 valid dated in-window sources; none forced to 0 by the source rule.",
-  "Spot-checked 4 URLs (FDIC United Fidelity release, Deere PR Newswire release, BEA Oct PIO, CNBC Nov 25 Fed article): all exist, dated in window (Nov 25-27), quoted text/figures present.",
-  "Clarified R5-F6: CNBC says markets expect a quarter-point hike; the 50bp reference is Gov. Waller's Nov 18 comment, not market pricing.",
-  "Re-keyed duplicate lead fact IDs (F1.. repeated across explorers) to R1-R5 prefixes matching group fact_ids; set verified flags (confirmed for re-fetched, not_rechecked otherwise)."
+  "No +/-2 score and no severity of 2 or more in the lead result, so the +/-2 and severity rules required no downgrades.",
+  "Unsaturated cap (|score|<=1, low confidence) applied. All five groups were already 0 with low confidence, so nothing changed.",
+  "Every group has at least 2 valid dated in-window sources, so none was set to 0 by the source rule.",
+  "Re-fetched 5 URLs and all were confirmed in window with the quoted text present: FDIC United Fidelity release (Nov 27; $5.9bn assets, $1.83bn DIF cost), Deere PR Newswire (Nov 25; $1.051bn, $3.89, sales -2%, FY27 guide $4.50-5.25bn), BEA Oct PIO (Nov 25; core 3.3% y/y, headline 3.8%, income +0.7%), CNBC Nov 27 Black Friday (Adobe $82.5bn +9.1%, Salesforce record week quote, TJX and Gap guidance cuts), and CNBC Nov 25 Fed (97% FedWatch).",
+  "Clarified R5-F6: CNBC says markets expect a quarter-point hike. The 50bp reference is Gov. Waller's Nov 18 comment, not market pricing.",
+  "Re-keyed the duplicate lead fact IDs (F1 and others repeated across explorers) to R1-R5 prefixes that match the group fact_ids. Set verified to confirmed for the re-fetched facts and not_rechecked for the rest.",
+  "Note: the quotes on R1-F2 and R1-F3 look swapped or mis-attributed relative to their claims (R1-F3's quote is retailer commentary, not NRF data). The claims are supported by the article, and the scores are unaffected."
  ]
 }

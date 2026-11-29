@@ -1,90 +1,69 @@
 {
  "pillar_id": "EVT04",
  "week": "2026-W48",
- "summary": "No severity of 2 or more. NVDA CEO reinstated (T1 8-K), but the probes, the unfiled 10-Q (due about 4 Dec) and the Entity List additions keep it on watch at 1. The ANT Nasdaq-100 fast entry and the December capping are pending until 11 Dec. S&P 500 AES->SharkNinja is routine. XNAS TER is confirmed at 0.20% by the issuer KID. There is no tax, treaty or VWRA change.",
+ "summary": "Mega-cap and index events, no material change. NVDA's CEO was reinstated (T1 8-K), but probes and the unfiled Q3 10-Q (due ~4 Dec) keep a severity-1 watch. ANT fast entries are pending: MSCI 30 Nov, Russell 14 Dec, FTSE GEIS and Nasdaq-100 ~21 Dec. S&P 500 swaps AES for SharkNinja (routine). XNAS TER is confirmed at 0.20%. The VWRA 10 Dec meeting is a routine AGM. No tax or treaty change.",
  "events": [
   {
-   "target": "NVDA (held line; top-3 weight in S&P 500, NDX and FTSE All-World)",
+   "target": "ndx100",
    "severity": 1,
-   "issue": "Watch. The CEO has been reinstated (T1 8-K). The committee investigation, the reported accounting and smuggling probes, the shareholder suit and the 3 Dec Senate testimony are all still open. The Q3 10-Q is unfiled as of 29 Nov (deadline about 4 Dec), and there is no NT 10-Q or Item 4.02 on EDGAR. Raise to 2 if either appears.",
+   "issue": "NVDA watch: CEO reinstated; probes open; Q3 10-Q unfiled (deadline ~4 Dec); 3 Dec Senate hearing.",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "date": "2026-11-23"
   },
   {
-   "target": "Nvidia China/export-control exposure",
+   "target": "sp500",
    "severity": 1,
-   "issue": "BIS added three Megaspeed companies and four other entities to the Entity List, effective 23 Nov (Federal Register, 25 Nov). Nvidia is not named. Bills that would tighten China's chip access are pending (Reuters).",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt",
+   "issue": "NVDA watch (top-3 weight): same as the ndx100 row; Entity List widened to Megaspeed.",
+   "url": "https://www.investing.com/news/stock-market-news/analysisjensen-huangs-return-to-nvidia-fuels-washington-fight-over-chinas-chip-access-5050326",
    "date": "2026-11-25"
   },
   {
-   "target": "ndx100 (XNAS.L / CNDX.L / EQQU.L): ANT fast entry",
+   "target": "world",
    "severity": 1,
-   "issue": "Pending. The day-7 ranking is 30 Nov, the announcement is expected 11 Dec and the effective date is 21 Dec. Nasdaq has not confirmed any of this, and only T3 sources exist so far. No constituent is removed, and the weight is about 0.8-1%.",
+   "issue": "NVDA watch (top-3 weight in FTSE All-World); ANT FTSE GEIS fast entry effective 21 Dec.",
+   "url": "https://www.lseg.com/en/insights/ftse-russell/what-you-need-to-know-about-the-december-2026-russell-reconstitution",
+   "date": "2026-11-25"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 1,
+   "issue": "ANT Nasdaq-100 fast entry pending (~11 Dec announcement, ~21 Dec effective, ~1% weight) plus the December capping test.",
    "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
    "date": "2026-11-23"
   },
   {
-   "target": "ndx100: December capping (NVDA/MSFT/AAPL/AVGO)",
-   "severity": 1,
-   "issue": "There is no projection or Nasdaq notice for the 4.5%/48% aggregate test. The outcome comes on 11 Dec.",
-   "url": "https://www.dombey.capital/blog/nasdaq-100-reconstitution",
-   "date": ""
-  },
-  {
-   "target": "XNAS.L Xtrackers Nasdaq 100 UCITS ETF 1C (IE00BMFKG444)",
+   "target": "XNAS.L",
    "severity": 0,
-   "issue": "Resolved by the verifier: the issuer KID (16 Feb 2026) and the factsheet (30 Oct 2026) both give an ongoing charge or all-in fee of 0.20%. The 0.10% figure has no issuer support. This is not an event.",
+   "issue": "TER confirmed at 0.20% by the issuer KIID and factsheet; no fee change.",
    "url": "https://api.fundinfo.com/document/79065e4d60a8dc0972a1854eb6a99e1b_114385/KID_GB_en_IE00BMFKG444_YES_2026-02-16.pdf",
    "date": "2026-02-16"
   },
   {
-   "target": "VWRA.L Vanguard FTSE All-World UCITS ETF (IE00BK5BQT80)",
-   "severity": 1,
-   "issue": "The 10 Dec UCITS EGM agenda is unverified. The product page shows OCF 0.14% and the FTSE All-World benchmark, unchanged.",
-   "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
-   "date": ""
-  },
-  {
-   "target": "GICS 2027 structure (AI sub-industries, Application Software)",
-   "severity": 1,
-   "issue": "Final results have not been found yet and could shift sector weights.",
-   "url": "https://www.msci.com/indexes/index-resources/gics",
-   "date": ""
-  },
-  {
-   "target": "sp500 (SPXS.L, CSPX.L, VUAA.L): AES replaced by SharkNinja",
+   "target": "VWRA.L",
    "severity": 0,
-   "issue": "Routine M&A-driven change effective 2 Dec 2026 (T1, verifier-confirmed).",
+   "issue": "10 Dec Vanguard Funds plc AGM: routine plus a UCITS VI LMT Articles amendment; OCF 0.14%, benchmark unchanged.",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "date": "2026-11-06"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "SharkNinja replaces AES in the S&P 500, effective 2 Dec (M&A, routine).",
    "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
    "date": "2026-11-23"
   },
   {
-   "target": "world (Russell 1000 / FTSE global): ANT fast entry",
+   "target": "world",
    "severity": 1,
-   "issue": "Conditional FTSE Russell fast entry after the 11 Dec close, then 21 Dec for global indexes. The primary notice was not retrieved, and the only source (T3) is dated outside the window.",
-   "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar",
+   "issue": "GICS 2027 final results are overdue; the consultation keeps NVDA/AVGO in IT.",
+   "url": "https://www.msci.com/indexes/index-resources/gics",
    "date": "2026-11-29"
   },
   {
-   "target": "world (VWRA.L / ACWD.L): FTSE GEIS December and MSCI November reviews",
+   "target": "world",
    "severity": 0,
-   "issue": "No changes or revisions verified. The GEIS revision window runs to 4 Dec, and MSCI goes live at the 30 Nov close.",
-   "url": "https://www.lseg.com/en/ftse-russell/indices/global-equity-index-series",
-   "date": "2026-11-25"
-  },
-  {
-   "target": "US estate tax for NRAs (US$60k)",
-   "severity": 0,
-   "issue": "Unchanged per the IRS page updated 23 Nov 2026 (verifier-confirmed).",
+   "issue": "NRA US estate-tax threshold unchanged at US$60k; no US-Ireland treaty action.",
    "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
-   "date": "2026-11-23"
-  },
-  {
-   "target": "US-Ireland double tax treaty",
-   "severity": 0,
-   "issue": "No Treasury release or protocol in the window. The headline is unconfirmed.",
-   "url": "https://home.treasury.gov/news/press-releases",
    "date": "2026-11-23"
   }
  ]

@@ -1,31 +1,28 @@
-# EVT05 Issuer, custodian and counterparty health: 2026-W48 (21-27 Nov 2026)
+# EVT05: Issuer, custodian and counterparty health (2026-W48, 21-27 Nov 2026)
 
-**Status:** unsaturated after 2 rounds and 9 explorers. All scores are 0 with low confidence.
+**Status:** not saturated after 2 rounds and 9 explorers. Every score is 0 with low confidence.
 
-**Verified null checks**
-- IBKR filed nothing on EDGAR after its 5 Nov 10-Q. The last 8-K was on 15 Oct (Q3 results). A full-text search for 8-Ks filed 21-27 Nov returned 0 hits.
-- VWRA (Vanguard Funds plc) and Invesco Markets plc posted only daily NAV RNS in the window.
-- The Central Bank of Ireland's latest press release is dated 19 Nov (Financial Stability Review). It published no ManCo or depositary action.
+**Bottom line:** no confirmed incident at any issuer, custodian, depositary or counterparty in the window. No severity is 2 or higher, so nothing here blocks deposits.
 
-**Scores:** global_equity 0, us_large_broad 0, tech_ai_semis 0, all with low confidence.
+**Verified (spot-checked by the verifier):**
+- **IBKR filings:** the EDGAR feed shows no filing after the 10-Q of 5 Nov, and a full-text search finds no 8-K for 21-27 Nov.
+- **VWRA:** the RNS feed shows only daily NAV notices for 23-27 Nov.
+- **France:** on 27 Nov S&P affirmed France at A+/A-1 and moved the outlook to negative. This was not a downgrade, so spillover risk to the SocGen and BNP swap counterparties behind SPXS is limited for now.
+- **IBKR share price:** Trefis (T3) attributes the fall to the broad AI and crypto selloff. The shares rebounded 7.4% on 23 Nov with no company news.
 
-**Severity 1 watch items**
-1. IBKR custodian. The lead reports a fall of about 13% in IBKR shares on 16-20 Nov with no cause found. No cited fact supports the price move, so it is unverified.
-2. IBKR account entity for the UAE-resident account is unconfirmed. If the account sits with IBIE, the Irish ICS cap is EUR 20,000. If it sits with IBUK, FSCS applies.
+**Watch items (severity 1):**
+1. **IBKR share fall:** about 13% on 16-20 Nov. No primary-source cause yet.
+2. **Account entity unconfirmed:** the DIFC presence is an IBUK branch, and US securities likely sit with IB LLC under SIPC. If the account is with IBIE, the Irish ICS cap of EUR 20,000 applies. Check the account statement.
 
-No severity reaches 2.
+**Background:** XNAS has had no notice since 17 Nov; the Deutsche AM rebrand is branding only.
 
-**Verifier changes**
-- No score was at +/-2 and no severity was at 2 or more, so nothing needed lowering under those rules.
-- Lowered global_equity confidence from medium to low (cap for an unsaturated pillar).
-- Renamed duplicate fact ids by explorer.
-- Re-tiered Investegate facts to T3.
-- Flagged the unsourced IBKR price move.
+**Open threads:**
+- SocGen and BNP rating actions
+- the SPXS swap counterparty list
+- issuer RNS for SPXS, CSPX, VUAA, EQQU and CNDX
+- the LSE venue check
+- any regulatory action against IBKR
 
-**Open threads**
-- Cause of the IBKR share fall
-- IBKR account entity
-- S&P France review on 27 Nov and any SocGen/BNP spillover to SPXS swaps
-- SPXS counterparty list
-- XNAS notices (the Deutsche AM page returned 404)
-- LSE venue check
+**Verifier changes:**
+- global_equity confidence lowered from medium to low (cap for an unsaturated pillar).
+- Duplicate fact ids renamed and retrieval dates labelled.

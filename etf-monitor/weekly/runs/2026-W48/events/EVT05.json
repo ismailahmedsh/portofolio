@@ -1,70 +1,42 @@
 {
-  "pillar_id": "EVT05",
-  "week": "2026-W48",
-  "summary": "No issuer, custodian, depositary or counterparty incident found in 21-27 Nov 2026. IBKR filed no 8-K after 5 Nov (verified on EDGAR); VWRA and Invesco Markets plc feeds show only NAV RNS; CBI published nothing in window. Two severity-1 watch items: unexplained IBKR share fall (move unsourced) and unconfirmed IBKR account entity/protection scheme. Pillar unsaturated; all scores 0, low confidence.",
-  "events": [
-    {
-      "target": "world",
-      "severity": 1,
-      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "sp500",
-      "severity": 1,
-      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "ndx100",
-      "severity": 1,
-      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "world",
-      "severity": 1,
-      "issue": "IBKR account entity and protection scheme unconfirmed (IBIE/ICS EUR 20k vs IBUK/FSCS).",
-      "url": "https://www.investorcompensation.ie/claimant/compensation-limits.225.html",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "VWRA.L",
-      "severity": 0,
-      "issue": "Only daily NAV RNS 23-27 Nov; no depositary/administrator change.",
-      "url": "https://www.investegate.co.uk/company/VWRA",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "ACWD.L",
-      "severity": 0,
-      "issue": "No announcements seen in window.",
-      "url": "https://www.investegate.co.uk/company/ACWD",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "SPXS.L",
-      "severity": 0,
-      "issue": "Invesco Markets plc feed only NAV RNS 20-26 Nov; swap counterparties and S&P France review unchecked.",
-      "url": "https://www.investegate.co.uk/company/SPXP",
-      "date": "2026-11-26"
-    },
-    {
-      "target": "XNAS.L",
-      "severity": 0,
-      "issue": "DWS rebrand to Deutsche AM (web only); no fund notice readable.",
-      "url": "https://group.deutsche-am.com/",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "NVDA",
-      "severity": 0,
-      "issue": "No custody or issuer event found.",
-      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
-      "date": "2026-11-29"
-    }
-  ]
+ "pillar_id": "EVT05",
+ "week": "2026-W48",
+ "summary": "No confirmed issuer, custodian or counterparty incident on 21-27 Nov 2026. Two severity-1 watch items concern IBKR: the unexplained share fall (attributed to the broad market) and the unconfirmed account entity and protection scheme. S&P affirmed France at A+ with a negative outlook, which is not a downgrade.",
+ "events": [
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "IBKR (custodian of all lines) watch: shares fell about 13% on 16-20 Nov in a market-wide selloff; no 8-K through 29 Nov.",
+   "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "sp500",
+   "severity": 1,
+   "issue": "IBKR custodian watch (same as world). SPXS counterparty note: S&P affirmed France at A+ with a negative outlook on 27 Nov; no bank rating action seen.",
+   "url": "https://www.aol.com/articles/p-revises-france-outlook-negative-212701000.html",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "ndx100",
+   "severity": 1,
+   "issue": "IBKR custodian watch (same as world). No XNAS notice since 17 Nov, and the Deutsche AM rebrand is branding only.",
+   "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "The account entity and protection scheme are unconfirmed: the DIFC presence is an IBUK branch; IBIE would mean an ICS cap of EUR 20,000.",
+   "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch-information.php",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Only daily NAV RNS for 23-27 Nov.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-11-27"
+  }
+ ]
 }

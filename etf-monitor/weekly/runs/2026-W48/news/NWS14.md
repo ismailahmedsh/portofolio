@@ -1,32 +1,24 @@
-# NWS14 Fund flows and positioning, 2026-W48 (Nov 21-27), verified
+# NWS14 Fund flows and positioning - 2026-W48 (Nov 21-27)
 
-**Status:** unsaturated (2 rounds, 12 explorers). All scores are 0 with low confidence.
+**Status:** not saturated (2 rounds, 12 explorers). Scores capped at |1|, low confidence.
 
-| Group | Score | Note |
-|---|---|---|
-| global_equity | 0 | ICI world equity inflows of $17.6bn are dip-buying, not a record. AAII bearish is 45.4%. |
-| us_large_broad | 0 | Domestic equity ETF inflows of $53.3bn. AAII spread is -8.3. No extreme. |
-| tech_ai_semis | 0 | TQQQ/SQQQ figures are asset levels, not flows. FMS crowding is unverified. |
-| em_broad | 0 | Only share-count snapshots. IIF October outflow is background. |
-| govt_bonds | 0 | 10Y +2bp. IEF +0.01% on the week. SOFR month-end drift, no stress. |
-| credit_bonds | 0 | IG/HY OAS flat. Bond outflows are steady, not capitulative. |
+**Scores:** all six groups score 0 (low): global_equity, us_large_broad, tech_ai_semis, em_broad, govt_bonds, credit_bonds. No group has two independent in-window sources showing a flow or positioning extreme.
 
-**Severities (both 1):**
-- **IEF/LQD flag (reworded):** the -5.69% and -5.40% "vs world" moves come from VT rising 5.70% off a crash-day close on Nov 20 (-3.46%). Engine-methodology note, not a bond selloff. Against VWRA.L the lag is about 3.4 and 3.1 points.
-- **CCC OAS:** 14.17%, drifting wider. Watch for spillover.
+**Key evidence**
+- **Equity flows (ICI, week to Nov 18):** equity funds +$55.8bn (domestic $38.2bn, world $17.6bn); ETF issuance $53.3bn domestic, $21.5bn world. Dip-buying, not shown as a record.
+- **Sentiment:** AAII bearish 45.4% (spread -8.3); unofficial Fear & Greed 25. Mildly contrarian-positive.
+- **BofA FMS:** cash 3.6% and semis crowding remain unverified and unused.
+- **Rates (verifier-confirmed):** 10Y 4.92% to 4.94%; SOFR 3.92% to 3.95%, no spike; standing repo $23bn on Nov 27 (month-end/holiday).
+- **Credit (verifier-confirmed):** IG OAS flat at 0.98-0.99, HY about 3.77; CCC OAS 14.17%, very wide and widening.
 
-**Verifier:** there were no ±2 scores and no severity of 2 or more, so no mandatory downgrades applied. I spot-checked four pages and each matched:
-- ICI combined flows: $55.84bn equity, $38.23bn domestic, -$4.68bn taxable bond.
-- FRED CCC OAS: 14.17.
-- AAII: 37.1 / 17.5 / 45.4.
-- VT price history: 142.08 to 150.18.
+**Severities (both 1)**
+1. **IEF/LQD relative signals are an artifact.** IEF +0.01%, LQD +0.30% absolute. The -5.69/-5.40 relative moves come from VT's +5.70% rebound off the Nov 20 crash-day close, not bond selling.
+2. **CCC tail spread widening.** Watch BB/BBB spillover.
 
-I relabelled duplicate fact IDs and flagged the conflict over the CFTC release date (Nov 30 vs Dec 4).
+**Verifier**
+- No ±2 scores or 2+ severities, so no downgrades.
+- Treasury, FRED IG/CCC and NY Fed SOFR confirmed by fetch.
+- ICI pages did not render; ICI figures marked unconfirmed.
+- Duplicate fact IDs renumbered.
 
-**Open threads:**
-- CFTC Nov 24 positioning
-- ICI week to Nov 25
-- Lipper/EPFR flows
-- BofA FMS confirmed by a T2 source
-- Week-on-week ETF share diffs
-- Cause of CCC stress
+**Open threads:** Nov 24 CFTC COT (Nov 30 or Dec 4); ICI week to Nov 25; ETF share-count diffs; T2 FMS confirmation; Lipper/EPFR flows; cause of CCC widening.

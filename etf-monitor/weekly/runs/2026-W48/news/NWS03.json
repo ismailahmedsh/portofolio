@@ -9,8 +9,8 @@
    "group": "us_large_broad",
    "score": 0,
    "confidence": "low",
-   "rationale": "Fundamentals firm: Q3 blended growth 31.9%, 84% beat rate, Q4/CY26 EPS revised up in October, forward P/E ~17.7, and Thanksgiving-week guidance raises broadening (Dell, Workday, Autodesk, ADI, Best Buy). Offsets: +3.1% surprise is the smallest since Q4 2022, Mag 7 missed, NVDA governance unresolved. All revision data is one vendor (FactSet) with an Oct 29-early Nov data cut, so the two-independent-source bar for |1| is not met. Last week's -1 falsifier (SEC probe in 8-K/10-Q) did not trigger; 10-Q still pending (due ~Dec 4).",
-   "falsifier": "+1 if LSEG I/B/E/S or late-November FactSet confirms rising Q4/CY27 EPS with VIX below 22. -1 if the NVDA Q3 FY27 10-Q/8-K discloses an SEC or DOJ accounting investigation or restatement, an NT 10-Q is filed, or November data shows Q4/CY27 EPS cuts.",
+   "rationale": "Fundamentals are firm: Q3 blended growth 31.9%, 84% beat rate, Q4/CY26 EPS revised up in October against the usual first-month cut, forward P/E ~17.7, and Thanksgiving-week guidance raises broadening (Dell, Workday, Autodesk, ADI, Best Buy). Offsets: +3.1% surprise is the smallest since Q4 2022, Mag 7 missed, NVDA governance unresolved, December hike ~96% priced. All revision data is one vendor (FactSet) with a stale Oct 29-early Nov cut, so the two-independent-source bar for |1| is not met. Last week's -1 falsifier (SEC probe in 8-K/10-Q) did not trigger; 10-Q due ~Dec 4.",
+   "falsifier": "+1 if LSEG I/B/E/S or late-November FactSet confirms rising Q4/CY27 EPS with VIX below 22. -1 if the NVDA Q3 FY27 10-Q or an 8-K discloses an SEC/DOJ accounting investigation or restatement, an NT 10-Q is filed, or November data shows Q4/CY27 EPS cuts.",
    "fact_ids": [
     "E2.F1",
     "E2.F2",
@@ -26,7 +26,8 @@
     "E3.F8",
     "E3.F11",
     "E3.F13",
-    "E3.F15"
+    "E3.F15",
+    "E4.F5"
    ],
    "n_sources": 9
   },
@@ -34,10 +35,14 @@
    "group": "us_small_mid_value",
    "score": 0,
    "confidence": "low",
-   "rationale": "No in-window source on S&P 600/Russell 2000 EPS revisions, floating-rate debt or December FOMC pricing; search budget exhausted. The only linked fact (NWS03-W48-F1) is a large-cap FactSet duplicate. Fewer than 2 valid dated sources, so 0 with low confidence by rule.",
-   "falsifier": "-1 if in-window CME FedWatch or Fed-speaker evidence shows a 50bp or extended hiking path together with small-cap EPS cuts. +1 if S&P 600/Russell 2000 Q4/CY27 revisions rise and December is framed as the last hike, with two dated sources.",
+   "rationale": "No in-window source on S&P 600 or Russell 2000 EPS revisions or floating-rate debt. The only in-window revision fact covers S&P 500 large caps (FactSet). Fed-funds futures (T3, published Nov 28, outside the window) show December hike odds firming to ~96% and a January second hike at ~66%, an extended hiking path that leans negative for small caps, but there is no dated in-window source and no small-cap EPS cut evidence, so 0.",
+   "falsifier": "-1 if in-window CME FedWatch or Fed-speaker evidence confirms a 50bp or extended hiking path together with S&P 600/Russell 2000 EPS cuts, from two dated sources. +1 if small-cap Q4/CY27 revisions rise and December is framed as the last hike.",
    "fact_ids": [
-    "NWS03-W48-F1"
+    "NWS03-W48-F1",
+    "E5.F5",
+    "E5.F1",
+    "E5.F2",
+    "E5.F4"
    ],
    "n_sources": 0
   },
@@ -45,14 +50,14 @@
    "group": "us_factor_dividend",
    "score": 0,
    "confidence": "low",
-   "rationale": "No in-window dividend changes from large SCHD holdings (PR Newswire list and AbbVie newsroom show none) and no value-vs-growth data (Schwab/S&P DJI 403). Tangential facts are mixed: Deere FY27 net income midpoint below FY26 with early large-ag recovery, strong ADI print, ConocoPhillips earmarking Norway proceeds for 2027 buybacks. Fewer than 2 valid dated sources on the thesis, so 0 low.",
-   "falsifier": "-1 if dated T1 releases show dividend cuts or freezes among large energy, staples or pharma holdings, or T2 reports show sustained rotation out of value. +1 if large holdings announce above-trend raises alongside T2-reported rotation into value.",
+   "rationale": "No in-window dividend changes from SCHD's large holdings and no T2 value-versus-growth data. AbbVie, Pfizer and Coca-Cola show no November declarations. ConocoPhillips' Norway sale earmarks proceeds for buybacks with no dividend change. Merck's and ConocoPhillips' declarations predate the window. Tangential prints are mixed: Deere's FY27 guide midpoint is below FY26, while ADI's print was strong. Fewer than 2 relevant dated sources, so 0.",
+   "falsifier": "-1 if dated T1 releases show dividend cuts or freezes among large energy, staples or pharma holdings, or T2 reports show sustained rotation out of value. +1 if large holdings such as AbbVie or Amgen announce above-trend raises alongside T2-reported rotation into value.",
    "fact_ids": [
     "E3.F12",
     "E3.F13",
     "E3.F14",
     "E6.F1",
-    "E6.F6"
+    "E6.F5"
    ],
    "n_sources": 1
   },
@@ -60,8 +65,8 @@
    "group": "global_equity",
    "score": 0,
    "confidence": "low",
-   "rationale": "Yardstick group, neutral by construction. US EPS momentum supports ~60%+ of ACWI, but no ex-US revision data was retrieved. NVDA governance and the ANT IPO are single-company matters with no confirmed regulatory escalation.",
-   "falsifier": "A confirmed SEC or DOJ action against NVIDIA triggering an AI-complex de-rating, or synchronized global EPS downgrades in November.",
+   "rationale": "The world is the yardstick, so this group is neutral by construction. US EPS momentum supports the ~60%+ US weight of ACWI, but no ex-US revision data was retrieved. NVDA governance and the ANT IPO are single-company matters with no confirmed regulatory escalation. ANT's index entry flows (~$4.6bn under NDX fast entry, MSCI add Nov 30) are small.",
+   "falsifier": "Confirmed SEC/DOJ action against NVIDIA triggering an AI-complex de-rating, or synchronized global EPS downgrades in November.",
    "fact_ids": [
     "E1.F1",
     "E1.F3",
@@ -75,51 +80,51 @@
  ],
  "severities": [
   {
-   "target": "NVDA",
+   "target": "NVDA (NVIDIA Corp, held) governance and legal",
    "severity": 1,
-   "issue": "Watch. Huang reinstated Nov 22; independent-director investigation (foreign-intelligence reporting) ongoing; national-security/export-control committee and CCO search. Unnamed government investigations continue. No SEC accounting probe confirmed; Q3 FY27 10-Q pending (deadline ~Dec 4).",
+   "issue": "Watch. Huang reinstated Nov 22; independent-director investigation (foreign-intelligence reporting) ongoing; national-security/export-control committee and CCO search. Unnamed government investigations continue. No SEC accounting probe in any filing (verifier: EX-99.1 does not mention the SEC). Q3 FY27 10-Q pending, deadline ~Dec 4.",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "date": "2026-11-23"
   },
   {
-   "target": "ANT index eligibility and float",
+   "target": "ANT (Anthropic PBC) index eligibility and float",
    "severity": 0,
-   "issue": "IPO closed Nov 20 (1.127bn Class A at $83). 313m restricted Class N shares likely excluded from float. No NDX/S&P 500 fast-entry notice found.",
+   "issue": "IPO closed Nov 20 (1.127bn Class A at $83 per 8-K; CNBC's 980m figure is superseded). 313m restricted Class N shares likely excluded from float. No official Nasdaq-100 notice; T3 sources expect NDX entry Dec 21; not S&P 500 eligible until late 2027.",
    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
    "date": "2026-11-25"
   },
   {
    "target": "S&P 500 earnings surprise magnitude",
    "severity": 1,
-   "issue": "Q3 aggregate surprise +3.1%, lowest since Q4 2022; Mag 7 Q3 growth 27.0% vs 33.6% expected. Watch for Q4/CY27 cuts.",
+   "issue": "Q3 aggregate surprise +3.1%, lowest since Q4 2022 (verified). Mag 7 Q3 growth 27.0% vs 33.6% expected. Watch for Q4/CY27 estimate cuts.",
    "url": "https://insight.factset.com/sp-500-companies-are-reporting-lowest-earnings-surprise-percentage-since-q4-2022",
    "date": "2026-11-26"
   },
   {
-   "target": "ZS in NDX and tech ETFs",
+   "target": "Zscaler (ZS) in NDX and tech ETFs",
    "severity": 1,
-   "issue": "CrowdStrike all-stock acquisition of Zscaler ($43.9bn, 1.135 CRWD per ZS); ZS leaves indices at close (2H CRWD FY28); guidance withdrawn.",
+   "issue": "CrowdStrike to acquire Zscaler all-stock (~$43.9bn, 1.135 CRWD per ZS; verified). ZS leaves indices at close (2H CRWD FY28); ZS guidance withdrawn.",
    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/d115803dex991.htm",
    "date": "2026-11-23"
   },
   {
-   "target": "HPQ / PC OEMs",
+   "target": "HP Inc. (HPQ) / PC OEMs",
    "severity": 1,
-   "issue": "PC units -29% y/y; memory and storage cost pressure; FY27 EPS guide moves to ex-SBC basis.",
+   "issue": "PC units -29% y/y; memory and storage cost pressure (both verified). FY27 EPS guide moves to an ex-SBC basis.",
    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
    "date": "2026-11-24"
   },
   {
-   "target": "DE",
+   "target": "Deere (DE)",
    "severity": 1,
-   "issue": "FY27 net income guide $4.50-5.25bn, midpoint below FY26 $4.860bn, incl. pension settlement charge; large-ag recovery early.",
+   "issue": "FY27 net income guide $4.50-5.25bn (verified); midpoint below FY26 $4.86bn, includes pension settlement charge; large-ag recovery early.",
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
    "date": "2026-11-25"
   },
   {
-   "target": "US retailers (BBY, DKS) tariff refunds",
+   "target": "US retailers (BBY, DKS) tariff-refund margin support",
    "severity": 0,
-   "issue": "One-off IEEPA tariff refunds flatter reported results (BBY $41m in gross profit; DKS excludes from non-GAAP).",
+   "issue": "One-off IEEPA tariff refunds flatter results: Best Buy $41m in gross profit; Dick's excludes from non-GAAP.",
    "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
    "date": "2026-11-24"
   },
@@ -134,55 +139,55 @@
  "facts": [
   {
    "id": "E1.F1",
-   "claim": "NVIDIA 8-K (Item 5.02): board reinstated Jen-Hsun Huang as President, CEO and director on Nov 22; the 8-K is silent on SEC/investigations.",
+   "claim": "NVIDIA 8-K Item 5.02 (filed Nov 23): board reinstated Jen-Hsun Huang as President, CEO and director on Nov 22; 8-K silent on SEC/investigations.",
    "date": "2026-11-23",
-   "source": "NVIDIA Form 8-K",
+   "source": "NVIDIA Form 8-K (acc. 0001045810-26-000090)",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "quote": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA’s President,",
+   "quote": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA's President,",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F2",
-   "claim": "Independent-director committee with own counsel investigating reports Huang was target of a foreign intelligence effort (not accounting); will proceed to conclusion.",
+   "claim": "EX-99.1: independent-director committee with own counsel will carry its investigation to conclusion; tied to foreign-intelligence reporting, not accounting.",
    "date": "2026-11-23",
-   "source": "NVIDIA EX-99.1",
+   "source": "NVIDIA press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "quote": "The Board reiterated that the committee's investigation will proceed to conclusion.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "verified_by_verifier"
+   "verified": true
   },
   {
    "id": "E1.F3",
-   "claim": "NVIDIA will keep cooperating with unnamed ongoing government investigations; no SEC accounting probe confirmed (verifier: no SEC mention in release body).",
+   "claim": "NVIDIA will keep cooperating with unnamed ongoing government investigations; no SEC accounting probe confirmed (verifier: page does not mention the SEC).",
    "date": "2026-11-23",
-   "source": "NVIDIA EX-99.1",
+   "source": "NVIDIA press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "quote": "NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "verified_by_verifier"
+   "verified": true
   },
   {
    "id": "E1.F4",
-   "claim": "NVIDIA searching for a new Chief Compliance Officer and forming a national security and export control committee.",
+   "claim": "NVIDIA starting a Chief Compliance Officer search and forming a national security and export control committee of independent directors.",
    "date": "2026-11-23",
-   "source": "NVIDIA EX-99.1",
+   "source": "NVIDIA press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "quote": "NVIDIA is commencing a search to fill a new position",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F5",
-   "claim": "Board confident reinstatement poses no national security risk, citing senior US government input.",
+   "claim": "Board confident reinstatement poses no national security risk; cites input from senior US government officials.",
    "date": "2026-11-23",
    "source": "NVIDIA newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -190,47 +195,47 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F6",
-   "claim": "Background: Nov 12 8-K reported Huang's resignation; Kress interim CEO; no reason, no SEC mention.",
+   "claim": "Background: Nov 12 8-K reported Huang's resignation; CFO Kress interim CEO; no reason given.",
    "date": "2026-11-12",
-   "source": "NVIDIA 8-K EX-99.1",
+   "source": "NVIDIA 8-K EX-99.1 (acc. 0001045810-26-000082)",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
    "quote": "Jensen Huang has resigned as President, Chief Executive Officer, and a member of the Board, effective immediately.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F7",
-   "claim": "EDGAR index Nov 1-29: no NVIDIA 10-Q, NT 10-Q or Item 4.02 8-K; 8-Ks on Nov 12, 17, 23. Q3 FY27 10-Q not yet filed.",
+   "claim": "EDGAR index (checked Nov 29): no NVIDIA 10-Q, NT 10-Q or Item 4.02 8-K Nov 1-29; only 8-Ks Nov 12/17/23 and a 13F-HR. Null check; snapshot date is post-window.",
    "date": "2026-11-29",
-   "source": "SEC EDGAR NVIDIA filing index",
+   "source": "SEC EDGAR filing index, CIK 0001045810",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=exclude&count=40",
    "quote": "8-K 2026-11-23 Current report, items 5.02 and 9.01",
    "tier": "T1",
    "kind": "fact",
-   "in_window": true,
-   "verified": "not_rechecked"
+   "in_window": false,
+   "verified": null
   },
   {
    "id": "E1.F8",
-   "claim": "Anthropic PBC closed IPO Nov 20: 1.127bn Class A at $83 (~$119.5bn gross), Nasdaq: ANT.",
+   "claim": "Anthropic PBC closing 8-K: IPO completed Nov 20, 1.127bn Class A at $83 (~$119.5bn gross), Nasdaq ticker ANT.",
    "date": "2026-11-25",
-   "source": "Anthropic PBC Form 8-K",
+   "source": "Anthropic PBC Form 8-K (acc. 0001628280-26-075973)",
    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
    "quote": "On November 20, 2026, the Company completed its IPO of 1,127,000,000 shares of Class A Common Stock,",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F9",
-   "claim": "Concurrent private placement of 313.25m restricted non-voting Class N shares (~$26.0bn) to strategic investors; likely excluded from index float near term.",
+   "claim": "Concurrent private placement of 313.25m restricted non-voting Class N shares (~$26.0bn) to AMD, Broadcom, Google, Micron, Microsoft, NVIDIA, TSMC Partners; likely excluded from index float near term.",
    "date": "2026-11-25",
    "source": "Anthropic PBC Form 8-K Item 3.02",
    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
@@ -238,35 +243,35 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E1.F10",
-   "claim": "No Nasdaq or S&P DJI ANT fast-entry notice found; Nasdaq IR and S&P DJI returned 403/503 (null check incomplete).",
+   "claim": "No Nasdaq or S&P DJI ANT fast-entry notice found on NDX overview (fetched Nov 29); Nasdaq IR and S&P DJI returned 403/503. Null check, post-window snapshot.",
    "date": "2026-11-29",
    "source": "Nasdaq Global Indexes NDX overview",
    "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX",
    "quote": "Nasdaq-100 Methodology Changes FAQ",
    "tier": "T1",
    "kind": "fact",
-   "in_window": true,
-   "verified": "not_rechecked"
+   "in_window": false,
+   "verified": null
   },
   {
    "id": "E2.F1",
-   "claim": "FactSet: Q4 2026 S&P 500 bottom-up EPS +1.4% Sep 30-Oct 29 ($93.49 to $94.79) vs usual first-month cut; 3rd straight quarter. Published Nov 26 but data cut Oct 29 (stale).",
+   "claim": "FactSet: Q4 2026 S&P 500 bottom-up EPS +1.4% Sep 30-Oct 29 ($93.49 to $94.79) vs typical first-month cut of 1.1-1.9%; 3rd straight quarter of increases. Page dated Nov 26 but data cut Oct 29.",
    "date": "2026-11-26",
-   "source": "FactSet Earnings Insight",
+   "source": "FactSet Earnings Insight (John Butters)",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
    "quote": "During the month of October, analysts have increased EPS estimates for S&P 500 companies for the fourth quarter.",
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
    "id": "E2.F2",
-   "claim": "FactSet: CY2026 S&P 500 EPS +0.6% in October to $363.94; no CY2027 figure.",
+   "claim": "FactSet: CY2026 S&P 500 bottom-up EPS +0.6% in October to $363.94 from $361.80.",
    "date": "2026-11-26",
    "source": "FactSet Earnings Insight",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
@@ -274,7 +279,7 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E2.F3",
@@ -286,11 +291,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "verified_by_verifier"
+   "verified": true
   },
   {
    "id": "E2.F4",
-   "claim": "FactSet: 91% reported, 84% beat (5y avg 78%); negative surprises punished -1.1% vs -3.1% avg; Q4 EPS cited at $94.49 (+1.1%), inconsistent with E2.F1.",
+   "claim": "FactSet: 91% reported, 84% beat (5y avg 78%); negative surprises punished -1.1% vs -3.1% avg; Q4 EPS cited $94.49 (+1.1%), inconsistent with E2.F1 ($94.79), implying a different data cut.",
    "date": "2026-11-26",
    "source": "FactSet Earnings Insight",
    "url": "https://insight.factset.com/market-is-punishing-negative-eps-surprises-less-than-average-for-sp-500-companies-for-q3",
@@ -298,11 +303,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E2.F5",
-   "claim": "FactSet: Mag 7 Q3 growth 27.0% vs 33.6% expected, below other 493 (~32.6%); Q4 expected 24.1% vs 30.8%: breadth widening.",
+   "claim": "FactSet: Mag 7 Q3 growth 27.0% vs 33.6% Sep 30 estimate, below other 493 (~32.6%); Q4 expected Mag 7 24.1% vs other 493 30.8%.",
    "date": "2026-11-26",
    "source": "FactSet Earnings Insight",
    "url": "https://insight.factset.com/mag-7-reported-lower-earnings-growth-than-other-493-sp-500-companies-for-q3",
@@ -310,11 +315,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E2.F6",
-   "claim": "Background: S&P 500 forward P/E 17.7 on Nov 5, lowest since Nov 2023; forward EPS +33.6% YTD vs price +7.4%.",
+   "claim": "Background: S&P 500 forward 12M P/E 17.7 on Nov 5, lowest since Nov 2023, below 5y (19.8) and 10y (19.1) averages.",
    "date": "2026-11-09",
    "source": "FactSet Earnings Insight",
    "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years",
@@ -322,67 +327,67 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E2.F7",
    "claim": "S&P DJI: SharkNinja to join the S&P 500 (routine rebalance).",
    "date": "2026-11-23",
-   "source": "S&P DJI press release",
+   "source": "S&P Dow Jones Indices press release",
    "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
    "quote": "SharkNinja Set to Join S&P 500",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F1",
    "claim": "Dell Q3 FY27 record revenue $54.9bn, +103% y/y.",
    "date": "2026-11-24",
-   "source": "Dell press release",
+   "source": "Dell Technologies press release",
    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
    "quote": "Record revenue of $54.9 billion, up 103% year over year",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F2",
    "claim": "Dell AI-optimized server revenue $22.0bn, +291% y/y.",
    "date": "2026-11-24",
-   "source": "Dell press release",
+   "source": "Dell Technologies press release",
    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
    "quote": "Record AI-Optimized Servers revenue: $22.0 billion, up 291% year over year",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F3",
    "claim": "Dell AI orders $60.2bn; record $132.3bn AI backlog.",
    "date": "2026-11-24",
-   "source": "Dell press release",
+   "source": "Dell Technologies press release",
    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
    "quote": "We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders,",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F4",
-   "claim": "Dell raised FY27 revenue guide to $202.0bn (from $192.0bn) and AI server guide to $78bn; CSG revenue +3%, CSG op income -6%.",
+   "claim": "Dell raised FY27 revenue guide to $202.0bn (from $192.0bn) and AI server guide to $78bn (from $74bn); CSG revenue +3%, CSG op income -6%.",
    "date": "2026-11-24",
-   "source": "Dell press release",
+   "source": "Dell Technologies press release",
    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
    "quote": "Full-year FY27 revenue guidance of $202.0 billion, up 78% year over year",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F5",
@@ -394,7 +399,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
    "id": "E3.F6",
@@ -406,7 +411,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F7",
@@ -418,11 +423,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
    "id": "E3.F8",
-   "claim": "Workday Q3 FY27 revenue $2.705bn (+11.2%); raised FY27 subscription revenue guide to $9.958bn and op margin guide to 31.5%.",
+   "claim": "Workday Q3 FY27 revenue $2.705bn (+11.2%); raised FY27 subscription guide to $9.958bn (+13%), non-GAAP op margin 31.5%.",
    "date": "2026-11-24",
    "source": "Workday 8-K Ex-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/wday-10312026x991.htm",
@@ -430,11 +435,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F9",
-   "claim": "Zscaler Q1 FY27 revenue +20% to $949.3m, ARR +21%; guidance withdrawn and call cancelled due to pending acquisition.",
+   "claim": "Zscaler Q1 FY27 revenue +20% to $949.3m, ARR +21% to $3.882bn; guidance withdrawn, call cancelled.",
    "date": "2026-11-23",
    "source": "Zscaler 8-K Ex-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
@@ -442,23 +447,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F10",
-   "claim": "CrowdStrike to acquire Zscaler all-stock (1.135 CRWD per ZS), ~$43.9bn, ~34% premium; close 2H CRWD FY28 subject to approvals.",
+   "claim": "CrowdStrike to acquire Zscaler all-stock (1.135 CRWD per ZS), ~$43.9bn, ~34% premium; close expected 2H CRWD FY28.",
    "date": "2026-11-23",
-   "source": "Zscaler 8-K Ex-99.1",
+   "source": "Zscaler 8-K Ex-99.1 (Item 1.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/d115803dex991.htm",
    "quote": "CrowdStrike will acquire Zscaler in an all-stock transaction that values Zscaler at approximately $43.9 billion.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
    "id": "E3.F11",
-   "claim": "Autodesk Q3 FY27 revenue $2.16bn (+17%); raised FY27 billings and revenue midpoints.",
+   "claim": "Autodesk Q3 FY27 revenue $2.16bn (+17%); raised FY27 billings and revenue midpoints (revenue $8.36-8.375bn).",
    "date": "2026-11-24",
    "source": "Autodesk 8-K Ex-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm",
@@ -466,7 +471,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F12",
@@ -478,11 +483,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F13",
-   "claim": "Deere Q4 FY26 net sales -2% to $12.115bn; FY27 net income guide $4.50-5.25bn vs FY26 $4.860bn, incl. pension settlement charge.",
+   "claim": "Deere Q4 FY26 net sales -2% to $12.115bn; FY27 net income guide $4.50-5.25bn vs FY26 $4.86bn, incl. $0.25-0.40bn pension settlement charge.",
    "date": "2026-11-25",
    "source": "Deere 8-K Ex-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
@@ -490,7 +495,7 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "verified_by_verifier"
+   "verified": true
   },
   {
    "id": "E3.F14",
@@ -502,11 +507,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F15",
-   "claim": "Best Buy Q3 FY27 comps +6.1% (5-year high), adj EPS $1.62; raised FY27 comps and EPS guide ($6.90-7.05).",
+   "claim": "Best Buy Q3 FY27 comps +6.1% (5-year high), adj EPS $1.62; raised FY27 comps to 3.4-4.0% and adj EPS to $6.90-7.05.",
    "date": "2026-11-24",
    "source": "Best Buy 8-K Ex-99",
    "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
@@ -514,11 +519,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F16",
-   "claim": "Best Buy gross profit helped by $41m of IEEPA tariff refunds.",
+   "claim": "Best Buy gross profit helped by $41m IEEPA tariff refunds.",
    "date": "2026-11-24",
    "source": "Best Buy 8-K Ex-99",
    "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
@@ -526,23 +531,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E3.F17",
-   "claim": "Dick's Q3 net sales +23.2% to $5.13bn (Foot Locker); non-GAAP EPS $1.94 vs $2.07; raised FY26 EPS guide; IEEPA refunds excluded from non-GAAP.",
+   "claim": "Dick's Q3 net sales +23.2% to $5.13bn (Foot Locker consolidated); non-GAAP EPS $1.94 vs $2.07; raised FY26 EPS guide; tariff refunds excluded from non-GAAP.",
    "date": "2026-11-24",
-   "source": "Dick's 8-K Ex-99.1",
+   "source": "Dick's Sporting Goods 8-K Ex-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm",
    "quote": "Includes IEEPA tariff refunds received attributable to tariff costs incurred in the prior year",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "NWS03-W48-F1",
-   "claim": "Duplicate of E2.F1 (same FactSet page); large caps only, no S&P 400/600 data. Not an independent source.",
+   "claim": "Duplicate of E2.F1 (same FactSet page): Q4 EPS +1.4%; S&P 500 only, no S&P 400/600. Not an independent source.",
    "date": "2026-11-26",
    "source": "FactSet Insight",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
@@ -550,328 +555,448 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
-   "id": "E4.F1",
-   "claim": "Round-2 recheck of E2.F1: Q4 EPS +1.4% Sep 30-Oct 29; Nov 26 byline but data to Oct 29 (treated as background by explorer).",
+   "id": "NWS03-W48-R2-F1",
+   "claim": "Duplicate of E2.F1: Q4 EPS +1.4% to $94.79 Sep 30-Oct 29; revision itself is pre-window.",
    "date": "2026-11-26",
-   "source": "FactSet Insight",
+   "source": "FactSet Insight (John Butters)",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
-   "quote": "increased by 1.4% (to $94.79 from $93.49) from September 30 to October 29",
+   "quote": "increased by 1.4% (to $94.79 from $93.49)",
    "tier": "T2",
    "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
+   "in_window": true,
+   "verified": true
   },
   {
-   "id": "E4.F2",
-   "claim": "Round-2 recheck of E2.F2: CY2026 EPS +0.6% to $363.94; no CY2027.",
+   "id": "NWS03-W48-R2-F2",
+   "claim": "Duplicate of E2.F2: CY2026 EPS +0.6% to $363.94; no CY2027 figure.",
    "date": "2026-11-26",
-   "source": "FactSet Insight",
+   "source": "FactSet Insight (John Butters)",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
    "quote": "the CY 2026 bottom-up EPS estimate increased by 0.6% (to $363.94 from $361.80)",
    "tier": "T2",
    "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "E4.F3",
-   "claim": "Two FactSet Nov 26 pieces disagree on Q4 EPS ($94.79 vs $94.49); neither uses Nov 21-27 data.",
-   "date": "2026-11-26",
-   "source": "FactSet Insight",
-   "url": "https://insight.factset.com/market-is-punishing-negative-eps-surprises-less-than-average-for-sp-500-companies-for-q3",
-   "quote": "Of these companies, 84% have reported actual EPS above the mean EPS estimate",
-   "tier": "T2",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "E4.F4",
-   "claim": "Q3 blended growth 31.9% but +3.1% surprise lowest since Q4 2022, vs 5y avg +7.5%.",
-   "date": "2026-11-26",
-   "source": "FactSet Insight",
-   "url": "https://insight.factset.com/sp-500-companies-are-reporting-lowest-earnings-surprise-percentage-since-q4-2022",
-   "quote": "the blended earnings growth rate has improved by 2.8 percentage points (to 31.9% from 29.1%) since September 30",
-   "tier": "T2",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "verified_by_verifier"
-  },
-  {
-   "id": "E4.F5",
-   "claim": "Q4 expected growth Mag 7 24.1% vs other 493 30.8%; Mag 7 Q3 27.0% vs 33.6% expected; references NVDA Nov 17 report.",
-   "date": "2026-11-26",
-   "source": "FactSet Insight",
-   "url": "https://insight.factset.com/mag-7-reported-lower-earnings-growth-than-other-493-sp-500-companies-for-q3",
-   "quote": "the actual earnings growth rate for the “Magnificent 7” companies for Q3 is 27.0%",
-   "tier": "T2",
-   "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E4.F6",
-   "claim": "Background: forward P/E 17.7 on Nov 5, below 5y (19.8) and 10y (19.1) averages.",
+   "id": "NWS03-W48-R2-F3",
+   "claim": "Duplicate of E2.F6: forward P/E 17.7 on Nov 5.",
    "date": "2026-11-09",
-   "source": "FactSet Insight",
+   "source": "FactSet Insight (John Butters)",
    "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years",
-   "quote": "the increase in the “E” has been the main driver of the decrease in the P/E ratio since the start of the year",
+   "quote": "below the 5-year average of 19.8",
    "tier": "T2",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E5.F1",
-   "claim": "NVIDIA reinstated Huang Nov 22; Kress reverts to CFO (duplicate of E1.F1).",
+   "id": "E4.F1",
+   "claim": "Duplicate of E1.F1 via full submission text: Huang reinstated Nov 22; Kress stays CFO.",
    "date": "2026-11-23",
-   "source": "NVIDIA Form 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "quote": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA's President, Chief Executive Officer and member of the Board of Directors, effective immediately.",
+   "source": "NVIDIA Form 8-K full text",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090.txt",
+   "quote": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E5.F2",
-   "claim": "Committee probe concerns foreign-intelligence reporting; cooperation with unnamed government inquiries; no SEC accounting probe mentioned.",
+   "id": "E4.F2",
+   "claim": "Duplicate of E1.F2: committee investigation continues; no SEC, accounting or 10-Q timing mention.",
    "date": "2026-11-23",
-   "source": "NVIDIA EX-99.1",
+   "source": "NVIDIA press release, EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+   "quote": "The Board reiterated that the committee's investigation will proceed to conclusion.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "E4.F3",
+   "claim": "Duplicate of E1.F3: cooperation with unnamed government investigations.",
+   "date": "2026-11-23",
+   "source": "NVIDIA press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "quote": "NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "verified_by_verifier"
+   "verified": true
   },
   {
-   "id": "E5.F3",
-   "claim": "Board cites senior US government input; creates National Security and Export Control Committee; CCO search.",
+   "id": "E4.F4",
+   "claim": "National Security and Export Control Committee and CCO hire point to export-control focus, not accounting.",
    "date": "2026-11-23",
-   "source": "NVIDIA EX-99.1",
+   "source": "NVIDIA press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
-   "quote": "the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang's reinstatement poses no national security risk.",
+   "quote": "a National Security and Export Control Committee comprised solely of independent directors",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E5.F4",
-   "claim": "No 10-Q or NT 10-Q for quarter ended Oct 25, 2026 on EDGAR; latest 10-Q Aug 26; deadline ~Dec 4 so not yet late.",
+   "id": "E4.F5",
+   "claim": "EDGAR Nov 29: no Q3 FY27 10-Q or NT 10-Q; quarter ended Oct 25, 40-day deadline ~Dec 4, not yet late. Post-window snapshot.",
    "date": "2026-11-29",
-   "source": "SEC EDGAR CIK 0001045810",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=40",
-   "quote": "10-Q | 2026-08-26 | 0001045810-26-000075",
+   "source": "SEC EDGAR company filing index",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=exclude&count=40",
+   "quote": "8-K 2026-11-23 Current report, items 5.02 and 9.01",
    "tier": "T1",
    "kind": "fact",
-   "in_window": true,
-   "verified": "not_rechecked"
+   "in_window": false,
+   "verified": null
   },
   {
-   "id": "E5.F5",
-   "claim": "Background: NVDA Q3 FY27 revenue $115.8bn (+103%) on Nov 17; 10-Q not filed alongside; caveats on 10-Q and committee investigation.",
+   "id": "E4.F6",
+   "claim": "Background: Q3 CFO commentary (Nov 17) promised the 10-Q 'in the coming weeks'; prior-year Q3 10-Q filed Nov 19, 2025.",
    "date": "2026-11-17",
-   "source": "NVIDIA Q3 FY27 EX-99.1",
+   "source": "NVIDIA CFO commentary, EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+   "quote": "We plan to file our 10-Q in the coming weeks.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "E4.F7",
+   "claim": "Background: Q3 FY27 release flags the committee investigation and 10-Q as forward-looking matters; revenue $115.8bn, Q4 guide $130.0bn +/-3%.",
+   "date": "2026-11-17",
+   "source": "NVIDIA Q3 FY27 press release, EX-99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
    "quote": "expectations with respect to NVIDIA's Form 10-Q for the third quarter of fiscal 2027",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E5.F6",
-   "claim": "Background: Huang resigned Nov 11; Kress interim CEO; Harvey Jones first board chair.",
+   "id": "E4.F8",
+   "claim": "Background: Huang resignation Nov 12; Kress interim CEO.",
    "date": "2026-11-12",
-   "source": "NVIDIA Form 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-   "quote": "On November 11, 2026, the Board of Directors, or the Board, of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang",
+   "source": "NVIDIA Form 8-K full text",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/0001045810-26-000082.txt",
+   "quote": "accepted the resignation of Jen-Hsun Huang, as NVIDIA's President, Chief Executive Officer and member of the Board,",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "E5.F7",
-   "claim": "Background: prior 10-Q filed Aug 26 same day as earnings, so Q3 FY27 departs from pattern.",
-   "date": "2026-08-26",
-   "source": "SEC EDGAR",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-   "quote": "10-Q 2026-08-26 2026-07-26 0001045810-26-000075 nvda-20260726.htm",
+   "id": "E5.F1",
+   "claim": "Fed-funds futures: 95.8% probability Dec 9 FOMC lands at 4.00-4.25% (25bp hike from 3.75-4.00%), up from 86.4% a week earlier. Published Nov 28 (post-window), T3 aggregator.",
+   "date": "2026-11-28",
+   "source": "Investing.com Fed Rate Monitor",
+   "url": "https://www.investing.com/central-banks/fed-rate-monitor",
+   "quote": "| 4.00 - 4.25 | 95.8% | 97.5% | 86.4% |",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "E5.F2",
+   "claim": "Futures price 66.3% for a second hike to 4.25-4.50% at Jan 27, 2027 FOMC, up from 51.5% a week earlier.",
+   "date": "2026-11-28",
+   "source": "Investing.com Fed Rate Monitor",
+   "url": "https://www.investing.com/central-banks/fed-rate-monitor",
+   "quote": "| 4.25 - 4.50 | 66.3% | 69.7% | 51.5% |",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "E5.F3",
+   "claim": "Background: Oct 27-28 FOMC held at 3.75-4.00%; Cook and Hammack dissented for a hike.",
+   "date": "2026-10-28",
+   "source": "Federal Reserve FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
-   "id": "NWS03-R2-F1",
-   "claim": "Duplicate of E2.F1 (same FactSet page); no small/mid-cap or CY2027 data. Not independent.",
+   "id": "E5.F4",
+   "claim": "Background: Oct minutes (Nov 18) - almost all saw further hikes likely; a couple raised >25bp.",
+   "date": "2026-11-18",
+   "source": "Federal Reserve FOMC minutes",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+   "quote": "A couple of participants noted that an increase of more than 25 basis points could warrant consideration",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "E5.F5",
+   "claim": "Duplicate of E2.F1 (FactSet, S&P 500 only, no S&P 600 or CY2027). Retiered T1 to T2.",
    "date": "2026-11-26",
-   "source": "FactSet Insight",
+   "source": "FactSet Insight (John Butters)",
    "url": "https://insight.factset.com/analysts-increasing-quarterly-eps-estimates-for-sp-500-for-3rd-straight-quarter",
-   "quote": "During the month of October, analysts have increased EPS estimates for S&P 500 companies for the fourth quarter.",
+   "quote": "increased by 1.4% (to $94.79 from $93.49) from September 30 to October 29.",
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": true
   },
   {
    "id": "E6.F1",
-   "claim": "ConocoPhillips to sell Norway business and Teesside to Var Energi; ~$2.5bn net cash partly for discretionary 2027 buybacks.",
+   "claim": "ConocoPhillips to sell Norway business and Teesside to Var Energi for $4.425bn gross (~$2.5bn net); proceeds partly for 2027 buybacks; no dividend change.",
    "date": "2026-11-23",
-   "source": "ConocoPhillips release",
+   "source": "ConocoPhillips news release",
    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
-   "quote": "will be earmarked for general purposes and for discretionary share repurchases in 2027",
+   "quote": "total consideration of $4.425 billion, less agreed upon adjustments of approximately $0.5 billion",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F2",
-   "claim": "Coca-Cola closed sale of 75% of CCBA to Coca-Cola HBC; keeps 25%.",
-   "date": "2026-11-27",
-   "source": "Coca-Cola press release",
-   "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
-   "quote": "CCBA has established a strong foundation across Africa",
+   "claim": "ConocoPhillips Var Energi sale expected to close by end Q1 2027.",
+   "date": "2026-11-23",
+   "source": "ConocoPhillips news release",
+   "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
+   "quote": "The transaction is expected to close by the end of the first quarter 2027.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F3",
-   "claim": "Coca-Cola names David Elkins (BMS CFO) as CFO from Apr 2, 2027; orderly succession.",
-   "date": "2026-11-23",
-   "source": "Coca-Cola press release",
-   "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
-   "quote": "John has been a transformational leader during his 38 years at Coca-Cola",
+   "claim": "Coca-Cola closed sale of controlling interest in CCBA to Coca-Cola HBC (listing title only).",
+   "date": "2026-11-27",
+   "source": "Coca-Cola investor press releases",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases",
+   "quote": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F4",
-   "claim": "AbbVie newsroom Nov 19-23 shows no dividend release (RINVOQ vitiligo approval, PR investment).",
+   "claim": "Coca-Cola names David Elkins incoming CFO (listing title only).",
    "date": "2026-11-23",
-   "source": "AbbVie News Center",
-   "url": "https://news.abbvie.com/2026-11-23-AbbVies-RINVOQ-R-upadacitinib-Approved-as-the-First-Systemic-Therapy-in-the-U-S-to-Treat-Adult-and-Pediatric-Patients-With-Nonsegmental-Vitiligo",
-   "quote": "the first and only FDA-approved targeted systemic therapy for nonsegmental vitiligo (NSV)",
+   "source": "Coca-Cola investor press releases",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases",
+   "quote": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F5",
-   "claim": "Hormel raised quarterly dividend ~1% to $0.295, 61st consecutive year.",
+   "claim": "AbbVie November releases show no dividend declaration; in-window items are RINVOQ vitiligo approval and a conference. Null check.",
    "date": "2026-11-23",
-   "source": "Hormel via PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/hormel-foods-corporation-announces-increase-to-quarterly-dividend-marking-61st-consecutive-year-with-a-quarterly-increase-302948795.html",
-   "quote": "marks the Company's 61st consecutive year with a quarterly dividend increase.",
+   "source": "AbbVie newsroom",
+   "url": "https://news.abbvie.com/news/press-releases",
+   "quote": "AbbVie's RINVOQ® (upadacitinib) Approved as the First Systemic Therapy in the U.S. to Treat Adult and Pediatric Patients",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F6",
-   "claim": "PR Newswire dividends list Nov 21-27 shows no declarations from large SCHD holdings.",
-   "date": "2026-11-27",
-   "source": "PR Newswire dividends list",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/dividends-list/",
-   "quote": "Hormel Foods Corporation Announces Increase to Quarterly Dividend Marking 61st Consecutive Year with a Quarterly Increase",
-   "tier": "T3",
+   "claim": "Background: Merck declared Q1 2027 dividend $0.88 on Nov 17.",
+   "date": "2026-11-17",
+   "source": "Merck news release",
+   "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+   "quote": "a quarterly dividend of $0.88 per share of the company's common stock for the first quarter of 2027",
+   "tier": "T1",
    "kind": "fact",
-   "in_window": true,
-   "verified": "not_rechecked"
+   "in_window": false,
+   "verified": null
   },
   {
    "id": "E6.F7",
-   "claim": "CNBC segment on rate-hike worries driving Thanksgiving-week swings (headline only).",
-   "date": "2026-11-25",
-   "source": "CNBC video",
-   "url": "https://www.cnbc.com/video/2026/11/25/how-are-rate-hike-worries-playing-into-these-market-swings.html",
-   "quote": "How are rate hike worries playing into these market swings",
-   "tier": "T2",
-   "kind": "opinion",
-   "in_window": true,
-   "verified": "not_rechecked"
+   "claim": "Background: ConocoPhillips raised ordinary dividend 11% to $0.93 on Nov 5.",
+   "date": "2026-11-05",
+   "source": "ConocoPhillips news release",
+   "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-third-quarter-2026-results-and-increases-quarterly-ordinary-dividend-by-11/",
+   "quote": "raised its quarterly ordinary dividend by 11% to $0.93 per share",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
   },
   {
    "id": "E6.F8",
-   "claim": "Background: Merck declared Q1 2027 dividend $0.88 on Nov 17.",
-   "date": "2026-11-17",
-   "source": "Merck release",
-   "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
-   "quote": "the Board of Directors has declared a quarterly dividend of $0.88 per share",
+   "claim": "Background: Pfizer last dividend declaration Oct 6; none in November.",
+   "date": "2026-10-06",
+   "source": "Pfizer newsroom",
+   "url": "https://www.pfizer.com/newsroom/press-releases",
+   "quote": "Pfizer Declares Fourth-Quarter 2026 Dividend",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E6.F9",
-   "claim": "Background: ConocoPhillips raised ordinary dividend 11% to $0.93 with Q3 results.",
-   "date": "2026-11-05",
-   "source": "ConocoPhillips release",
-   "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-third-quarter-2026-results-and-increases-quarterly-ordinary-dividend-by-11/",
-   "quote": "ConocoPhillips raised its quarterly ordinary dividend by 11% to $0.93 per share",
+   "claim": "Background: Coca-Cola last dividend declaration Oct 15.",
+   "date": "2026-10-15",
+   "source": "Coca-Cola investor press releases",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases",
+   "quote": "Coca-Cola Board of Directors Declares Regular Quarterly Dividend",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
-  },
-  {
-   "id": "E6.F10",
-   "claim": "Background: Pfizer raised 2026 guidance Nov 3; no new dividend declaration in November.",
-   "date": "2026-11-03",
-   "source": "Pfizer press releases",
-   "url": "https://www.pfizer.com/newsroom/press-releases",
-   "quote": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance",
-   "tier": "T1",
-   "kind": "fact",
-   "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E7.F1",
-   "claim": "S&P DJI press archive Nov 13-24 lists no Q3 2026 S&P 500 buyback/dividend release.",
+   "claim": "S&P Global press room May 27-Nov 24 lists no Q3 2026 S&P 500 buyback/dividend release. Absence of release, not data.",
    "date": "2026-11-24",
-   "source": "S&P Global press room archive",
-   "url": "https://press.spglobal.com/index.php?s=2429",
-   "quote": "SharkNinja Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+   "source": "S&P Global press room listing",
+   "url": "https://press.spglobal.com/index.php?s=2429&l=100",
+   "quote": "S&P Cotality Case-Shiller Index Reports Annual Gain in September 2026",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": "not_rechecked"
+   "verified": null
   },
   {
    "id": "E7.F2",
-   "claim": "Archive page 2 (Oct 27-Nov 12) also lists no buyback release.",
-   "date": "2026-11-12",
-   "source": "S&P Global press room archive p2",
-   "url": "https://press.spglobal.com/index.php?s=2429&o=10",
-   "quote": "Okta Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+   "claim": "Timing background: Q3 2025 buyback release came Dec 18, 2025 ($249.0bn, +6.2% q/q); Q3 data normally after this window.",
+   "date": "2025-12-18",
+   "source": "S&P Dow Jones Indices press release",
+   "url": "https://press.spglobal.com/2025-12-18-S-P-500-Q3-2025-Buybacks-Post-Modest-6-2-Gain-to-249-0-Billion-After-Declining-20-1-Amidst-Uncertainty-in-Q2-Q4-2025-Expenditures-Expected-to-Post-Similar-Growth,-As-2025-Anticipates-a-Record-1-Trillion",
+   "quote": "S&P 500 Q3 2025 buybacks were $249.0 billion, as the expenditure increased 6.2% from Q2's $234.6 billion",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": "not_rechecked"
+   "verified": null
+  },
+  {
+   "id": "E7.F3",
+   "claim": "Background: Q3 2025 S&P 500 dividends +1.8% to $168.1bn.",
+   "date": "2025-12-18",
+   "source": "S&P Dow Jones Indices press release",
+   "url": "https://press.spglobal.com/2025-12-18-S-P-500-Q3-2025-Buybacks-Post-Modest-6-2-Gain-to-249-0-Billion-After-Declining-20-1-Amidst-Uncertainty-in-Q2-Q4-2025-Expenditures-Expected-to-Post-Similar-Growth,-As-2025-Anticipates-a-Record-1-Trillion",
+   "quote": "S&P 500 Q3 2025 dividends increased 1.8%, to $168.1 billion",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "E7.F4",
+   "claim": "Background (Dec 2025 view): initial 2026 buyback outlook pointed to higher spending.",
+   "date": "2025-12-18",
+   "source": "S&P Dow Jones Indices press release",
+   "url": "https://press.spglobal.com/2025-12-18-S-P-500-Q3-2025-Buybacks-Post-Modest-6-2-Gain-to-249-0-Billion-After-Declining-20-1-Amidst-Uncertainty-in-Q2-Q4-2025-Expenditures-Expected-to-Post-Similar-Growth,-As-2025-Anticipates-a-Record-1-Trillion",
+   "quote": "The initial 2026 outlook for buybacks shows companies planning to increase their expenditure",
+   "tier": "T1",
+   "kind": "opinion",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F1",
+   "claim": "As of Nov 23 Nasdaq had not announced ANT's Nasdaq-100 inclusion; expected entry Dec 21 open, announcement after Dec 11 close (citing Bloomberg).",
+   "date": "2026-11-23",
+   "source": "Admiral Markets traders blog",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
+   "quote": "As of 23 November 2026, Nasdaq had not officially announced the inclusion.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F2",
+   "claim": "NDX weight uses listed Class A only, capped at 3x free float; analysts estimate ~1% starting weight.",
+   "date": "2026-11-23",
+   "source": "Admiral Markets traders blog",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
+   "quote": "the weight uses the listed class only",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F3",
+   "claim": "ANT not S&P 500 eligible until late 2027 at earliest (12-month seasoning, GAAP profitability).",
+   "date": "2026-11-23",
+   "source": "Admiral Markets traders blog",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
+   "quote": "The 12-month seasoning rule keeps ANT out until late 2027 at the earliest.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F4",
+   "claim": "Background: CNBC (Nov 19) reported 980m shares at $83; conflicts with the 8-K's 1.127bn (E1.F8, T1 governs - likely upsize/greenshoe). NDX add after Dec 18; S&P 500 not for at least a year.",
+   "date": "2026-11-19",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+   "quote": "Anthropic sold 980 million shares at $83 a piece on Wednesday, lifting the size and price of its offering.",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F5",
+   "claim": "Background: Bloomberg Intelligence est. ~$4.6bn index buying under fast entry (second-hand via press release).",
+   "date": "2026-11-20",
+   "source": "Leverage Shares press release via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-anthropic-join-nasdaq-100-000000439.html",
+   "quote": "Bloomberg Intelligence estimated about $4.6 billion of index buying under fast entry, according to press reports.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F6",
+   "claim": "Background: Nasdaq fast-entry rule (effective May 1, 2026); reference date Nov 30, announcement Dec 11, inclusion Dec 21; QQQ $463bn on Nov 10.",
+   "date": "2026-11-17",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/nasdaqs-fast-entry-rule-puts-anthropic-on-course-to-join-the-nasdaq-100-on-dec-21-if-it-debuts-thursday/",
+   "quote": "capped at three times the value of their free float",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
+  },
+  {
+   "id": "NWS03-ANTIDX-F7",
+   "claim": "Post-window: MSCI adds ANT at Nov 30 close; FTSE Russell conditionally after Dec 11; first lockup release up to 303m shares Dec 15.",
+   "date": "2026-11-29",
+   "source": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar",
+   "quote": "FTSE Russell plans to add it to the Russell US indexes after the close on Dec. 11 if it meets fast-entry rules.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": null
   }
  ],
  "open_threads": [
   "LSEG I/B/E/S second source for Q4/CY27 S&P 500 EPS revisions (gating |1| for us_large_broad)",
   "NVIDIA SEC probe confirmation and Q3 FY27 10-Q / NT 10-Q filing status (deadline ~Dec 4)",
-  "S&P 600 / Russell 2000 revisions, floating-rate exposure, December FOMC pricing",
+  "S&P 600 / Russell 2000 revisions, floating-rate exposure; in-window (T1/T2) December FOMC pricing",
   "SCHD holdings dividend declarations and value-vs-growth rotation",
-  "S&P DJI Q3 2026 buybacks/dividends release",
-  "ANT Nasdaq-100/S&P 500 fast-entry notices and Class N float treatment",
+  "S&P DJI Q3 2026 buybacks/dividends release (expected mid/late December)",
+  "ANT official Nasdaq-100 notice (expected after Dec 11 close), Class N float treatment, Dec 15 lockup release",
   "T2 confirmation of Thanksgiving-week earnings (Dell AI backlog, CRWD-ZS deal)",
   "Memory/DRAM cost inflation spillover to server-OEM margins",
   "Black Friday/Cyber Monday 2026 spending data",
@@ -879,13 +1004,14 @@
   "S&P DJI November dividend increases/decreases"
  ],
  "verifier_changes": [
-  "No score of +/-2 and no severity of 2+ in the lead result, so no +/-2 or severity-2 downgrade was required.",
-  "Spot-checked 3 cited URLs; all exist, dated in window, quotes present: NVIDIA EX-99.1 Nov 23 (both quotes present; body does not mention the SEC), FactSet surprise piece Nov 26 (+3.1% and 31.9% confirmed; data cut date not stated on page), Deere EX-99.1 Nov 25 ($4.50-5.25bn FY27 guide and FY26 $4.860bn confirmed).",
-  "Unsaturated cap applied: all scores already 0 and confidence already low, so the |1| and low caps changed nothing.",
-  "us_small_mid_value (0 sources) and us_factor_dividend (1 source) have fewer than 2 valid dated sources; held at 0 with low confidence by rule.",
-  "Fact ids made unique (E1 NVDA/ANT, E2 FactSet R1, E3 earnings, E4 FactSet R2, E5 NVDA R2, E6 dividends, E7 S&P DJI buybacks); lead reused F1..Fn across explorers.",
-  "NWS03-W48-F1 and NWS03-R2-F1 retiered T3 to T2 and marked as duplicates of E2.F1, not independent sources. FactSet Nov 26 pieces flagged as stale data (Oct 29-early Nov cut) and internally inconsistent on Q4 EPS ($94.79 vs $94.49).",
-  "us_factor_dividend fact_ids extended with E6.F1 and E6.F6 (in-window null checks); n_sources unchanged at 1.",
-  "NVDA 10-Q filing deadline (~Dec 4) added to falsifier: an NT 10-Q would be a -1 trigger."
+  "No score of +/-2 and no severity of 2+ in the lead result, so no +/-2 or severity-2 test or downgrade was needed; no counter-fact search was triggered.",
+  "Spot-checked 6 cited URLs, all live, dated in window, quotes present: NVIDIA EX-99.1 Nov 23 (both quotes; no SEC mention), FactSet surprise Nov 26 (+3.1%, 31.9%), FactSet revisions Nov 26 (+1.4% to $94.79, data Sep 30-Oct 29), Deere EX-99.1 Nov 25, Zscaler/CrowdStrike EX-99.1 Nov 23, HP EX-99.1 Nov 24.",
+  "Unsaturated cap: all scores already 0 and confidence low; cap changed nothing.",
+  "us_small_mid_value (0 valid in-window sources) and us_factor_dividend (1) are below the 2-source bar and held at 0/low by rule.",
+  "Fact ids made unique (E1 NVDA/ANT, E2 FactSet, E3 earnings, E4 NVDA round 2, E5 rates, E6 dividends, E7 buybacks); lead reused F1..Fn across explorers.",
+  "Retiered FactSet duplicates NWS03-W48-F1 and R2-F1..F3 from T3 to T2, and E5.F5 from T1 to T2; all marked as duplicates of E2, not independent sources.",
+  "in_window set to false for Nov 29 snapshots (E1.F7, E1.F10, E4.F5) and the Nov 28 Investing.com rate facts; the window ends Nov 27.",
+  "Flagged an ANT share-count conflict (CNBC 980m vs 8-K 1.127bn; the T1 8-K governs) and a FactSet Q4 EPS inconsistency ($94.79 vs $94.49).",
+  "Added the rate-path facts (E5.F1/F2/F4) to us_small_mid_value as leaning negative but out of window; score unchanged. Added an NT 10-Q to the us_large_broad -1 falsifier."
  ]
 }

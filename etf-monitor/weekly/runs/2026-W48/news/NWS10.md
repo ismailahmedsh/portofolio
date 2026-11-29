@@ -1,29 +1,18 @@
-# NWS10 India - 2026-W48 (21-27 Nov 2026)
+# NWS10 India - 2026-W48 (21-27 Nov) - verified digest
 
-Unsaturated (2 rounds, 11 explorers). Scores capped at |1|, confidence low.
+Unsaturated after 2 rounds and 11 explorers. Scores are capped at |1| and confidence at low.
 
-| Group | Score | Conf. | Sources |
-|---|---|---|---|
-| india | 0 | low | 4 |
-| em_broad | 0 | low | 3 |
+| Group | Score | Confidence |
+|---|---|---|
+| india | 0 | low |
+| em_broad | 0 | low |
 
-**india 0:** The RBI is defending the rupee and keeping liquidity tight. Reserves fell from US$737.8bn (end-September) to US$700.9bn (20 Nov). VRR auctions cleared at 5.60-5.66%, above the 5.50% repo rate, and call money at 5.76% was above the MSF rate. The curve prices more hikes before the 2-4 Dec MPC. Against this, the RBI Bulletin reports resilient activity, a narrower trade deficit and FPI inflows, and there was no adverse FPI tax, access or H-1B action. Every signal comes from the RBI, and no T2 source names a trigger for INDA's -5.95% week.
+**india (0).** RBI T1 data show rupee defence and tight liquidity. Reserves were US$700.9bn on 20 Nov: down US$4.44bn on the week and about US$37bn since end-September. The 27 Nov VRR cleared at 5.60-5.66%, above the 5.50% repo. Bills and G-secs price more hikes at the 2-4 Dec MPC. On the other side, the RBI Bulletin reports resilient activity. SEBI, RBI and Federal Register checks show no adverse FPI tax, access or H-1B action. No T2 source names a trigger for INDA's -5.95% week.
 
-**em_broad 0:** The only EM ex-India data is one T3 Taiex report (+0.40%, net foreign selling). It does not explain EEM's +2.21% week.
+**em_broad (0).** There is no confirmed EM-wide driver. The only EM ex-India source is one T3 report: the Taiex rose 0.40% on 27 Nov, with NT$29.63bn of net foreign selling.
 
-**Severities:**
-- 1 (watch): INDA drop with no named trigger; RBI liquidity; reserve drawdown; CBDT 115AD check not verified (passed to EVT06/TAX01); India IT.
-- 0: SEBI FATCA/CRS circular; FEMA amendment; SEBI FPI commodity-derivatives access.
+**Severities:** none at 2 or above. Five items are at 1: the INDA move, RBI liquidity, the reserve drawdown, India IT/H-1B, and CBDT 115AD (unverified because of a 403; passed to EVT06/TAX01). Three items are at 0.
 
-**Verifier:**
-- No score was +/-2 and no severity was 2 or more, so nothing was lowered.
-- Spot-checked RBI 64057, 64054 and 64042, the SEBI ETCD circular (PDF) and Focus Taiwan. All are dated inside the window and all quotes were confirmed.
-- Duplicate fact IDs were namespaced. The 29 Nov RBI homepage snapshot was marked out of window.
+**Verifier:** no +/-2 scores and no severity 2+ items, so nothing was downgraded. Five URLs were spot-checked and all were live, dated in the window and contained the quotes. Duplicate fact ids were renamed. Out-of-window facts were flagged and removed from the score fact lists.
 
-**Open threads:**
-- NSDL FPI flows plus a T2 trigger
-- USD/INR rate and reserves to 27 Nov
-- Q2 GDP and December MPC pricing
-- MSCI SAIR flows
-- CBDT 115AD check
-- EM ex-India driver
+**Open threads:** NSDL/NSE FPI flows plus a T2 trigger; USD/INR and reserves to 27 Nov; Q2 GDP and December MPC pricing; MSCI SAIR flows on 30 Nov; the CBDT null check; the driver behind EEM's +2.21% week.

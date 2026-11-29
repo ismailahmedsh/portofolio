@@ -1,19 +1,19 @@
-# NWS16 Options-income fund news, 2026-W48 (21-27 Nov 2026), after verification
+# NWS16 Options-income fund news — 2026-W48 (21-27 Nov), verified
 
-**Status:** not saturated (2 rounds, 9 explorers). All scores are capped at |1| with low confidence.
+**Status:** not saturated (2 rounds, 9 explorers). All scores capped at |1|, confidence low.
 
-| Group | Score | Confidence |
+| Group | Score | Conf |
 |---|---|---|
 | sp500_premium_income | 0 | low |
 | ndx100_premium_income | 0 | low |
 | global_premium_income | 0 | low (was medium) |
 
-**Verified T1 data.** VIX went from 35.89 to 23.81, VIX3M from 30.94 to 23.82 (VIX/VIX3M from 1.16 to 1.00) and VXN from 45.25 to 33.34, so Nasdaq-100 premiums are still about 9.5 points richer than S&P premiums. The NVIDIA board reinstated Huang on 23 Nov. JEGA's only in-window ASX filing was its tax estimates, confirming 30.8092c. There was no fee or structural notice.
+**Key verified facts (T1):** Cboe VIX fell from 35.89 (20 Nov roll) to 23.81 (27 Nov), VIX3M from 30.94 to 23.82 (curve 1.16 to 1.00 flat), and VXN from 45.25 to 33.34, still about 9.5 pts above VIX. NVIDIA reinstated Jensen Huang as CEO on 23 Nov. JEGA's ASX tax-estimates filing confirms the 30.8092c November payout; it is the only in-window JEGA notice.
 
-**Interpretation.** The 20 Nov roll locked in rich premiums. Against that, the rebound showed cap and lag costs: price-only capture was about 0.82 for JEPI, about 0.88 for JEPQ and about 0.49 for QYLD (T3; the QYLD ex-date is unverified). The two effects net to 0 in every group.
+**Read:** The November roll locked in rich premiums. Price-only upside capture in the +5.6% SPY / +7.0% QQQ rebound was JEPI about 0.82, JEPQ about 0.88 and QYLD about 0.49 (T3; QYLD may be distorted by its ex-date). The cap cost offsets the premium richness, so every group nets to 0.
 
-**Severities.** JEPQ watch at 1: the distribution fell three months running, on T3 data the verifier could not reconfirm. NVDA watch at 1: governance turmoil, and the SEC probe is T2 only. Everything else is 0 or a null check.
+**Severities:** JEPQ watch 1 (three monthly distribution declines). NVDA watch 1 (governance; SEC probe is T2 only). No severity at 2 or more.
 
-**Verifier changes.** No +/-2 scores or severities of 2 or more were submitted. Spot-checks confirmed the Cboe x3, NVIDIA and ASX x2 sources. The StockAnalysis dividend pages were not reconfirmed. Duplicate fact IDs were renamed and global confidence was lowered to low.
+**Verifier changes:** global confidence lowered from medium to low; duplicate fact IDs renamed (S1-S3, A1-A6); a 16 Nov ASX notice was misdated 17 Nov (background only). Spot checks on Cboe x3, NVIDIA, the ASX feed and the ASX PDF all passed.
 
-**Next week's tests.** The JEPI/JEPQ December declarations (about 30 Nov), the Global X 19a-1 and QYLD payouts, JPM ICAV notices, JEPG.L NAV against price, and an EDGAR search for options-income ETF liquidations.
+**Next:** JEPI/JEPQ December declarations (about 30 Nov); Global X 19a-1 and QYLD ex-date; JPM ICAV notices; JEPG.L NAV versus price; closure scan via EDGAR.

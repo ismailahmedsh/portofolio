@@ -16,12 +16,8 @@
 - No score changes were needed.
 - Three severities were downgraded.
 - Duplicate fact IDs given explorer prefixes.
-- Spot-checks passed (Sanofi, EIA, Utility Dive, Healthcare Dive).
+- Spot-checks passed (Sanofi, EIA, Healthcare Dive, CMS PDF, Federal Register).
+- Utility Dive roundup quote was misattributed (it came from a 6 Nov Oncor teaser). PWR:F2 is now marked partial; the score is unchanged.
 
 ## Open threads
-- T2 report of managed-care estimate cuts.
-- Section 232 / MFN pharma check.
-- PJM auction delay and data-centre moratoria.
-- Black Friday actuals.
-- Drivers of XLY.
-- SCHD/VYM flows.
+T2 managed-care estimate cuts; Section 232/MFN; PJM delay and moratoria; Black Friday actuals; XLY driver; SCHD/VYM flows.

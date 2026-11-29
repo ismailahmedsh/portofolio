@@ -1,6 +1,6 @@
-# EVT02 Fees, structure, strategy and cheaper substitutes (2026-W48, 21-27 Nov 2026)
+# EVT02 - Fees, structure and substitutes (2026-W48)
 
-**Status:** not saturated (2 rounds, 11 explorers). Blind verifier applied. All scores are capped at |1| with low confidence.
+Window 21-27 Nov 2026. Unsaturated after 2 rounds and 11 explorers, so scores are capped at |1| and confidence at low.
 
 | Group | Score | Confidence |
 |---|---|---|
@@ -8,34 +8,27 @@
 | us_large_broad | 0 | low |
 | tech_ai_semis | 0 | low |
 
-**Held lines:**
-- **VWRA.L:** the issuer page (27 Nov) shows an OCF of 0.14%, physical sampling, an intact LSE listing and no notice. Both verified.
-- **SPXS.L:** 0.05% OCF plus a 0.07% swap fee comes to 0.12% all-in, 9 bp above SPY5. Realised tracking difference favours SPXS (-0.4% against -0.2%), so it is not a substitute case.
-- **XNAS.L:** TER is 0.20%. The UBS Nasdaq-100 fee is confirmed at 0.13% by the KID and the October factsheet, not 0.10%. The gap is 7 bp, so the 10 bp trigger is not met.
+**Held lines.** No changes.
+- VWRA: 0.14%, physical, LSE listing intact. Verified on the issuer page dated 27 Nov.
+- SPXS: 0.12% all-in (0.05% plus a 0.07% swap fee). No notice.
+- XNAS: 0.20%. No DWS notice.
 
-**Watch (severity 1):**
-- **Vanguard Funds plc AGM on 10 Dec:** the UCITS VI liquidity-tool amendments. The T1 circular conforms an existing 10% redemption gate. The mark-up contains no swing pricing or anti-dilution levy.
-- **EQQQ and CNDX:** both still at 0.30%.
-- **Estate exposure:** the US$60k NRA estate threshold still applies to US-domiciled lines.
+**Substitutes.** None meets the 10 bp trigger.
+- Xtrackers All-World 1C at 0.07%, 7 bp below VWRA.
+- UBS and Amundi Nasdaq-100 at 0.13%, 7 bp below XNAS.
+- SPY5 at 0.03%, 9 bp below SPXS. SPXS still returned more over 2025 and 3 years.
 
-**Information only:**
-- QYLD and QYLU have a seed fee of 0.45% (issuer page, 25 Nov). The strategy is unchanged after the 20 Nov roll.
-- The IB1T waiver at 0.15% now runs to 31 Dec 2027.
-- The BTCW waiver ends on 31 Dec 2026.
+**Watch (severity 1).**
+- Vanguard AGM on 10 Dec votes on UCITS VI liquidity tools. The circular shows only a standard 10% gate for authorised participants.
+- SPXS: the 9 bp gap is near the trigger.
+- EQQQ and CNDX remain at 0.30%.
+- US-domiciled lines stay excluded. Section 899 is dormant.
 
-**Tax:** Section 899 is dormant. Sweden passed side-by-side relief, and the French Senate adopted amendment I-2770 on 25 Nov. The preference for Irish UCITS lines is unchanged.
+**Seeds.**
+- QYLD/QYLU: 0.45%.
+- IB1T: 0.15%, waiver to end-2027.
+- BTCW: 0.15%, rising to 0.25% in 2027.
 
-**Verifier:**
-- No score was +/-2 and no severity was 2 or higher.
-- I spot-checked 6 URLs. All were reachable, and the quotes and dates were confirmed. The one exception is the Sweden quote, which I could not find in the page text.
-- Confidence was lowered from high to low.
-- SPXS severity was lowered from 1 to 0.
-- The AGM watch item was re-sourced to the T1 circular.
-- Duplicate fact IDs were renamed.
+**Verifier.** No score was ±2 and no severity was 2 or more. Confidence was lowered from high to low. Four URLs were checked; the AGM circular text could not be extracted. The AGM watch now cites the issuer circular. Fact IDs were de-duplicated.
 
-**Open threads:**
-- XNAS and SPXS RNS notices, not yet checked.
-- IBKR pages returned 403.
-- The post-AGM Vanguard prospectus.
-- The final vote on France's amendment I-2770.
-- DWS confirmation of the Xtrackers All-World 0.07% fee.
+**Open threads.** UBS KID, SPXS supplement and tracking, post-AGM VWRA prospectus, IBKR pages that returned 403, and France's I-2770 vote.

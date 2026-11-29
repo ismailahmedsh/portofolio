@@ -9,8 +9,8 @@
       "group": "china",
       "score": 0,
       "confidence": "low",
-      "rationale": "Last week's -1 is partly falsified: October industrial profits +20.1% y/y and Jan-Oct +16.0% (NBS T1, verifier-confirmed; CNBC T2), the 27 Nov State Council meeting backed equity inflows and a Central Huijin quasi-stabilisation-fund role (gov.cn T1, verifier-confirmed), and the Section 301 China proposal only codifies the 20% Kuala Lumpur truce rate (USTR T1, verifier-confirmed). Offsetting: gains are concentrated in AI and metals while autos (-26.0%) and building materials (-46.7%) contract (verifier-confirmed), LPR and PBoC operations unchanged, and no demand-side or property stimulus. Net neutral.",
-      "falsifier": "CEWC/Politburo or MOF announces sizeable 2027 consumption, trade-in or property support (+1). Weak November PMI/credit with no policy follow-up, or MOFCOM rare-earth/unreliable-entity retaliation (-1).",
+      "rationale": "Last week's -1 partly falsified: Oct industrial profits +20.1% y/y, Jan-Oct +16.0% (NBS T1, verified; CNBC T2, verified); 27 Nov State Council meeting backs long-term funds into equities and a Central Huijin quasi-stabilisation role (gov.cn T1, verified); Section 301 China proposal codifies the 20% Kuala Lumpur rate rather than escalating (USTR T1, verified) and the agricultural working group met. Offsets: gains concentrated in AI/metals while autos -26.0% and building materials -46.7% (verified); LPR/PBoC unchanged; NDRC only urged faster spending; no 2027 trade-in, special-bond or property stimulus. Net neutral.",
+      "falsifier": "CEWC/Politburo or MOF announces sizeable 2027 consumption/trade-in/property support (+1). November PMI and credit contract further without policy response, or MOFCOM retaliates with rare-earth/unreliable-entity curbs (-1). A confirmed large MSCI deletion outflow would be a short-lived negative.",
       "fact_ids": [
         "T1-F1",
         "T1-F2",
@@ -32,8 +32,8 @@
       "group": "em_broad",
       "score": 0,
       "confidence": "low",
-      "rationale": "China nets to neutral. Taiwan and Korea semis swung both ways around Nvidia CEO news (TAIEX -6.23%, +8.99%, -4.80%), with continued foreign net selling of Taiwan (verifier-confirmed NT$29.63bn on 27 Nov); T3 only. Korea stabilisation-fund buying is post-window and undecided. India not covered. The EEM +2.21% vs world move has no verified driver.",
-      "falsifier": "T1/T2 data showing sustained foreign net buying in Korea/Taiwan or actual Korean fund purchases, or large China stimulus (+1). Renewed hyperscaler capex cuts hitting Asian semis (-1).",
+      "rationale": "China (largest EM weight) nets neutral. Korea/Taiwan semis swung both ways (TAIEX -6.23% 20 Nov, +8.99% 24 Nov, -4.80% 25 Nov), foreign investors kept net selling Taiwan, SK hynix about 63% below its June high with stepped-up buybacks; that evidence is T3 only. Korean stabilisation-fund buying is post-window and undecided. India flows not covered. EEM +2.21% vs world is unexplained by any verified driver; price alone does not set a score.",
+      "falsifier": "T1/T2 data showing sustained foreign net buying in Korea/Taiwan or actual Korean stabilisation-fund purchases (+1); large CEWC stimulus (+1); renewed hyperscaler capex cuts hitting Asian semis (-1).",
       "fact_ids": [
         "T1-F1",
         "T1-F6",
@@ -48,71 +48,71 @@
       "group": "em_asia_other",
       "score": 0,
       "confidence": "low",
-      "rationale": "Only Malaysian T3 material (partly opinion) links the BIS remote-access IFR to Johor data-centre risk; no T1/T2 confirmation of licence denials. USTR Section 301 proposals naming Vietnam, Indonesia, Malaysia, Thailand and Cambodia are proposals with comments due 5 Jan 2027: watch item only.",
-      "falsifier": "Reuters/Bloomberg/Nikkei report blocked GPU licences or cancelled shipments to SE Asian data centres, or USTR finalises top rates without deals (-1). Licence approvals or trade deals lowering proposed rates (+1).",
+      "rationale": "Only Malaysian T3 material (The Star, part opinion) links the BIS remote-access IFR to Johor data-centre risk; no T1/T2 confirmation of licence denials or halted shipments. USTR Section 301 proposals name Vietnam (up to 35%), Indonesia, Malaysia, Thailand, Cambodia (up to 18%), but they are proposals with comments due 5 Jan 2027: a watch item, not a scored development. The BIS IFR (16 Nov) is outside the window, leaving USTR (T1) and The Star (T3) as the in-window dated sources.",
+      "falsifier": "Reuters/Bloomberg/Nikkei report blocked GPU licences or cancelled shipments to Malaysian/Thai/Indonesian data centres, or USTR finalises top rates without deals (-1); licence approvals or trade deals that lower the proposed rates (+1).",
       "fact_ids": [
         "T2-F1",
         "T2-F6",
         "T4-F7",
         "T4-F8"
       ],
-      "n_sources": 3
+      "n_sources": 2
     }
   ],
   "severities": [
     {
-      "target": "China exports to US: Section 301 excess-capacity action (up to 20%, pegged to Kuala Lumpur truce rate)",
+      "target": "China exports to US: Section 301 excess-capacity action (up to 20%, pegged to the Kuala Lumpur truce rate)",
       "severity": 1,
-      "issue": "Proposed only; comments due 5 Jan 2027, hearings from 25 Jan 2027, near the 10 Jan 2027 maritime 301 cliff. Watch for escalation above 20%. Verifier-confirmed.",
+      "issue": "Proposed only (verified on USTR page). Comments due 5 Jan 2027, hearings from 25 Jan 2027, near the 10 Jan 2027 maritime 301 cliff. Watch for escalation above 20%.",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
       "date": "2026-11-25"
     },
     {
       "target": "China autos and building-materials sectors (MCHI constituents)",
       "severity": 1,
-      "issue": "Jan-Oct profits: autos -26.0%, non-metallic minerals -46.7% (verifier-confirmed).",
+      "issue": "Jan-Oct profits: autos -26.0%, non-metallic minerals -46.7% (verified on NBS page). Consumer and property-linked earnings stressed as trade-in subsidies phase down.",
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
       "date": "2026-11-27"
     },
     {
       "target": "MCHI / China index funds: MSCI November 2026 review deletions",
       "severity": 1,
-      "issue": "Reported 38 China deletions effective 30 Nov close are unverified (generic MSCI page cited). HSI 25,898.78 reading conflicts with MCHI -1.42% vs world.",
+      "issue": "The reported 38 China deletions (effective 30 Nov close) remain unverified; the cited URL is a generic MSCI page. One-off passive-flow and tracking impact if confirmed. HSI 25,898.78 conflicts with MCHI -1.42% vs world.",
       "url": "https://www.msci.com/indexes/index-resources/index-review",
       "date": "2026-11-27"
     },
     {
       "target": "China Vanke (developer bonds)",
-      "severity": 1,
-      "issue": "Carried-over watch item; status not confirmed in window. Cited URL is a generic NBS index page and does not support the item.",
+      "severity": 0,
+      "issue": "Verifier lowered 1 to 0: carried-over watch item with no in-window source. The cited NBS press-release index does not mention Vanke. Kept as an open thread.",
       "url": "https://www.stats.gov.cn/english/PressRelease/",
       "date": "2026-11-27"
     },
     {
-      "target": "em_asia_other: Malaysia (Johor) and SE Asian data centres under BIS remote-access IFR",
+      "target": "em_asia_other: Malaysia (Johor) and Southeast Asian data centres under the BIS remote-access IFR",
       "severity": 1,
-      "issue": "Cited as key risk to Malaysian data-centre investment (T3); no T1/T2 confirmation of licence denials.",
+      "issue": "US advanced-chip curbs cited as a key risk to Malaysian data-centre investment (T3 only); no T1/T2 confirmation of licence denials.",
       "url": "https://www.thestar.com.my/business/insight/2026/11/21/testing-times-for-ee",
       "date": "2026-11-21"
     },
     {
       "target": "NVIDIA (held line NVDA): CEO resigned 11-12 Nov, reinstated 23 Nov, government inquiries ongoing",
       "severity": 1,
-      "issue": "Governance/export-control overhang; route to EVT07. China data-centre revenue already guided to zero.",
+      "issue": "Governance and export-control overhang for the held line and Asian semis suppliers. Route to EVT07. Nvidia already guides to zero China data-centre revenue.",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
       "date": "2026-11-23"
     },
     {
       "target": "China A-shares: State Council 27 Nov capital-market stabilisation measures",
       "severity": 0,
-      "issue": "Information only; supportive signal (verifier-confirmed).",
+      "issue": "Information only (verified on english.gov.cn). Supportive: long-term funds into equities, Central Huijin as quasi-stabilisation fund.",
       "url": "https://english.www.gov.cn/news/202611/27/content_WS6b091065c6d00ca5f9a0ea19.html",
       "date": "2026-11-27"
     },
     {
       "target": "China ADRs: HFCAA delisting list",
       "severity": 0,
-      "issue": "No 2026 identifications on SEC HFCAA page; no new trigger.",
+      "issue": "No 2026 identifications on SEC HFCAA page (page dated April 2023, outside window); no new delisting trigger.",
       "url": "https://www.sec.gov/hfcaa",
       "date": "2023-04-10"
     }
@@ -120,9 +120,9 @@
   "facts": [
     {
       "id": "T1-F1",
-      "claim": "NBS: Jan-Oct 2026 industrial profits 6.74tn yuan, +16.0% y/y",
+      "claim": "NBS: Jan-Oct 2026 industrial profits 6.74tn yuan, +16.0% y/y (Jan-Sep +15.5%)",
       "date": "2026-11-27",
-      "source": "NBS",
+      "source": "National Bureau of Statistics",
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
       "quote": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%",
       "tier": "T1",
@@ -132,9 +132,9 @@
     },
     {
       "id": "T1-F2",
-      "claim": "NBS: October industrial profits +20.1% y/y",
+      "claim": "NBS: October industrial profits +20.1% y/y (Sep +14.4%)",
       "date": "2026-11-27",
-      "source": "NBS",
+      "source": "National Bureau of Statistics",
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
       "quote": "10月份，规模以上工业企业利润同比增长20.1%。",
       "tier": "T1",
@@ -144,9 +144,9 @@
     },
     {
       "id": "T1-F3",
-      "claim": "Gains are narrow: electronics +100%, nonferrous +71.7%, coal +61.4%; autos -26.0%, non-metallic minerals -46.7%",
+      "claim": "Gains are narrow: electronics x2, nonferrous +71.7%, coal +61.4%; autos -26.0%, non-metallic minerals -46.7%, utilities -14.8% (verifier confirmed autos -26.0% and non-metallic -46.7% on page; electronics quote not re-checked)",
       "date": "2026-11-27",
-      "source": "NBS",
+      "source": "National Bureau of Statistics",
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
       "quote": "计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长71.7%，煤炭开采和洗选业增长61.4%",
       "tier": "T1",
@@ -156,7 +156,7 @@
     },
     {
       "id": "T1-F4",
-      "claim": "CNBC: October +20.1%, high-tech manufacturing profits +50.9%, AI-driven",
+      "claim": "CNBC: October +20.1%, high-tech manufacturing profits +50.9%, AI boom driver",
       "date": "2026-11-27",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
@@ -164,23 +164,23 @@
       "tier": "T2",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": true
     },
     {
       "id": "T1-F5",
-      "claim": "Capital Economics via CNBC: AI-led exports reduce stimulus need; local fiscal spending rose in October",
+      "claim": "Capital Economics via CNBC: AI-led exports reduce need for stimulus; local fiscal spending rose in October for first time since February",
       "date": "2026-11-27",
-      "source": "CNBC",
+      "source": "CNBC (Capital Economics)",
       "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
       "quote": "Local governments stepped up fiscal spending for the first time since February last month, Fahy said",
       "tier": "T2",
       "kind": "opinion",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F6",
-      "claim": "State Council executive meeting 27 Nov: long-term funds into equities, Central Huijin quasi-stabilization fund role, ample liquidity",
+      "claim": "State Council executive meeting 27 Nov: more long-term funds into equities, Central Huijin quasi-stabilisation-fund role, ample liquidity",
       "date": "2026-11-27",
       "source": "State Council (english.www.gov.cn)",
       "url": "https://english.www.gov.cn/news/202611/27/content_WS6b091065c6d00ca5f9a0ea19.html",
@@ -192,7 +192,7 @@
     },
     {
       "id": "T1-F7",
-      "claim": "gov.cn reading: five stabilising signals; over 5,000 A-shares rose on 27 Nov with heavier volume",
+      "claim": "gov.cn reading: 'five market-stabilising signals'; 5,000+ A-shares rose on heavier volume on 27 Nov",
       "date": "2026-11-28",
       "source": "gov.cn",
       "url": "https://www.gov.cn/zhengce/jiedu/tujie/202611/content_7087525.htm",
@@ -200,35 +200,35 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F8",
       "claim": "LPR unchanged 20 Nov: 1Y 3.0%, 5Y 3.5%",
       "date": "2026-11-20",
-      "source": "PBoC",
+      "source": "PBoC/NIFC",
       "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026112008255480718/index.html",
       "quote": "1年期LPR为3.0%",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F9",
-      "claim": "PBoC 500bn yuan reverse repo on 25 Nov; routine liquidity; tenor text needs checking",
+      "claim": "PBoC 500bn yuan reverse repo announced 24 Nov for 25 Nov; tenor stated as 7-day (unusual for outright op, unresolved); routine liquidity",
       "date": "2026-11-24",
-      "source": "PBoC",
+      "source": "People's Bank of China",
       "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026112416390750568/index.html",
       "quote": "中国人民银行将以固定数量、利率招标、多重价位中标方式开展5000亿元7天期逆回购操作",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F10",
-      "claim": "NDRC urged faster government investment spending; no new funding amounts",
+      "claim": "NDRC (meeting 20 Nov, posted 23 Nov) urged faster government investment spending; no new funding amounts",
       "date": "2026-11-23",
       "source": "NDRC",
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261123_1409044.html",
@@ -236,11 +236,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F11",
-      "claim": "Background: October retail sales +0.4%, IP +4.8%, Jan-Oct FAI -8.1%",
+      "claim": "Background: October retail sales +0.4% y/y, IP +4.8%, Jan-Oct FAI -8.1%",
       "date": "2026-11-16",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html",
@@ -248,23 +248,23 @@
       "tier": "T2",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T1-F12",
-      "claim": "Background: Jan-Sep profits +15.5%, September +14.4%",
+      "claim": "Background: Jan-Sep profits +15.5%; Sep +14.4%",
       "date": "2026-10-28",
-      "source": "NBS",
+      "source": "National Bureau of Statistics",
       "url": "http://www.stats.gov.cn/english/PressRelease/202610/t20261028_1965704.html",
       "quote": "In September, the profits of industrial enterprises above the designated size increased by 14.4% year on year.",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F1",
-      "claim": "USTR affirmative Section 301 determinations against 14 economies incl. China on structural excess capacity",
+      "claim": "USTR affirmative Section 301 excess-capacity determinations against 14 economies incl. China, with proposed actions",
       "date": "2026-11-25",
       "source": "USTR",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
@@ -276,7 +276,7 @@
     },
     {
       "id": "T2-F2",
-      "claim": "China proposal up to 20%, pegged to Kuala Lumpur 20% truce rate; comments due 5 Jan 2027, hearings 25 Jan 2027",
+      "claim": "China proposal up to 20%, accounting for the Kuala Lumpur 20% rate (codifies truce level); comments due 5 Jan 2027, hearings from 25 Jan 2027",
       "date": "2026-11-25",
       "source": "USTR",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
@@ -288,7 +288,7 @@
     },
     {
       "id": "T2-F3",
-      "claim": "USTR-MOFCOM first Agricultural Working Group meeting under US-China Board of Trade",
+      "claim": "First US-China Board of Trade Agricultural Working Group meeting in Beijing; truce machinery operating",
       "date": "2026-11-25",
       "source": "USTR",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade",
@@ -296,11 +296,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F4",
-      "claim": "Background: 6 Nov Greer/Bessent call with He Lifeng pressed implementation on farm purchases and rare earths",
+      "claim": "Background: 6 Nov Greer/Bessent call with He Lifeng pressing farm-purchase and rare-earth commitments",
       "date": "2026-11-06",
       "source": "USTR",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-ambassador-greers-call-chinas-vice-premier-he-lifeng",
@@ -308,11 +308,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F5",
-      "claim": "Background: MOFCOM says China fully implemented prior consensus; no in-window retaliation statement found",
+      "claim": "Background: MOFCOM says China fully implemented consultation consensus; no in-window retaliation statement found",
       "date": "2026-11-12",
       "source": "MOFCOM",
       "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_63ad1064241e4f45b46e299fdff44d90.html",
@@ -320,11 +320,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F6",
-      "claim": "Background: BIS IFR on remote access to advanced chips via third-country data centres (dated 16 Nov; notes said 19 Nov)",
+      "claim": "Background: BIS IFR on remote access to advanced chips via third-country data centres (release dated 16 Nov; no country named)",
       "date": "2026-11-16",
       "source": "BIS",
       "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
@@ -332,47 +332,47 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F7",
-      "claim": "Nvidia board reinstated Huang as CEO; investigation continues",
+      "claim": "Nvidia board reinstated Jensen Huang as CEO; independent investigation continues",
       "date": "2026-11-23",
-      "source": "NVIDIA 8-K",
+      "source": "NVIDIA 8-K Ex.99.1",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
       "quote": "the Board is confident that Mr. Huang’s reinstatement poses no national security risk.",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F8",
       "claim": "Nvidia continues cooperating with government investigations",
       "date": "2026-11-23",
-      "source": "NVIDIA 8-K",
+      "source": "NVIDIA 8-K Ex.99.1",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
       "quote": "NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F9",
       "claim": "Background: Huang resigned; Kress interim CEO",
       "date": "2026-11-12",
-      "source": "NVIDIA 8-K",
+      "source": "NVIDIA 8-K Ex.99.1",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
       "quote": "has agreed to serve as Interim Chief Executive Officer",
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F10",
-      "claim": "Background: Nvidia outlook assumes zero China data-centre compute revenue",
+      "claim": "Background: Nvidia outlook assumes no China data-centre compute revenue",
       "date": "2026-11-17",
       "source": "NVIDIA",
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
@@ -380,11 +380,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F11",
-      "claim": "Background: Treasury outbound-investment NPRM 22 Oct, comments due 7 Dec",
+      "claim": "Background: Treasury outbound-investment NPRM (22 Oct), comments due 7 Dec 2026",
       "date": "2026-10-22",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
@@ -392,11 +392,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T2-F12",
-      "claim": "SEC HFCAA page shows no 2026 identifications",
+      "claim": "SEC HFCAA page: no 2026 identifications (page last updated April 2023)",
       "date": "2023-04-10",
       "source": "SEC",
       "url": "https://www.sec.gov/hfcaa",
@@ -404,11 +404,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T3-F1",
-      "claim": "HKMA releases 23-27 Nov routine tenders only; no base-rate action visible",
+      "claim": "HKMA 23-27 Nov releases routine bond/EFB tenders only; no base-rate action",
       "date": "2026-11-27",
       "source": "HKMA",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
@@ -416,11 +416,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T3-F2",
-      "claim": "HKMA launched CMU Digital Asset Platform 25 Nov",
+      "claim": "HKMA launched CMU Digital Asset Platform 25 Nov (infrastructure)",
       "date": "2026-11-25",
       "source": "HKMA",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
@@ -428,11 +428,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T3-F3",
-      "claim": "HKMA released PBoC RMB Bills tender results held 24 Nov in Hong Kong",
+      "claim": "PBoC RMB Bills tender in Hong Kong 24 Nov (CNH liquidity management)",
       "date": "2026-11-24",
       "source": "HKMA",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
@@ -440,11 +440,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F1",
-      "claim": "TAIEX closed 27 Nov at 39,308.08 (+0.40%), TSMC late buying",
+      "claim": "TAIEX closed 27 Nov at 39,308.08 (+0.40%), TSMC +1.63%",
       "date": "2026-11-27",
       "source": "Focus Taiwan (CNA)",
       "url": "https://focustaiwan.tw/business/202611270014",
@@ -452,11 +452,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": false
     },
     {
       "id": "T4-F2",
-      "claim": "Foreign investors net sold NT$29.63bn Taiwan main-board shares on 27 Nov",
+      "claim": "Foreign investors net sold NT$29.63bn Taiwan shares on 27 Nov",
       "date": "2026-11-27",
       "source": "Focus Taiwan (CNA)",
       "url": "https://focustaiwan.tw/business/202611270014",
@@ -464,11 +464,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": true
+      "verified": false
     },
     {
       "id": "T4-F3",
-      "claim": "TAIEX -6.23% 20 Nov, +8.99% 24 Nov, -4.80% 25 Nov; stock confidence subindex fell to 32.86",
+      "claim": "TAIEX -6.23% 20 Nov, +8.99% 24 Nov, -4.80% 25 Nov; stock confidence subindex 32.86",
       "date": "2026-11-27",
       "source": "Focus Taiwan (CNA)",
       "url": "https://focustaiwan.tw/business/202611270009",
@@ -476,11 +476,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F4",
-      "claim": "Huang reinstated (reported 24 Nov); Korean HBM partnerships expected stable",
+      "claim": "Korean chipmakers expect Nvidia HBM partnerships stable after Huang reinstatement (dated 24 Nov; conflicts with 8-K 23 Nov)",
       "date": "2026-11-24",
       "source": "The Korea Herald",
       "url": "https://www.koreaherald.com/article/10947677",
@@ -488,11 +488,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F5",
-      "claim": "SK hynix doubled daily buybacks after sharp decline; closed 1.11m won 27 Nov",
+      "claim": "SK hynix doubled daily buyback orders; stock 1.11m won vs 2.99m won June high",
       "date": "2026-11-27",
       "source": "The Korea Herald",
       "url": "https://www.koreaherald.com/article/10952285",
@@ -500,11 +500,11 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F6",
-      "claim": "Korean financial groups weigh 16-20tn won stabilization-fund pledges (dated after window)",
+      "claim": "Korean financial groups weigh larger stabilisation-fund pledges (16-20tn won); dated after window",
       "date": "2026-11-29",
       "source": "The Korea Herald",
       "url": "https://www.koreaherald.com/article/10952883",
@@ -512,35 +512,35 @@
       "tier": "T3",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F7",
-      "claim": "Malaysian commentary: US chip-export tightening and diversion concerns; Malaysia not Pax Silica signatory",
+      "claim": "Malaysian commentary: US chip-export tightening and diversion concerns; Malaysia not a Pax Silica signatory",
       "date": "2026-11-26",
-      "source": "The Star",
+      "source": "The Star (Malaysia)",
       "url": "https://www.thestar.com.my/business/insight/2026/11/26/pax-silica-malaysias-delicate-balancing-act",
       "quote": "Washington is concerned that sensitive computing technology could be diverted to China through third countries.",
       "tier": "T3",
       "kind": "opinion",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T4-F8",
-      "claim": "The Star: US Nvidia chip-export crackdown a key risk to Malaysian data-centre investment",
+      "claim": "The Star: US Nvidia chip-export crackdown a key risk to Malaysian (data-centre-led) investment",
       "date": "2026-11-21",
-      "source": "The Star",
+      "source": "The Star (Malaysia)",
       "url": "https://www.thestar.com.my/business/insight/2026/11/21/testing-times-for-ee",
       "quote": "A key risk looming over these investments is the US crackdown on Nvidia chip exports.",
       "tier": "T3",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T5-F1",
-      "claim": "NBS October 70-city home prices released 16 Nov (outside window)",
+      "claim": "NBS October 70-city home prices released 16 Nov (before window); no new print in window",
       "date": "2026-11-16",
       "source": "NBS",
       "url": "https://www.stats.gov.cn/english/PressRelease/",
@@ -548,11 +548,11 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T5-F2",
-      "claim": "NBS Jan-Oct real estate investment and retail sales released 17 Nov (outside window)",
+      "claim": "NBS Jan-Oct real estate investment and retail sales released 17 Nov (background)",
       "date": "2026-11-17",
       "source": "NBS",
       "url": "https://www.stats.gov.cn/english/PressRelease/",
@@ -560,40 +560,42 @@
       "tier": "T1",
       "kind": "fact",
       "in_window": false,
-      "verified": "not_rechecked"
+      "verified": false
     },
     {
       "id": "T5-F3",
-      "claim": "PBoC English news 21-27 Nov: routine OMOs and Governor meetings only, no new property/consumption/FX step",
+      "claim": "PBoC English news 21-27 Nov: routine OMOs and Governor Pan meetings (incl. HSBC CEO 26 Nov); no new policy step",
       "date": "2026-11-26",
-      "source": "PBoC",
+      "source": "People's Bank of China",
       "url": "https://www.pbc.gov.cn/en/3688006/index.html",
       "quote": "Governor Pan Gongsheng Meets with Georges Elhedery, Group Chief Executive of HSBC",
       "tier": "T1",
       "kind": "fact",
       "in_window": true,
-      "verified": "not_rechecked"
+      "verified": false
     }
   ],
   "open_threads": [
     "CEWC/Politburo date and 2027 trade-in, special-bond and property support (main china falsifier)",
-    "MOFCOM retaliation against the BIS IFR and Section 301 determination; maritime 301 cliff 10 Jan 2027",
+    "MOFCOM retaliation against the BIS IFR and the Section 301 determination; maritime 301 cliff on 10 Jan 2027",
     "HSI 25,898.78 vs MCHI -1.42% data conflict; MSCI 38 China deletions unverified",
-    "T2 corroboration of BIS IFR impact on SE Asian data centres",
+    "T2 corroboration of the BIS IFR impact on Southeast Asian data centres",
     "Korea/Taiwan/India flows behind EEM +2.21% vs world; Korean stabilisation-fund decision",
     "Vanke status, CPCA autos, November PMI, CNY fixing, land-sale revenue",
-    "Date discrepancies: BIS IFR 16 vs 19 Nov; Huang reinstatement 23 vs 24 Nov",
+    "Date discrepancies: BIS IFR 16 vs 19 Nov; Huang reinstatement 23 (8-K) vs 24 Nov (Korea Herald)",
+    "PBoC 25 Nov 500bn operation: 7-day tenor stated for an outright operation needs checking",
     "Nvidia investigation scope (route to EVT07)",
-    "State Council 27 Nov five signals and CSRC follow-up rules",
-    "Treasury outbound-investment NPRM comments due 7 Dec 2026",
-    "PBoC 25 Nov operation tenor (7-day vs outright) to check"
+    "State Council 27 Nov five signals detail and CSRC follow-up rules",
+    "Treasury outbound-investment NPRM comments due 7 Dec 2026"
   ],
   "verifier_changes": [
-    "No score of +/-2 and no severity of 2+ in the lead result, so no downgrades were required; all three group scores remain 0/low, within the unsaturated cap of |1| and low confidence.",
-    "Spot-checked 4 cited URLs: NBS 27 Nov profits release (16.0%, 20.1%, autos -26.0%, non-metallic -46.7% confirmed, dated 2026-11-27); english.gov.cn State Council 27 Nov (Central Huijin quote confirmed); USTR Section 301 release (25 Nov, 20% Kuala Lumpur peg, 5 Jan/25 Jan dates confirmed); Focus Taiwan 27 Nov (TAIEX 39,308.08 and NT$29.63bn foreign net selling confirmed).",
-    "Re-keyed duplicate fact IDs to explorer-prefixed IDs (T1..T5) to match the fact_ids used in group_scores.",
-    "Marked T1-F7 (gov.cn, dated 28 Nov) and T4-F6 (Korea Herald, 29 Nov) as out of window.",
-    "Flagged the Vanke severity URL (generic NBS index page) and MSCI severity URL (generic index-review page) as not supporting their items; kept at severity 1 as watch items.",
-    "Facts not re-fetched are marked verified='not_rechecked'."
+    "No group score was at +/-2 and no severity was 2 or higher, so no mandatory downgrades applied; all scores already within the |1| / low-confidence cap for an unsaturated pillar.",
+    "Spot-checked 4 cited URLs, all confirmed with in-window dates and quotes present: NBS profits release (27 Nov; 16.0%, 20.1%, autos -26.0%, non-metallic -46.7%), CNBC (26/27 Nov; 50.9%, 20.1%), USTR Section 301 release (25 Nov; Kuala Lumpur 20% quote, comments due 5 Jan 2027), english.gov.cn State Council meeting (27 Nov; Central Huijin quote).",
+    "Renamed duplicate fact ids to explorer-prefixed ids (T1-F1 ... T5-F3) to match the lead's group fact_ids.",
+    "Severity 'China Vanke (developer bonds)' lowered 1 -> 0: the cited URL (NBS press-release index) does not support the item and no in-window source exists.",
+    "em_asia_other n_sources 3 -> 2: the BIS IFR (16 Nov) is outside the window; USTR T1 and The Star T3 remain as dated in-window sources, so the score stays 0 low.",
+    "T1-F7 (gov.cn reading) dated 28 Nov, one day after the window: in_window set to false; the 27 Nov meeting itself is covered by T1-F6.",
+    "T4-F6 (Korea Herald, 29 Nov) kept as out-of-window background only.",
+    "verified=true only for facts on pages the verifier fetched; all other facts are recorded as lead-reported and unverified by the verifier."
   ]
 }

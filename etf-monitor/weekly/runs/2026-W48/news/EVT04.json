@@ -9,11 +9,10 @@
    "group": "tech_ai_semis",
    "score": 0,
    "confidence": "low",
-   "rationale": "T1 8-K confirms Huang's reinstatement on 22 Nov, which removes key-person risk. Reuters reports NVDA +31.5% and NDX nearly +7% on 23 Nov. The offsets are all in the window: the committee investigation is ongoing, accounting and smuggling probes are reported, the Q3 10-Q is unfiled as of 29 Nov, and BIS added Megaspeed entities to the Entity List (T1 Federal Register, 25 Nov). The rally partly reversed on 24-25 Nov. The ANT NDX fast entry (about 1%) and the December capping outcome are both pending until 11 Dec. The verifier now rates the XNAS TER question resolved at 0.20% by the issuer KID and factsheet. Net 0. Confidence is capped at low because the pillar is unsaturated.",
-   "falsifier": "An NT 10-Q, an Item 4.02 restatement, an adverse committee finding or new China curbs would argue for -1. A clean on-time 10-Q and a calm 3 Dec hearing would argue for +1. A large 48%->40% cap trim on 11 Dec would also move it.",
+   "rationale": "A T1 8-K (verified) confirms Huang's reinstatement on 22 Nov, which removes the key-person risk. Reuters reports NVDA +31.5% and NDX +~7% on 23 Nov. That relief is offset by overhangs, all in the window: the committee probe is ongoing (T1 Ex. 99.1), there are reported SEC accounting and DOJ Megaspeed probes, the Q3 10-Q is unfiled as of 29 Nov (T1 EDGAR), the Entity List has been widened (Megaspeed), chip bills are pending, and the rally partly reversed on 24-25 Nov. ANT fast entry to NDX (~1%) is pending, and so is the outcome of the December 4.5%/48% capping test. The issuer KIID and factsheet settle the XNAS 1C ongoing charge at 0.20%, so there is no TER conflict. The GICS consultation keeps NVDA/AVGO in IT.",
+   "falsifier": "An NT 10-Q, an Item 4.02 restatement, an adverse committee finding or new China export curbs would argue for -1. A clean on-time 10-Q and an uneventful 3 Dec hearing would argue for +1.",
    "fact_ids": [
     "NVDA-F1",
-    "NVDA-F2",
     "NVDA-F3",
     "NVDA-F4",
     "NVDA-F5",
@@ -21,21 +20,21 @@
     "NVDA-F8",
     "NVDA-F10",
     "NVDA-F12",
-    "NVDA-F14",
+    "NVDA-F19",
+    "NVDA-F23",
     "ANT-F1",
-    "ANT-F2",
     "ANT-F9",
-    "SPDJI-F5",
-    "XNAS-F1"
+    "XNAS-F1",
+    "GICS-F2"
    ],
-   "n_sources": 6
+   "n_sources": 8
   },
   {
    "group": "us_large_broad",
    "score": 0,
    "confidence": "low",
-   "rationale": "Reuters reports that the NVDA reinstatement halted the S&P 500 correction slide, but the gain partly reversed and the NVDA filing and probe outcomes are still pending. The only S&P 500 change is the routine M&A swap of AES for SharkNinja, effective 2 Dec (T1, verifier-confirmed). ANT is not S&P 500-eligible for at least 12 months. No treaty or NRA estate-tax change was found. Confidence is capped at low because the pillar is unsaturated.",
-   "falsifier": "An NVDA restatement or late filing, or GICS 2027 changes that force large flows, would argue for -1. A clean NVDA resolution would argue for +1.",
+   "rationale": "Reuters says the NVDA reinstatement halted the S&P 500 correction slide, but the gain partly reversed and the filing and probe outcomes are pending. The only S&P 500 change is the routine M&A swap of AES for SharkNinja, effective 2 Dec (T1, verified). ANT is not S&P 500-eligible for 12 months. ANT joins the Russell 1000 after the close on 11 Dec, effective 14 Dec (T1 LSEG, verified), which is a small flow. The NRA estate-tax threshold is unchanged (IRS, verified).",
+   "falsifier": "An NVDA restatement or late filing, or GICS 2027 results moving mega-caps across sectors, would argue for -1. A clean NVDA resolution would argue for +1.",
    "fact_ids": [
     "NVDA-F4",
     "NVDA-F7",
@@ -43,112 +42,115 @@
     "NVDA-F12",
     "SPDJI-F1",
     "SPDJI-F2",
+    "FTSE-F3",
     "ANT-F10",
     "TAX-F1",
     "TAX-F2"
    ],
-   "n_sources": 5
+   "n_sources": 6
   },
   {
    "group": "global_equity",
    "score": 0,
    "confidence": "low",
-   "rationale": "Measured against the world yardstick, NVDA's relief and its remaining overhangs net to neutral. No MSCI or FTSE GEIS methodology, capping or reclassification change was confirmed in the window, though coverage was thin. The FTSE page shows only a Russell US insight. VWRA shows OCF 0.14% and the FTSE All-World benchmark, unchanged. Treasury shows no US-Ireland treaty action, and the IRS (verifier-confirmed, 23 Nov) keeps the US$60k NRA estate-tax threshold. Confidence is capped at low because the pillar is unsaturated.",
-   "falsifier": "A 10 Dec Vanguard EGM resolution that changes VWRA's benchmark or fee, an MSCI Indonesia downgrade or a GEIS capping change, or a broad AI de-rating after an NVDA accounting finding.",
+   "rationale": "Global equity is the yardstick, and the NVDA single-name relief and overhangs net to neutral. ANT enters FTSE GEIS on 21 Dec (T1 13 Nov notice, before the window) and MSCI at the 30 Nov close. Both are small and routine. No GEIS or MSCI methodology, capping or country-classification change was found in the window. The 10 Dec Vanguard Funds plc meeting is the AGM: routine resolutions plus a UCITS VI LMT amendment, with no change to VWRA's benchmark or fee. VWRA OCF is 0.14%. There is no US-Ireland treaty action, and the US$60k NRA threshold is unchanged.",
+   "falsifier": "A GEIS or MSCI capping or reclassification change, an MSCI Indonesia downgrade, or a broad AI de-rating from an NVDA accounting finding.",
    "fact_ids": [
     "NVDA-F7",
     "NVDA-F8",
+    "GEIS-F1",
     "FTSE-F1",
-    "MSCI-F1",
+    "VG-F1",
+    "VG-F3",
     "TAX-F1",
     "TAX-F2",
     "TAX-F4"
    ],
-   "n_sources": 4
+   "n_sources": 5
   }
  ],
  "severities": [
   {
-   "target": "NVDA (held line; top-3 weight in S&P 500, NDX and FTSE All-World)",
+   "target": "NVDA (top-3 weight in S&P 500, NDX, FTSE All-World)",
    "severity": 1,
-   "issue": "Watch. The CEO has been reinstated (T1 8-K). The committee investigation, the reported accounting and smuggling probes, the shareholder suit and the 3 Dec Senate testimony are all still open. The Q3 10-Q is unfiled as of 29 Nov (deadline about 4 Dec), and there is no NT 10-Q or Item 4.02 on EDGAR. Raise to 2 if either appears.",
+   "issue": "Watch. CEO reinstated (T1 8-K, verified). The committee, SEC and DOJ probes are open, the 3 Dec Senate hearing is ahead, and the Q3 10-Q is unfiled as of 29 Nov (due ~4 Dec) with no NT 10-Q or Item 4.02 so far. Raise to 2 if either appears.",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "date": "2026-11-23"
   },
   {
    "target": "Nvidia China/export-control exposure",
    "severity": 1,
-   "issue": "BIS added three Megaspeed companies and four other entities to the Entity List, effective 23 Nov (Federal Register, 25 Nov). Nvidia is not named. Bills that would tighten China's chip access are pending (Reuters).",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt",
+   "issue": "BIS added Megaspeed and six others to the Entity List (effective 23 Nov, FR 25 Nov). Chip bills sit in a Senate NDAA amendment that has not passed.",
+   "url": "https://www.investing.com/news/stock-market-news/analysisjensen-huangs-return-to-nvidia-fuels-washington-fight-over-chinas-chip-access-5050326",
    "date": "2026-11-25"
   },
   {
    "target": "ndx100 (XNAS.L / CNDX.L / EQQU.L): ANT fast entry",
    "severity": 1,
-   "issue": "Pending. The day-7 ranking is 30 Nov, the announcement is expected 11 Dec and the effective date is 21 Dec. Nasdaq has not confirmed any of this, and only T3 sources exist so far. No constituent is removed, and the weight is about 0.8-1%.",
+   "issue": "Pending: day-7 ranking 30 Nov, announcement ~11 Dec, effective ~21 Dec. Weight ~0.8-1%. No Nasdaq confirmation; T3 sources only.",
    "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
    "date": "2026-11-23"
   },
   {
    "target": "ndx100: December capping (NVDA/MSFT/AAPL/AVGO)",
    "severity": 1,
-   "issue": "There is no projection or Nasdaq notice for the 4.5%/48% aggregate test. The outcome comes on 11 Dec.",
+   "issue": "The 4.5%/48% aggregate test outcome will come with the ~11 Dec announcement. No projection found.",
    "url": "https://www.dombey.capital/blog/nasdaq-100-reconstitution",
    "date": ""
   },
   {
    "target": "XNAS.L Xtrackers Nasdaq 100 UCITS ETF 1C (IE00BMFKG444)",
    "severity": 0,
-   "issue": "Resolved by the verifier: the issuer KID (16 Feb 2026) and the factsheet (30 Oct 2026) both give an ongoing charge or all-in fee of 0.20%. The 0.10% figure has no issuer support. This is not an event.",
+   "issue": "Resolved. The issuer KIID (16 Feb 2026, verified) shows ongoing charges of 0.20% and the 30 Oct 2026 factsheet shows a 0.20% all-in fee. The 0.10% figure is HL's management-fee component. No change in the window.",
    "url": "https://api.fundinfo.com/document/79065e4d60a8dc0972a1854eb6a99e1b_114385/KID_GB_en_IE00BMFKG444_YES_2026-02-16.pdf",
    "date": "2026-02-16"
   },
   {
    "target": "VWRA.L Vanguard FTSE All-World UCITS ETF (IE00BK5BQT80)",
-   "severity": 1,
-   "issue": "The 10 Dec UCITS EGM agenda is unverified. The product page shows OCF 0.14% and the FTSE All-World benchmark, unchanged.",
-   "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
-   "date": ""
+   "severity": 0,
+   "issue": "The 10 Dec meeting is the Vanguard Funds plc AGM (circular 6 Nov). Business is routine plus a UCITS VI liquidity-tool amendment to the Articles. No change to benchmark, fee or share class. OCF 0.14%.",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "date": "2026-11-06"
   },
   {
-   "target": "GICS 2027 structure (AI sub-industries, Application Software)",
+   "target": "GICS 2027 structure",
    "severity": 1,
-   "issue": "Final results have not been found yet and could shift sector weights.",
+   "issue": "Final results were promised by November 2026 but none had been published by 29 Nov. In the consultation, NVDA, AVGO and AMD stay in IT and fintech software moves to Financials.",
    "url": "https://www.msci.com/indexes/index-resources/gics",
-   "date": ""
+   "date": "2026-11-29"
   },
   {
    "target": "sp500 (SPXS.L, CSPX.L, VUAA.L): AES replaced by SharkNinja",
    "severity": 0,
-   "issue": "Routine M&A-driven change effective 2 Dec 2026 (T1, verifier-confirmed).",
+   "issue": "Routine M&A-driven change effective 2 Dec 2026 (T1, verified).",
    "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
    "date": "2026-11-23"
   },
   {
-   "target": "world (Russell 1000 / FTSE global): ANT fast entry",
+   "target": "Russell 1000 / world (VWRA.L): ANT fast entry",
    "severity": 1,
-   "issue": "Conditional FTSE Russell fast entry after the 11 Dec close, then 21 Dec for global indexes. The primary notice was not retrieved, and the only source (T3) is dated outside the window.",
-   "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar",
-   "date": "2026-11-29"
+   "issue": "Russell US: added after the 11 Dec close, effective 14 Dec (T1 LSEG 25 Nov, verified). FTSE GEIS: after the 18 Dec close, effective 21 Dec (T1 notice 13 Nov). MSCI: at the 30 Nov close. Small weights.",
+   "url": "https://www.lseg.com/en/insights/ftse-russell/what-you-need-to-know-about-the-december-2026-russell-reconstitution",
+   "date": "2026-11-25"
   },
   {
-   "target": "world (VWRA.L / ACWD.L): FTSE GEIS December and MSCI November reviews",
+   "target": "world (VWRA.L / ACWD.L): FTSE GEIS Dec review, MSCI Nov review",
    "severity": 0,
-   "issue": "No changes or revisions verified. The GEIS revision window runs to 4 Dec, and MSCI goes live at the 30 Nov close.",
+   "issue": "No methodology or country-classification change seen. The GEIS revision window runs to 4 Dec, and the MSCI review goes live at the 30 Nov close.",
    "url": "https://www.lseg.com/en/ftse-russell/indices/global-equity-index-series",
    "date": "2026-11-25"
   },
   {
    "target": "US estate tax for NRAs (US$60k)",
    "severity": 0,
-   "issue": "Unchanged per the IRS page updated 23 Nov 2026 (verifier-confirmed).",
+   "issue": "Unchanged per the IRS page updated 23 Nov 2026 (verified).",
    "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
    "date": "2026-11-23"
   },
   {
    "target": "US-Ireland double tax treaty",
    "severity": 0,
-   "issue": "No Treasury release or protocol in the window. The headline is unconfirmed.",
+   "issue": "No Treasury release or new protocol in the window.",
    "url": "https://home.treasury.gov/news/press-releases",
    "date": "2026-11-23"
   }
@@ -156,7 +158,7 @@
  "facts": [
   {
    "id": "ANT-F1",
-   "claim": "As of 23 Nov 2026 Nasdaq had not officially announced ANT's Nasdaq-100 inclusion. Expected entry is the open on 21 Dec, the announcement is expected after the 11 Dec close (per Bloomberg) and the day-7 ranking date is 30 Nov.",
+   "claim": "As of 23 Nov 2026 Nasdaq had not officially announced ANT's Nasdaq-100 inclusion. The expected entry is the open on 21 Dec, the announcement after the close on 11 Dec (per Bloomberg), and the day-7 ranking date is 30 Nov.",
    "date": "2026-11-23",
    "source": "Admiral Markets traders blog",
    "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
@@ -164,11 +166,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F2",
-   "claim": "A fast-entry addition removes no current constituent, so the index can briefly hold more than 100 members.",
+   "claim": "A fast-entry addition does not need a current constituent to leave, so the index can briefly hold more than 100 names.",
    "date": "2026-11-23",
    "source": "Admiral Markets traders blog",
    "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
@@ -176,11 +178,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F3",
-   "claim": "The low-float cap counts at most 3x free-float Class A shares. Analysts project a starting weight near 1%, but Nasdaq has published no figure.",
+   "claim": "Low-float adjustment counts at most 3x free-float shares; projected starting weight is about 1%, but Nasdaq has published no figure.",
    "date": "2026-11-23",
    "source": "Admiral Markets traders blog",
    "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-nasdaq-100-inclusion-date-december-2026",
@@ -188,11 +190,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F4",
-   "claim": "ANT is expected to join on 21 Dec pending confirmation, with about $4.6bn of estimated index buying and a 0.8-1% weight. Published 28 Nov, after the window.",
+   "claim": "Published 28 Nov, after the window. ANT expected to join the Nasdaq-100 on 21 Dec pending confirmation, with about $4.6bn of index buying and a starting weight of about 0.8-1%.",
    "date": "2026-11-28",
    "source": "Crypto Briefing",
    "url": "https://cryptobriefing.com/anthropic-nasdaq-100-inclusion-qqq/",
@@ -200,23 +202,23 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F5",
    "claim": "Background: the IPO priced at $83 with 980m shares sold.",
    "date": "2026-11-19",
-   "source": "CNBC",
+   "source": "CNBC live updates",
    "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
    "quote": "Anthropic sold 980 million shares at $83 a piece on Wednesday, lifting the size and price of its offering.",
    "tier": "T2",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F6",
-   "claim": "Background: the day-7 ranking falls on 30 Nov and the effective date is 21 Dec per Bloomberg. Nasdaq has not confirmed this.",
+   "claim": "Background: the day-7 ranking test is on 30 Nov, and Bloomberg reported a 21 Dec effective date. Nasdaq has not confirmed it.",
    "date": "2026-11-17",
    "source": "StockAnalysis",
    "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
@@ -224,11 +226,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F7",
-   "claim": "Background: the ANT fast entry is conditional on meeting the rules. FTSE Russell would add ANT to the Russell US indexes after the 11 Dec close and to global indexes on 21 Dec. MSCI adds it at the 30 Nov close. A 303m-share lockup expires on 15 Dec.",
+   "claim": "Index calendar, published after the window: Russell US addition after the 11 Dec close, FTSE global indexes effective 21 Dec, MSCI at the 30 Nov close. Up to 303m lockup shares are released on 15 Dec.",
    "date": "2026-11-29",
    "source": "CEO Economy",
    "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar",
@@ -236,11 +238,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F8",
-   "claim": "Background: Bloomberg Intelligence estimated about $4.6bn of index buying under fast entry.",
+   "claim": "Background: Bloomberg Intelligence estimated about $4.6bn of index buying under fast entry. The fast-entry rule was added on 1 May 2026.",
    "date": "2026-11-20",
    "source": "Leverage Shares via Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/stocks/articles/does-anthropic-join-nasdaq-100-000000439.html",
@@ -248,11 +250,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F9",
-   "claim": "NDX capping mechanics: a 24% single-name trigger resets that name to 20%, and a 48% aggregate of names above 4.5% resets the group to 40%. The page gives no December 2026 projection.",
+   "claim": "NDX capping mechanics: a 24% single-name trigger cuts that name to 20%. If names above 4.5% total 48% or more, they are cut back to 40%. No projection is given for December 2026.",
    "date": "undated",
    "source": "Dombey Capital blog",
    "url": "https://www.dombey.capital/blog/nasdaq-100-reconstitution",
@@ -260,11 +262,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "ANT-F10",
-   "claim": "Background: ANT closed 27 Nov at $91.88 and is not eligible for the S&P 500 for at least 12 months.",
+   "claim": "ANT closed at $91.88 on 27 Nov. It cannot enter the S&P 500 for at least 12 months.",
    "date": "2026-11-28",
    "source": "Tickeron blog",
    "url": "https://tickeron.com/blogs/anthropic-ant-debuts-with-a-5-4-move-index-flows-and-growth-metrics-49347",
@@ -272,11 +274,11 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F1",
-   "claim": "8-K Item 5.02: on 22 Nov 2026 the Nvidia board reinstated Huang as President, CEO and director, effective immediately. The 8-K was filed 23 Nov.",
+   "claim": "NVDA 8-K (Items 5.02 and 9.01): on 22 Nov 2026 the board reinstated Huang as President, CEO and director, effective immediately. Kress returns to CFO only.",
    "date": "2026-11-23",
    "source": "NVIDIA Form 8-K (SEC EDGAR)",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
@@ -284,35 +286,35 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": "verified_by_verifier"
   },
   {
    "id": "NVDA-F2",
-   "claim": "The board says it relied on input from the US government to conclude the reinstatement poses no national security risk.",
+   "claim": "Ex. 99.1: the board relied on input from senior US government officials and concluded the reinstatement poses no national security risk.",
    "date": "2026-11-23",
-   "source": "NVIDIA Ex. 99.1",
+   "source": "NVIDIA press release, Ex. 99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
    "quote": "the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang's reinstatement poses no national security risk.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F3",
-   "claim": "The independent-committee investigation continues. Nvidia formed an NS/Export Control committee, is searching for a Chief Compliance Officer and is cooperating with government investigations.",
+   "claim": "Ex. 99.1: the independent-committee investigation will run to its conclusion. A National Security and Export Control Committee has been created. NVDA is cooperating with ongoing government investigations.",
    "date": "2026-11-23",
-   "source": "NVIDIA Ex. 99.1",
+   "source": "NVIDIA press release, Ex. 99.1",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
-   "quote": "The Board reiterated that the committee's investigation will proceed to conclusion. ... NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
+   "quote": "NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F4",
-   "claim": "Reuters: NVDA rose 31.5% on 23 Nov, adding nearly $1tn in market value.",
+   "claim": "Reuters: NVDA closed up 31.5% on 23 Nov, adding nearly $1tn in market value. Huang returned after Trump intervened.",
    "date": "2026-11-24",
    "source": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-5049490",
@@ -320,11 +322,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F5",
-   "claim": "Reuters: Nvidia faces accounting and chip-smuggling probes and a shareholder suit, and Huang is due before a Senate Banking hearing on 3 Dec.",
+   "claim": "Reuters: NVDA faces accounting and chip-smuggling probes and a shareholder suit. Megaspeed and an Alibaba Singapore unit were blacklisted. Huang testifies to Senate Banking on 3 Dec.",
    "date": "2026-11-24",
    "source": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-5049490",
@@ -332,11 +334,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F6",
-   "claim": "Analysts upgraded NVDA on 23 Nov (Melius, Bernstein, StoneX, Oppenheimer; Citi raised its target). This is opinion.",
+   "claim": "Analyst upgrades on 23 Nov (Melius, Bernstein, StoneX, Oppenheimer; Citi raised its target). This is opinion and is not scored.",
    "date": "2026-11-23",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
@@ -344,11 +346,11 @@
    "tier": "T2",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F7",
-   "claim": "Reuters: the Nasdaq 100 rose nearly 7% on 23 Nov and the move halted the S&P 500's correction slide. TSMC and Foxconn hit limit-up on 24 Nov.",
+   "claim": "Reuters: the Nasdaq 100 rose nearly 7% on 23 Nov, which halted the S&P 500's correction slide. TSMC and Foxconn hit limit-up on 24 Nov. Governance and geopolitical questions remain open.",
    "date": "2026-11-24",
    "source": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/analysishuangs-stunning-nvidia-return-sparks-relief-for-battered-ai-trade-5046322",
@@ -356,11 +358,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F8",
-   "claim": "NVDA gave back part of the rally: down more than 7% on 24 Nov and about 8% lower at the 25 Nov open. A DOJ official said there was no evidence of wrongdoing.",
+   "claim": "NVDA gave back part of the rally, falling more than 7% on 24 Nov and 8% at the open on 25 Nov. A DOJ official said there is no evidence of wrongdoing by Huang or NVDA.",
    "date": "2026-11-24",
    "source": "Yahoo Finance live blog",
    "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-jensen-huang-reinstated-as-ceo-trump-says-he-convinced-board-165423793.html",
@@ -368,23 +370,23 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F9",
-   "claim": "Investors and governance experts criticized reinstating Huang before the probes conclude.",
+   "claim": "Governance criticism: the NYC comptroller questioned the board's independence.",
    "date": "2026-11-24",
-   "source": "Yahoo Finance live blog (Reuters)",
+   "source": "Yahoo Finance live blog",
    "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-jensen-huang-reinstated-as-ceo-trump-says-he-convinced-board-165423793.html",
    "quote": "They have proven they're not independent, and that is the defining quality that we need from any board.",
    "tier": "T3",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F10",
-   "claim": "Reuters: Commerce added Megaspeed and others to the trade blacklist, and three bills on China chip access are pending.",
+   "claim": "Reuters analysis: Commerce blacklisted Megaspeed and others on 23 Nov. Three bills that would tighten China's chip access are pending.",
    "date": "2026-11-25",
    "source": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/analysisjensen-huangs-return-to-nvidia-fuels-washington-fight-over-chinas-chip-access-5050326",
@@ -392,11 +394,11 @@
    "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F11",
-   "claim": "Reuters: investigations are expected to run into early December, and NVDA CDS premiums have not returned to late-October levels.",
+   "claim": "Reuters: the investigations are expected to run into early December. NVDA CDS has not returned to late-October levels.",
    "date": "2026-11-24",
    "source": "Reuters via Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/analysts-comment-on-market-impact-of-huangs-return-as-nvidia-ceo-5046890",
@@ -404,23 +406,23 @@
    "tier": "T2",
    "kind": "opinion",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F12",
-   "claim": "EDGAR as of 29 Nov shows no Q3 10-Q, no NT 10-Q and no Item 4.02 filing. The latest filings are the 23 Nov 8-K and a Form 4. The index was fetched 29 Nov; the latest in-window entry is dated 23 Nov.",
-   "date": "2026-11-23",
-   "source": "SEC EDGAR submissions",
+   "claim": "EDGAR submissions, checked 29 Nov: the latest filings are the 23 Nov 8-K and a Form 4. There is no Q3 10-Q, NT 10-Q or Item 4.02.",
+   "date": "2026-11-29",
+   "source": "SEC EDGAR submissions, CIK 1045810",
    "url": "https://data.sec.gov/submissions/CIK0001045810.json",
    "quote": "2026-11-23 8-K 0001045810-26-000090 nvda-20261122.htm",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F13",
-   "claim": "Background: the 10-Q was deferred 'in the coming weeks'.",
+   "claim": "Background: the 10-Q was not filed alongside the 17 Nov earnings. Management said 'in the coming weeks', and UBS linked this to possible new risk factors.",
    "date": "2026-11-18",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
@@ -428,83 +430,191 @@
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F14",
-   "claim": "Federal Register (BIS): seven entities, including three Megaspeed companies, were added to the Entity List, effective 23 Nov and published 25 Nov. Nvidia is not named.",
-   "date": "2026-11-25",
-   "source": "Federal Register / BIS 2026-23999",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt",
-   "quote": "because of the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users",
-   "tier": "T1",
+   "claim": "NBC: per WSJ/Reuters there is an SEC probe, and the California AG probe continues. Huang has a closed-door House interview on 1 Dec and a Senate Banking hearing.",
+   "date": "2026-11-23",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864",
+   "quote": "input from senior levels of the United States government",
+   "tier": "T2",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F15",
-   "claim": "Senate Banking has a full-committee export-controls hearing on 3 Dec with Huang as witness. This is a future event.",
-   "date": "2026-12-03",
-   "source": "US Senate Banking Committee",
-   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-   "quote": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
-   "tier": "T1",
+   "claim": "CBS: NVDA rose more than 30% on the reinstatement, and lawmakers are questioning whether its chips reached China.",
+   "date": "2026-11-23",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/",
+   "quote": "Nvidia's stock soared more than 30% on news of Huang's reinstatement.",
+   "tier": "T2",
    "kind": "fact",
-   "in_window": false,
-   "verified": false
+   "in_window": true,
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F16",
-   "claim": "Background: the CFO commentary deferred the 10-Q to 'the coming weeks', with a supplemental document in the interim.",
-   "date": "2026-11-17",
-   "source": "NVIDIA Ex. 99.2 (acc. -26-000088)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-   "quote": "We plan to file our 10-Q in the coming weeks.",
-   "tier": "T1",
+   "claim": "Yahoo: NVDA added nearly $1T on 23 Nov, its best day since May 2003.",
+   "date": "2026-11-23",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html",
+   "quote": "The board believes Jensen is the right person to lead Nvidia.",
+   "tier": "T3",
    "kind": "fact",
-   "in_window": false,
-   "verified": false
+   "in_window": true,
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F17",
-   "claim": "Background: Huang resigned on 11 Nov and Kress became interim CEO.",
-   "date": "2026-11-12",
-   "source": "NVIDIA 8-K (acc. -26-000082)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-   "quote": "On November 11, 2026, the Board of Directors, or the Board, of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang",
+   "claim": "Background: the Q3 FY2027 earnings release (17 Nov) gives revenue of $115.8B and cites an ongoing independent-committee investigation.",
+   "date": "2026-11-17",
+   "source": "NVIDIA IR",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+   "quote": "the ongoing investigation by an independent committee of NVIDIA's board of directors",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "NVDA-F18",
-   "claim": "Background: a BIS rule on remote access to advanced semiconductors was published 19 Nov. Only the title was retrieved.",
-   "date": "2026-11-19",
-   "source": "Federal Register (BIS)",
-   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
-   "quote": "Addressing Remote Access to Advanced Semiconductors",
-   "tier": "T1",
+   "claim": "Background: WSJ (17 Nov) reported an SEC civil investigation into NVDA disclosures. Not confirmed by the SEC or NVDA.",
+   "date": "2026-11-17",
+   "source": "InvestmentNews (citing WSJ)",
+   "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054",
+   "quote": "SEC probe",
+   "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
-   "id": "SPDJI-F1",
-   "claim": "S&P DJI: SharkNinja replaces AES in the S&P 500 before the 2 Dec 2026 open (verifier-confirmed).",
-   "date": "2026-11-23",
-   "source": "S&P DJI press release",
-   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
-   "quote": "SharkNinja Inc. (NYSE: SN) will replace AES Corp. (NYSE: AES) in the S&P 500",
+   "id": "NVDA-F19",
+   "claim": "BIS final rule 2026-23999 (91 FR 76148) adds 7 entities in Malaysia, Singapore and Thailand to the Entity List, including Megaspeed and Alibaba's Apex Enterprise Solutions. Effective 23 Nov, published 25 Nov.",
+   "date": "2026-11-25",
+   "source": "Federal Register / BIS",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+   "quote": "amends the Export Administration Regulations (EAR) by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand",
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": "unconfirmed_fetch_blocked"
+  },
+  {
+   "id": "NVDA-F20",
+   "claim": "The Register: licences for the listed firms carry a presumption of denial. DOJ leads the criminal probe into Megaspeed.",
+   "date": "2026-11-24",
+   "source": "The Register",
+   "url": "https://www.theregister.com/systems/2026/11/24/us-blacklists-megaspeed-hours-after-jensen-huang-returns-to-nvidia/5311901",
+   "quote": "posed a significant risk of diverting advanced computing hardware",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F21",
+   "claim": "Al Jazeera: BIS listed Megaspeed and six other firms on the day of the reinstatement.",
+   "date": "2026-11-24",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list",
+   "quote": "Nvidia shares skyrocketed 31.5 percent",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F22",
+   "claim": "CNBC: the SEC accounting, California DOJ and board probes continue. Huang appears before Congress twice in December. Shares were about 5% lower premarket on 24 Nov.",
+   "date": "2026-11-24",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html",
+   "quote": "Huang is expected to appear before Congress twice in December.",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F23",
+   "claim": "CBS tracker: the DOJ criminal case targets Megaspeed and NVDA is a subpoenaed witness. A DOJ official says there is no evidence of wrongdoing by Huang or NVDA. The SEC inquiry is civil.",
+   "date": "2026-11-25",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/",
+   "quote": "the DOJ has no evidence of any wrongdoing",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F24",
+   "claim": "Fortune (after the window): House interview on 1 Dec, general counsel on 2 Dec, Senate Banking hearing on export controls on 3 Dec. Bipartisan chip bills are pending.",
+   "date": "2026-11-28",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+   "quote": "oversight of U.S. export controls",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F25",
+   "claim": "Background (20 Nov): Reuters reports SEC enforcement staff are looking at NVDA accounting. NVDA fell about 13%.",
+   "date": "2026-11-20",
+   "source": "Reuters via Euronext",
+   "url": "https://live.euronext.com/en/financial-news/nvidias-accounting-focus-us-sec-investigation-sources-say",
+   "quote": "SEC enforcement staff are scrutinizing potential accounting issues at the company",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F26",
+   "claim": "Chip Security Act, AI Overwatch and MATCH Acts are in a proposed Senate NDAA manager's amendment that has not passed. The House NDAA has no chip controls.",
+   "date": "2026-11-29",
+   "source": "Newsmax via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/huang-return-fuels-gop-push-153304186.html",
+   "quote": "Republican China hawks are pushing to attach new limits on advanced chip exports to a must-pass defense bill",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "NVDA-F27",
+   "claim": "Background (9 Nov): chip-sale restrictions are unlikely to make the final NDAA.",
+   "date": "2026-11-09",
+   "source": "Crypto Briefing (citing CNBC)",
+   "url": "https://cryptobriefing.com/nvidia-chip-restrictions-unlikely-final-ndaa/",
+   "quote": "Restrictions on advanced chip sales are unlikely to make it into this year's final National Defense Authorization Act",
+   "tier": "T3",
+   "kind": "opinion",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "SPDJI-F1",
+   "claim": "S&P DJI: SharkNinja replaces AES in the S&P 500 before the open on Wed 2 Dec 2026, because an infrastructure consortium is acquiring AES.",
+   "date": "2026-11-23",
+   "source": "S&P DJI press release",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "quote": "S&P MidCap 400 constituent SharkNinja Inc. (NYSE: SN) will replace AES Corp. (NYSE: AES) in the S&P 500",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "verified_by_verifier"
   },
   {
    "id": "SPDJI-F2",
-   "claim": "AES is being removed because a GIP/EQT Infrastructure consortium is acquiring it.",
+   "claim": "The reason AES is removed: a consortium including GIP and EQT Infrastructure is acquiring it.",
    "date": "2026-11-23",
    "source": "S&P DJI press release",
    "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
@@ -512,11 +622,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": "not_rechecked"
   },
   {
    "id": "SPDJI-F3",
-   "claim": "Centuri Holdings replaces DoubleVerify in the S&P SmallCap 600, effective 1 Dec.",
+   "claim": "Centuri Holdings replaces DoubleVerify in the S&P SmallCap 600, effective 1 Dec. Not an S&P 500 change.",
    "date": "2026-11-24",
    "source": "S&P DJI press release",
    "url": "https://press.spglobal.com/2026-11-24-Centuri-Holdings-Set-to-Join-S-P-SmallCap-600",
@@ -524,11 +634,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "SPDJI-F4",
-   "claim": "Background: Okta was added to the S&P 500 on 30 Oct.",
+   "claim": "Background: the last off-cycle S&P 500 addition was Okta (30 Oct 2026).",
    "date": "2026-10-30",
    "source": "S&P DJI press release",
    "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
@@ -536,23 +646,23 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "SPDJI-F5",
-   "claim": "No GICS 2027 final results, S&P 500 consultation or TXSE notice was found in the S&P DJI feed or on the MSCI GICS page. Absence is not proof: some spdji pages returned 403. The page is undated (fetched 29 Nov).",
-   "date": "undated",
+   "claim": "No GICS 2027 final-results release appears in the S&P press feed (13-24 Nov) or on the MSCI GICS page (checked 29 Nov). Absence is not proof.",
+   "date": "2026-11-29",
    "source": "MSCI GICS page",
    "url": "https://www.msci.com/indexes/index-resources/gics",
    "quote": "is reviewed annually to ensure it remains fully representative of global market dynamics",
    "tier": "T1",
    "kind": "fact",
-   "in_window": false,
-   "verified": false
+   "in_window": true,
+   "verified": "not_rechecked"
   },
   {
-   "id": "FTSE-F1",
-   "claim": "The FTSE Russell GEIS page carries only a 25 Nov insight on the December Russell reconstitution. No GEIS December review or country-classification notice was seen.",
+   "id": "GEIS-F1",
+   "claim": "The FTSE Russell GEIS page carries a 25 Nov insight on the December Russell reconstitution. It shows no December GEIS review or country-classification notice.",
    "date": "2026-11-25",
    "source": "LSEG FTSE Russell GEIS page",
    "url": "https://www.lseg.com/en/ftse-russell/indices/global-equity-index-series",
@@ -560,11 +670,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "TAX-F1",
-   "claim": "IRS: the NRA estate-tax filing threshold is still US$60,000. The page was updated 23 Nov 2026 (verifier-confirmed).",
+   "claim": "IRS: the NRA estate-tax filing threshold is still US$60,000 of US-situated assets. Page updated 23 Nov 2026.",
    "date": "2026-11-23",
    "source": "IRS",
    "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
@@ -572,11 +682,11 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": true
+   "verified": "verified_by_verifier"
   },
   {
    "id": "TAX-F2",
-   "claim": "Treasury press releases for 21-27 Nov are Iran sanctions only. There is nothing on a tax treaty or Ireland.",
+   "claim": "Treasury press releases for 21-27 Nov include none on tax treaties or Ireland.",
    "date": "2026-11-23",
    "source": "US Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
@@ -584,150 +694,363 @@
    "tier": "T1",
    "kind": "fact",
    "in_window": true,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "TAX-F3",
-   "claim": "Background: the Treasury treaty table lists only the 1997 US-Ireland protocol.",
+   "claim": "Background: Treasury treaty documents show only the 1997 US-Ireland protocol. No new protocol has been signed.",
    "date": "1997-07-28",
-   "source": "US Treasury treaty documents",
+   "source": "US Treasury Tax Treaty Documents",
    "url": "https://home.treasury.gov/policy-issues/tax-policy/treaties",
    "quote": "Technical Explanation of Protocol between the US and Ireland",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "TAX-F4",
-   "claim": "Background: the VWRA product page shows OCF 0.14% and the FTSE All-World benchmark, with no EGM notice. The page is undated (fetched 29 Nov).",
-   "date": "undated",
+   "claim": "VWRA product page (undated): OCF 0.14%, benchmark FTSE All-World.",
+   "date": "2026-11-29",
    "source": "Vanguard UK product page",
    "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
    "quote": "OCF/TER 0.14%",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "TAX-F5",
-   "claim": "Background: justETF shows a 0.20% TER for IE00BMFKG444.",
-   "date": "undated",
+   "claim": "justETF (undated, third party): XNAS 1C TER is 0.20%.",
+   "date": "2026-11-29",
    "source": "justETF",
    "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BMFKG444",
    "quote": "The ETF's TER (total expense ratio) amounts to 0.20% p.a.",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
-   "id": "MSCI-F1",
-   "claim": "Background: the MSCI GICS page shows no 2027 structure announcement. The latest revision shown is the 2023 reclassification.",
-   "date": "2022-03-31",
-   "source": "MSCI GICS page",
-   "url": "https://www.msci.com/indexes/index-resources/gics",
-   "quote": "MSCI and S&P have announced the reclassification of several industries and sub-industries.",
+   "id": "VG-F1",
+   "claim": "The 10 Dec 2026 meeting of Vanguard Funds plc is the AGM, not an EGM. The circular is dated 6 Nov 2026.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc AGM circular",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "CIRCULAR TO SHAREHOLDERS OF VANGUARD FUNDS PLC DATED 6 NOVEMBER 2026 Relating to the Annual General Meeting",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
-   "id": "MSCI-F2",
-   "claim": "Background: the MSCI consultations page lists no 2026/27 GICS consultation.",
-   "date": "2021-01-01",
-   "source": "MSCI index consultations",
-   "url": "https://www.msci.com/indexes/index-resources/index-consultations",
-   "quote": "Consultation on Potential Changes to the Global Industry Classification Standard (GICS®) Structure in 2022",
+   "id": "VG-F2",
+   "claim": "Resolutions 1 and 2 are routine (accounts and KPMG re-appointment). No benchmark, fee or share-class resolution.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc AGM circular",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "the re-appointment of KPMG Ireland as the Company's Auditors and the authorisation of the Directors to fix the Auditors remuneration.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "VG-F3",
+   "claim": "Special Resolution 3 amends the Articles to add the UCITS VI liquidity-management-tool provisions. It applies across the umbrella and is regulatory.",
+   "date": "2026-11-06",
+   "source": "Vanguard Funds plc AGM circular",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "quote": "The proposed updates will incorporate enhanced provisions relating to liquidity management tools for the purposes of effective liquidity risk management.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "VG-F4",
+   "claim": "Background: the VWRA OCF was cut from 0.19% to 0.14%, effective 28 Jul 2026.",
+   "date": "2026-08-02",
+   "source": "Vanguard Switzerland",
+   "url": "https://www.ch.vanguard/en/private-investor/insights/we-are-lowering-fees-on-one-of-our-most-popular-etfs",
+   "quote": "The ongoing charge2 for the Vanguard FTSE All-World UCITS ETF will fall from 0.19% to 0.14%.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "GICS-F1",
+   "claim": "The joint GICS 2027 consultation ran from 17 Jul to 30 Oct 2026. Any changes are to be announced by November 2026, and there may be none.",
+   "date": "2026-07-17",
+   "source": "S&P DJI / MSCI joint release",
+   "url": "https://press.spglobal.com/2026-07-17-S-P-DOW-JONES-INDICES-AND-MSCI-ANNOUNCE-CONSULTATION-ON-POTENTIAL-CHANGES-TO-THE-GLOBAL-INDUSTRY-CLASSIFICATION-STANDARD-GICS-R",
+   "quote": "Any changes to the GICS structure will be announced by November 2026. This consultation may or may not result in any changes to the GICS structure.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "GICS-F2",
+   "claim": "Proposal: restructure the Semiconductors sub-industry by business model. NVDA, AVGO, AMD and INTC stay in IT, and a new foundry sub-industry would be created.",
+   "date": "2026-07-17",
+   "source": "MSCI / S&P DJI GICS Consultation 2026",
+   "url": "https://www.msci.com/downloads/documents/indexes/gics/annual-review-and-consultations/GICS%20Consultation%202026.pdf",
+   "quote": "Restructure the Semiconductors Sub-Industry by business model (design, manufacturing services, solar) rather than chip type",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "GICS-F3",
+   "claim": "Proposal: foundation-model developers go into Systems Software. Financial software would be carved out into a new Financial Technology sub-industry under Financials.",
+   "date": "2026-07-17",
+   "source": "MSCI / S&P DJI GICS Consultation 2026",
+   "url": "https://www.msci.com/downloads/documents/indexes/gics/annual-review-and-consultations/GICS%20Consultation%202026.pdf",
+   "quote": "Classify foundation model developers under Systems Software and monitor whether a purpose-built Foundation Models & Platforms Sub-Industry becomes warranted.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "GICS-F4",
+   "claim": "S&P press room releases up to 24 Nov include no GICS results announcement.",
+   "date": "2026-11-24",
+   "source": "S&P Global press room",
+   "url": "https://press.spglobal.com/index.php?s=2429",
+   "quote": "Centuri Holdings Set to Join S&P SmallCap 600",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "not_rechecked"
   },
   {
    "id": "XNAS-F1",
-   "claim": "The issuer KID for IE00BMFKG444, dated 16 Feb 2026, gives ongoing charges of 0.20%.",
+   "claim": "Issuer UK KIID for XNAS 1C (IE00BMFKG444), dated 16 Feb 2026: ongoing charges 0.20%, based on FY2025 expenses.",
    "date": "2026-02-16",
-   "source": "DWS/Xtrackers KID (fundinfo)",
+   "source": "DWS/Xtrackers KIID (fundinfo)",
    "url": "https://api.fundinfo.com/document/79065e4d60a8dc0972a1854eb6a99e1b_114385/KID_GB_en_IE00BMFKG444_YES_2026-02-16.pdf",
-   "quote": "Ongoing charges                           0.20 %",
+   "quote": "Ongoing charges 0.20 %",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "verified_by_verifier"
   },
   {
    "id": "XNAS-F2",
-   "claim": "The KID's OCF is based on FY2025 expenses and has no entry, exit or performance fees.",
+   "claim": "The KIID is accurate as at 16 Feb 2026.",
    "date": "2026-02-16",
-   "source": "DWS/Xtrackers KID (fundinfo)",
+   "source": "DWS/Xtrackers KIID (fundinfo)",
    "url": "https://api.fundinfo.com/document/79065e4d60a8dc0972a1854eb6a99e1b_114385/KID_GB_en_IE00BMFKG444_YES_2026-02-16.pdf",
-   "quote": "The ongoing charges figure is based on expenses for the fiscal year ending 31.12.2025. It may vary from year to year.",
+   "quote": "This key investor information is accurate as at 16.02.2026.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "verified_by_verifier"
   },
   {
    "id": "XNAS-F3",
-   "claim": "The issuer factsheet as of 30 Oct 2026 shows an all-in fee of 0.20% p.a.",
+   "claim": "Issuer factsheet as of 30 Oct 2026: all-in fee 0.20% p.a.",
    "date": "2026-10-30",
-   "source": "DWS factsheet (fundinfo)",
+   "source": "DWS/Xtrackers factsheet (fundinfo)",
    "url": "https://api.fundinfo.com/document/da5f66109f727859e637240fe3d0b10c_274835/MR_GB_en_IE00BMFKG444_YES_2026-10-30.pdf",
-   "quote": "All-in fee¹                              0.20% p.a.",
+   "quote": "All-in fee 0.20% p.a.",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "XNAS-F4",
-   "claim": "The factsheet maps XNAS.L on the LSE to share class IE00BMFKG444.",
+   "claim": "The factsheet maps XNAS.L (LSE, USD) to this share class. AUM is USD 3.08bn.",
    "date": "2026-10-30",
-   "source": "DWS factsheet (fundinfo)",
+   "source": "DWS/Xtrackers factsheet (fundinfo)",
    "url": "https://api.fundinfo.com/document/da5f66109f727859e637240fe3d0b10c_274835/MR_GB_en_IE00BMFKG444_YES_2026-10-30.pdf",
-   "quote": "London Stock Exchange                  XNAS LN              XNAS.L          USD",
+   "quote": "London Stock Exchange XNAS LN XNAS.L USD",
    "tier": "T1",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
   },
   {
    "id": "XNAS-F5",
-   "claim": "justETF UK also shows a 0.20% TER and links the 16 Feb 2026 KID as current.",
+   "claim": "The NL DWS factsheet (30 Oct 2026) also shows a 0.20% all-in fee.",
+   "date": "2026-10-30",
+   "source": "DWS factsheet NL",
+   "url": "https://etf.dws.com/nl-nl/AssetDownload/Index/c1068b91-f6c8-4b0a-976d-d15b9ba7841d/Factsheet.pdf",
+   "quote": "All-invergoeding 0,20% p.a.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "XNAS-F6",
+   "claim": "HL shows a 0.10% management fee and leaves the OCF blank. This is the likely source of the 0.10% figure.",
    "date": "undated",
-   "source": "justETF",
-   "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE00BMFKG444",
-   "quote": "The ETF's TER (total expense ratio) amounts to 0.20% p.a.",
+   "source": "Hargreaves Lansdown",
+   "url": "https://www.hl.co.uk/shares/shares-search-results/x/xtrackers-nasdaq-100-ucits-etf-1c-usd/company-information",
+   "quote": "Management fee0.10%",
    "tier": "T3",
    "kind": "fact",
    "in_window": false,
-   "verified": false
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "XNAS-F7",
+   "claim": "justETF shows a 0.20% TER.",
+   "date": "undated",
+   "source": "justETF",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BMFKG444",
+   "quote": "The total expense ratio (TER) of Xtrackers Nasdaq 100 UCITS ETF 1C amounts to 0.20% p.a..",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "XNAS-F8",
+   "claim": "The DWS fee-cut round of 4 Mar 2026 does not name the Nasdaq 100 fund.",
+   "date": "2026-03-04",
+   "source": "ETF Express",
+   "url": "https://etfexpress.com/2026/03/04/dws-lowers-fees-for-seven-xtrackers-etfs/",
+   "quote": "Its annual flat fee has been reduced from 0.07 per cent to 0.03 per cent.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "XNAS-F9",
+   "claim": "The December Xtrackers fee-cut stories are from 2023 and 2020, not 2026.",
+   "date": "2023-12-01",
+   "source": "Investment Week",
+   "url": "https://www.investmentweek.co.uk/news/4152119/dws-lowers-fees-31-etfs-gold",
+   "quote": "DWS has reduced the annual flat fee for 32 Xtrackers products, effective from the beginning of December.",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F1",
+   "claim": "FTSE Russell GEIS notice (13 Nov): ANT added with the December review, after the close on 18 Dec, effective 21 Dec, subject to fast-entry criteria.",
+   "date": "2026-11-13",
+   "source": "FTSE Russell index notice",
+   "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622498",
+   "quote": "after the close of business on Friday 18 December 2026 (effective from market open on Monday 21 December 2026), if Anthropic meets the fast entry criteria",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F2",
+   "claim": "FTSE Russell Russell US notice (13 Nov): ANT added after the close on 11 Dec, effective 14 Dec. The threshold is US$17.942bn.",
+   "date": "2026-11-13",
+   "source": "FTSE Russell index notice",
+   "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622497",
+   "quote": "after the close of business on Friday 11 December 2026 (effective from market open on Monday 14 December 2026), if Anthropic meets the fast entry criteria",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F3",
+   "claim": "LSEG Insights (25 Nov): ANT cleared the US$17.9bn threshold after day 1 and will be added after the close on 11 Dec, effective at the open on 14 Dec (Russell 1000 / Top 200).",
+   "date": "2026-11-25",
+   "source": "LSEG / FTSE Russell Insights",
+   "url": "https://www.lseg.com/en/insights/ftse-russell/what-you-need-to-know-about-the-december-2026-russell-reconstitution",
+   "quote": "Anthropic will therefore be added after the market close on December 11, effective at the market open on December 14.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": "verified_by_verifier"
+  },
+  {
+   "id": "FTSE-F4",
+   "claim": "Nasdaq DTN #2026-28: ANT lists on the Nasdaq Global Select Market from 19 Nov. Day 7 is 30 Nov, after the window.",
+   "date": "2026-11-11",
+   "source": "Nasdaq Trader",
+   "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-28",
+   "quote": "is expected to be listed and begin trading on the Nasdaq Global Select Market",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F5",
+   "claim": "Bloomberg via StockAnalysis: ANT is on track for the Nasdaq-100 on 21 Dec, with the announcement after the close on 11 Dec.",
+   "date": "2026-11-17",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
+   "quote": "Its seventh trading day, November 30, is the day Nasdaq ranks companies for that reshuffle",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F6",
+   "claim": "Stocktwits: FTSE GEIS fast entry effective 21 Dec. MSCI Large Cap at the 30 Nov close.",
+   "date": "2026-11-19",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-msci-large-cap-and-ftse-global-indexes-after-record-ipo/cNbio70R90w",
+   "quote": "effective December 21, FTSE Russell said on Thursday",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F7",
+   "claim": "Newsquawk headline (19 Nov): FTSE Russell confirms ANT as a GEIS fast entry.",
+   "date": "2026-11-19",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/ftse-russell-says-anthropic-ant-will-be-a-fast-entry-to-the-ftse-global-equity-index-series",
+   "quote": "FTSE Russell says Anthropic (ANT) will be a fast entry to the FTSE Global Equity Index Series",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
+  },
+  {
+   "id": "FTSE-F8",
+   "claim": "As of 29 Nov there is no Nasdaq-100 confirmation. ANT closed at $91.88 on 27 Nov.",
+   "date": "2026-11-29",
+   "source": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar",
+   "quote": "Anthropic climbs back above its $83 IPO price as MSCI, Russell and Nasdaq-100 additions and a first lockup step near",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_rechecked"
   }
  ],
  "open_threads": [
-  "NVDA Q3 10-Q / NT 10-Q around 4 Dec; Item 4.02 restatement risk",
-  "NVDA SEC/DOJ probe scope; 3 Dec Senate Banking hearing; chip-export bills",
-  "ANT NDX day-7 (30 Nov), 11 Dec reconstitution and 4.5%/48% capping, 21 Dec effective",
-  "FTSE Russell primary ANT fast-entry notice (effective-date conflict); 15 Dec lockup; index-demand estimate conflict",
-  "OpenAI S-1 / mega-IPO fast-entry pipeline",
-  "GICS 2027 final structure results",
-  "S&P 500 December quarterly rebalance (~4-5 Dec); TXSE notice unverified",
-  "MSCI November review at 30 Nov close; MSCI Indonesia consultation",
-  "FTSE GEIS December review revisions to 4 Dec",
-  "Vanguard 10 Dec EGM circular for VWRA",
-  "Invesco SPXS notices; HMRC reporting-fund status; US-Ireland treaty headline source"
+  "NVDA Q3 10-Q or NT 10-Q around 4 Dec; Item 4.02 risk",
+  "NVDA SEC/DOJ probe scope; 1-3 Dec congressional appearances; Senate NDAA chip amendment",
+  "ANT Nasdaq-100 day-7 result (30 Nov), 11 Dec announcement and 4.5%/48% capping outcome",
+  "ANT 15 Dec lockup (up to 303m shares)",
+  "GICS 2027 final results (overdue versus the 'by November' promise)",
+  "S&P 500 December quarterly rebalance",
+  "MSCI November review at the 30 Nov close; FTSE GEIS revisions to 4 Dec",
+  "Federal Register 2026-23999 primary text (fetch blocked)",
+  "Invesco SPXS notices; HMRC reporting-fund status"
  ],
  "verifier_changes": [
-  "No group carried a score of +/-2 and no severity was 2 or more, so no downgrade checks were triggered. No search for missing counter-facts was needed.",
-  "Spot-checked 4 cited URLs, all confirmed live, in window and quote-matching: NVDA 8-K (filed 23 Nov, Item 5.02 quote present), S&P DJI SharkNinja/AES release (effective 2 Dec), IRS NRA page ($60,000, updated 23-Nov-2026), Reuters/Investing.com chip-access analysis (25 Nov, Megaspeed quote present).",
-  "Pillar is unsaturated: confidence capped at low for tech_ai_semis, us_large_broad and global_equity (was medium). All scores were already 0, so the |1| cap had no effect.",
-  "Every group retains at least 2 valid in-window dated sources, so none was forced to 0 by the source rule.",
-  "XNAS.L TER severity lowered from 1 to 0: the issuer KID (16 Feb 2026) and the 30 Oct 2026 factsheet both say 0.20%, which resolves the conflict. The XNAS open thread is closed.",
-  "Export-control severity re-pointed to the T1 Federal Register entry (2026-23999, 25 Nov). The Reuters URL stays in the facts.",
-  "Fact IDs renamespaced (ANT, NVDA, SPDJI, FTSE, TAX, MSCI, XNAS) because explorer IDs collided. Facts dated 28-29 Nov or undated are flagged in_window=false, and NVDA-F12 (EDGAR) is dated by its 23 Nov entry.",
-  "Date fields left blank on 3 severities whose cited pages are undated (capping, VWRA, GICS)."
+  "No group carried a +/-2 score and no severity was 2 or higher, so no promotion checks applied. All 3 group scores stay at 0.",
+  "Confidence was lowered from medium to low on all 3 groups because the pillar is unsaturated.",
+  "Spot-checked 6 URLs. Confirmed: NVDA 8-K (Items 5.02/9.01, 22 Nov reinstatement), the S&P DJI SharkNinja/AES release (effective 2 Dec), the IRS $60k page (updated 23-Nov-2026), the LSEG 25 Nov Russell insight (ANT added after the 11 Dec close, effective 14 Dec) and the XNAS KIID (ongoing charges 0.20%, accurate as at 16.02.2026). The Federal Register Entity List rule was not confirmed because the fetch redirected to an unblock page; it is marked unconfirmed_fetch_blocked and is corroborated by Reuters, The Register and Al Jazeera.",
+  "Lowered the XNAS.L TER-conflict severity from 1 to 0. The issuer KIID and the 30 Oct factsheet both give 0.20%, and the 0.10% figure is HL's management-fee component, so this is not a conflict.",
+  "Lowered the VWRA.L severity from 1 to 0. The 10 Dec meeting is the AGM, not an EGM: routine business plus a UCITS VI LMT amendment, with no change to benchmark or fee.",
+  "Corrected the ANT FTSE Russell row. Russell US adds ANT after the 11 Dec close, effective 14 Dec. FTSE GEIS adds it after the 18 Dec close, effective 21 Dec. The URL was changed to the T1 LSEG source.",
+  "Gave duplicate fact IDs unique prefixes (ANT, NVDA, SPDJI, GEIS, TAX, VG, GICS, XNAS, FTSE). The lead's MSCI-F1 now maps to GEIS-F1."
  ]
 }

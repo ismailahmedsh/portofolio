@@ -1,56 +1,56 @@
 {
-  "pillar_id": "EVT09",
-  "week": "2026-W48",
-  "summary": "No confirmed conflict in the Dec 1-4 order window for VWRA.L. MAC03 is off (VIX/VIX3M 1.00 on Nov 27). The FOMC (Dec 8-9) and CPI (Dec 10) come after the order week. Open risks are the UAE National Day bank closures delaying the AED wire, the unconfirmed FTSE December review date and the open NVDA investigation. All group scores are 0 with low confidence; the pillar is unsaturated.",
-  "events": [
-    {
-      "target": "VWRA.L",
-      "severity": 1,
-      "issue": "AED funding wire at risk from the UAE National Day bank closure (Dec 2-3, unconfirmed). Send by Nov 30, or the order slips into the FOMC/CPI week.",
-      "url": "https://www.centralbank.ae/en/news-and-publications/news/",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "VWRA.L",
-      "severity": 1,
-      "issue": "MAC03 gate: VIX/VIX3M was 1.00 on Nov 27 (1.08 on Nov 25). Check the Dec 1 close against 1.05 before ordering.",
-      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "world",
-      "severity": 1,
-      "issue": "Best execution is Dec 2-3, between JOLTS (Dec 1) and payrolls (Dec 4). A one-week delay hits the FOMC (Dec 9) and CPI (Dec 10).",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "VWRA.L",
-      "severity": 1,
-      "issue": "The FTSE GEIS December review date is unconfirmed (usually around Dec 18). The MSCI SAIR on Nov 30 may lift auction volumes.",
-      "url": "https://www.msci.com/indexes/index-resources/index-review",
-      "date": "2026-11-29"
-    },
-    {
-      "target": "NVDA",
-      "severity": 1,
-      "issue": "CEO reinstated Nov 23. The independent investigation and government inquiries are still open, so gap risk remains.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "date": "2026-11-23"
-    },
-    {
-      "target": "VWRA.L",
-      "severity": 0,
-      "issue": "Issuer RNS shows only routine NAV filings for Nov 23-27. There is no fund event and no UK reporting-fund change.",
-      "url": "https://www.investegate.co.uk/company/VWRA",
-      "date": "2026-11-27"
-    },
-    {
-      "target": "sp500",
-      "severity": 0,
-      "issue": "The NYSE Thanksgiving closure (Nov 26) and early close (Nov 27) are past and do not affect the LSE window.",
-      "url": "https://www.nyse.com/markets/hours-calendars",
-      "date": "2026-11-27"
-    }
-  ]
+ "pillar_id": "EVT09",
+ "week": "2026-W48",
+ "summary": "Deposit-week calendar clean for the VWRA.L order on Dec 1-4: MAC03 off (VIX/VIX3M 1.00), FTSE GEIS effective Dec 21, FOMC/CPI the following week. Main watch items: AED funding over the UAE Dec 2-3 holiday and the Dec 1 MAC03 close. All group scores 0, low confidence (unsaturated).",
+ "events": [
+  {
+   "target": "VWRA.L",
+   "severity": 1,
+   "issue": "UAE private-sector Eid Al Etihad holiday Dec 2-3 (T3 press; CBUAE/UAEFTS notice unconfirmed) plus IBKR 1-4 business-day SWIFT crediting. Send the 2,500 AED by Nov 30; if not credited by Dec 4, order slips into FOMC/CPI week (log in REC05).",
+   "url": "https://www.thenationalnews.com/news/uae/2026/11/13/uae-confirms-national-day-holidays-for-private-sector-employees/",
+   "date": "2026-11-13"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 1,
+   "issue": "VIX/VIX3M 1.00 at Nov 27 close after 1.16 (Nov 20) and 1.08 (Nov 25). Check Dec 1 close against 1.05 before placing.",
+   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "Best LSE sessions Dec 2-3, between JOLTS (Dec 1) and payrolls (Dec 4). One-week delay lands on FOMC (Dec 9) and CPI (Dec 10).",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "date": "2026-11-29"
+  },
+  {
+   "target": "NVDA",
+   "severity": 1,
+   "issue": "CEO reinstated Nov 23; independent investigation and government inquiries still open; gap risk. Dividend record/ex-date Dec 2, negligible.",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "date": "2026-11-23"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Resolved: GEIS December quarterly changes effective Dec 21 (after close Dec 18); MSCI review at Nov 30 close. No Dec 1-4 conflict.",
+   "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506",
+   "date": "2026-11-13"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Vanguard Investor Choice notice and Dec 10 AGM (UCITS VI liquidity tools) have no dealing impact in Dec 1-4; HMRC reporting list unchanged since Nov 4.",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "date": "2026-11-06"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "NYSE closed Nov 26 and closed early Nov 27; past, no LSE order-window effect.",
+   "url": "https://www.nyse.com/markets/hours-calendars",
+   "date": "2026-11-27"
+  }
+ ]
 }

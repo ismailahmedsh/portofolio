@@ -1,24 +1,30 @@
-# NWS11 Other EM: 2026-W48 (Nov 21-27), verified
+# NWS11 Other emerging markets, 2026-W48 (Nov 21-27), verified
 
-Unsaturated after 2 rounds and 12 explorers. Every score is capped at |1| with low confidence.
+Status: not saturated after 2 rounds and 12 explorers. Every score is capped at |1| with low confidence.
 
-| Group | Score | Conf |
-|---|---|---|
-| em_broad | -1 | low |
-| latam | +1 | low |
-| em_asia_other | 0 | low (lowered from medium) |
-| mena_gulf | 0 | low |
+| Group | Score | Conf | Driver |
+|---|---|---|---|
+| em_broad | -1 | low | Broad dollar at a new high of 123.60 (H.10); EM HY OAS +70bp vs US HY +43bp |
+| latam | +1 | low | Brazil IPCA-15 0.22% below forecast and BRL rally to 5.54 (T1); Trabuco/fiscal driver is T3 only. Offset by the MXN carry unwind |
+| em_asia_other | 0 | low | BoK hike to 3.25% and GDP 3.9%/4.1%; TAIEX +9% vs AI volatility and USTR tariff warning |
+| mena_gulf | 0 | low | DFM +14% in November vs Gulf strikes and Hormuz attacks; all sources T3 |
 
-**em_broad -1.** The Fed H.10 broad dollar hit a new high of 123.60, and MXN, BRL and ZAR fell 2.4-3.0% in the week. EM HY OAS widened 70bp (3.82 to 4.52), against 43bp for US HY. Offsets: EEM outperformed on the Korea and Taiwan rebound, and there is no flow data.
+Severities: all 1 or below. Watch items are Hormuz, Ras Tanura/Bahrain, EM HY credit, MXN, the Korea tariff, Indonesia and Turkey MSCI, and Taiwan short-sale curbs.
 
-**latam +1.** Brazil's November IPCA-15 was 0.22% m/m (IBGE) and PTAX fell from 5.97 to 5.54 (BCB). Both are confirmed T1. The Trabuco appointment and the fiscal surplus come only from T3 sources. The Mexico carry unwind and USMCA risk partly offset.
+Verifier: there were no ±2 scores and no severities of 2+, so no downgrades were needed. em_asia_other confidence was lowered from medium to low. Of 7 URLs spot-checked:
+- 6 confirmed: BoK, H.10, FRED EM HY, IBGE, Bloomberg Línea, Gulf News.
+- 1 could not be fetched: Yonhap.
 
-**em_asia_other 0.** The BoK hiked to 3.25% and raised its growth forecasts, Korea put a stabilization fund on standby, and TAIEX rose about 9%. Against that: AI-chip volatility, -0.4tn won of foreign flows, and a US chip-tariff warning.
+Corrections:
+- The BoK GDP quote wording was corrected.
+- IPCA-15 12m 4.64% was not shown in the verifier's fetch.
+- The Gulf News page also reports Saudi Arabia intercepted 4 drones over Ras Tanura, which weakens the strike claim.
+- Fact IDs were re-prefixed.
 
-**mena_gulf 0.** All sources are T3. The Saudi budget is supportive. Escalation in Bahrain, Ras Tanura and Hormuz is unconfirmed.
-
-**Severities.** None is above 1. Eight items sit at 1, including Hormuz, Aramco/Bahrain, EM HY credit and MXN.
-
-**Verifier.** There were no ±2 scores or 2+ severities to test. All six spot-checked sources were confirmed. The DFM +14% article is dated Nov 28, after the window, so it was moved to background.
-
-**Open threads.** OPEC+ Nov 29, T2 confirmation of Trabuco, EM flows and EMBI, the Korea fund decision, the MSCI QIR.
+Open threads:
+- OPEC+ Nov 29 outcome
+- T2 confirmation of Trabuco
+- EPFR/IIF flows and EMBI
+- Korea stabilization fund on Nov 29-30
+- MSCI QIR for Indonesia and Turkey
+- AED peg and ADX/QE flows

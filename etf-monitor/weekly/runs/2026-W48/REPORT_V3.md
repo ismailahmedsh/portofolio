@@ -99,3 +99,49 @@ Same months for the fund and its underlying index. After-tax return deducts 30% 
 | MAC08 Financial conditions | NFCI -0.44 | off |
 | MAC09 Market drawdown, trend and breadth | world -7.3% from high (-7.3% from 52-week high); below 10-month average; 12-1 return +12.0%; equal-weight vs S&P 500 6m +9.0% | off |
 | MAC10 Regime count | 4 of 9 flags on (policy-uncertainty flag off) | ON |
+
+## News view N (display only; 50 neutral, 25-75)
+
+| Fund group | N |
+|---|---|
+| asia_dev_other | 37.5 |
+| latam | 62.5 |
+| mena_gulf | 43.8 |
+| em_broad | 47.9 |
+| global_equity | 50.0 |
+| us_large_broad | 50.0 |
+| tech_ai_semis | 50.0 |
+| govt_bonds | 50.0 |
+| developed_ex_us | 50.0 |
+| gold_precious | 50.0 |
+| credit_bonds | 50.0 |
+| utilities_realestate | 50.0 |
+| us_small_mid_value | 50.0 |
+| us_factor_dividend | 50.0 |
+| consumer | 50.0 |
+| financials | 50.0 |
+| industrials_defense_infra | 50.0 |
+| materials_mining_metals | 50.0 |
+| healthcare_biotech | 50.0 |
+| europe | 50.0 |
+| japan | 50.0 |
+| china | 50.0 |
+| em_asia_other | 50.0 |
+| india | 50.0 |
+| energy_oil | 50.0 |
+| commodities_broad | 50.0 |
+| clean_energy_thematic | 50.0 |
+| sp500_premium_income | 50.0 |
+| ndx100_premium_income | 50.0 |
+| global_premium_income | 50.0 |
+
+Your sleeves: world 50.0, sp500 50.0, ndx100 50.0. News moves no money until REC08 passes (104 weeks of log).
+
+## Structural events on lines
+
+- VWRA.L: EVT01 severity 0: Only NAV RNS in the window. The pending addendum covers the Investor Choice proxy-voting programme (from 1 Mar 2027), not an index or share-class change.; EVT02 severity 0: OCF 0.14% (cut from 0.19% eff. 28 Jul 2026), physical sampling, accumulating, LSE listing intact as at 27 Nov 2026 (verifier-confirmed). No notice in window.; EVT02 severity 1: Watch: Vanguard Funds plc AGM 10 Dec 2026, Resolution 3 conforms Articles to UCITS VI liquidity management tools. Circular (6 Nov) shows a standard 10% primary-market gate; no tool activation on VWRA announced. Re-check post-AGM prospectus for swing pricing/levies.; EVT04 severity 0: 10 Dec Vanguard Funds plc AGM: routine plus a UCITS VI LMT Articles amendment; OCF 0.14%, benchmark unchanged.; EVT05 severity 0: Only daily NAV RNS for 23-27 Nov.; EVT06 severity 0: Info. Irish bill passed the Dáil 25 Nov; exit tax cut applies to Irish residents only; non-resident declarations unchanged. RNS 23-27 Nov NAV-only (verifier-confirmed).; EVT07 severity 0: CBUAE routine operations; no capital controls; peg intact; EVT08 severity 0: Confirmed buyable (1 share held). OCF 0.14%. Fractional eligibility unverified. No in-window structural change.; EVT09 severity 1: UAE private-sector Eid Al Etihad holiday Dec 2-3 (T3 press; CBUAE/UAEFTS notice unconfirmed) plus IBKR 1-4 business-day SWIFT crediting. Send the 2,500 AED by Nov 30; if not credited by Dec 4, order slips into FOMC/CPI week (log in REC05).; EVT09 severity 1: VIX/VIX3M 1.00 at Nov 27 close after 1.16 (Nov 20) and 1.08 (Nov 25). Check Dec 1 close against 1.05 before placing.; EVT09 severity 0: Resolved: GEIS December quarterly changes effective Dec 21 (after close Dec 18); MSCI review at Nov 30 close. No Dec 1-4 conflict.; EVT09 severity 0: Vanguard Investor Choice notice and Dec 10 AGM (UCITS VI liquidity tools) have no dealing impact in Dec 1-4; HMRC reporting list unchanged since Nov 4.
+- FWRA.L: EVT01 severity 1: World fallback 1. In-window RNS unverified for a second round (Investegate redirect). The 9 Sep 2026 supplement keeps the FTSE All-World objective. The latest Invesco Markets II notices (15 Oct bond valuation point, 5 Nov dividend) do not touch FWRA.
+- CSPX.L: EVT01 severity 0: Not renamed. ISIN IE00B5BMR087 and ticker are unchanged.
+- SPXS.L: EVT01 severity 0: Only NAV RNS from 20 to 26 Nov (verifier-confirmed). No swap-counterparty, fee, merger or line-removal notice. Counterparty notices on etf.invesco.com are still unchecked.; EVT02 severity 1: Watch: OCF 0.05% + swap fee 0.07% = 0.12% all-in, 9 bp above SPY5 (0.03%), just under trigger; realised returns favour SPXS (gross-TR swap). No in-window notice; SPXS 2026 supplement not found.; EVT06 severity 0: Info. No change to the 15% Ireland-US treaty route or non-resident regime. Invesco Markets PLC RNS NAV-only; SPXS ticker RNS and Invesco notice pages not retrieved.; EVT07 severity 1: IBKR permission unconfirmed (resolves on LSEETF conid 79000331; VWRA already held)
+- XNAS.L: EVT01 severity 1: The 16/17 Nov Xtrackers (IE) Borsa Italiana delisting excludes the Nasdaq 100 fund and touches no LSE line (verifier PDF check: 0 matches for Nasdaq or IE00BMFKG444). The Investegate XNAQ feed is still empty and no XNAS notice is on the DWS page. Kept at 1 only for the feed gap.; EVT02 severity 0: TER 0.20%, physical. Cheapest twins UBS/Amundi Core at 0.13% (7 bp cheaper), trigger not met. DWS notice index shows no XNAS notice through 17 Nov; none found 21-27 Nov.; EVT04 severity 1: ANT Nasdaq-100 fast entry pending (~11 Dec announcement, ~21 Dec effective, ~1% weight) plus the December capping test.; EVT04 severity 0: TER confirmed at 0.20% by the issuer KIID and factsheet; no fee change.; EVT06 severity 0: Info. No Irish regime change. Xtrackers notice index shows nothing after 16/11 and nothing naming Nasdaq 100; 16 Nov Borsa delistings exclude XNAS.; EVT07 severity 1: IBKR permission unconfirmed (LSEETF conid 555673102)
+- ACWD.L: EVT01 severity 0: World fallback 2. No announcements. The issuer is SSGA SPDR ETFs Europe I plc, not Xtrackers, so the brief mapping needs correcting.
