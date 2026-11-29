@@ -1,0 +1,98 @@
+{
+  "pillar_id": "EVT01",
+  "week": "2026-W48",
+  "summary": "Quiet week for fund corporate actions on held and fallback lines: only NAV RNS for VWRA, SPXS, VUAA, HSPD; IUSA renamed 'iShares Core S&P 500 UCITS ETF B' (label only, ISIN unchanged); CSPX unchanged. NVIDIA reinstated Huang as CEO by 8-K (22 Nov), probes and 1-3 Dec testimony pending. XNAS and FWRA RNS feeds remain unverified (severity 1). No severity 2+.",
+  "events": [
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Only NAV RNS in window; pending addendum is the Investor Choice proxy-voting programme (from 1 Mar 2027), not an index or share-class change.",
+      "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "FWRA.L",
+      "severity": 1,
+      "issue": "World fallback 1: in-window RNS unverified for a second round (Investegate redirect); 9 Sep 2026 supplement still FTSE All-World.",
+      "url": "https://www.investegate.co.uk/company/FWRA",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "ACWD.L",
+      "severity": 0,
+      "issue": "World fallback 2: no announcements; issuer is SPDR (SSGA SPDR ETFs Europe I), not Xtrackers - brief mapping needs correcting.",
+      "url": "https://www.investegate.co.uk/company/ACWD",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "VT / ACWI",
+      "severity": 0,
+      "issue": "No relevant 497, N-14 or 8-K in window; MSCI ACWI review routine, implemented 30 Nov.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000857489&type=&dateb=&owner=include&count=40",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Only NAV RNS 20-26 Nov; no swap-counterparty, fee, merger or line-removal notice.",
+      "url": "https://www.investegate.co.uk/announcement/rns/invesco-markets-plc--spxp/net-asset-value-s-/9895601",
+      "date": "2026-11-26"
+    },
+    {
+      "target": "CSPX.L",
+      "severity": 0,
+      "issue": "Not renamed; ISIN IE00B5BMR087 and ticker unchanged.",
+      "url": "https://www.ishares.com/uk/individual/en/products/253743/ishares-sp-500-b-ucits-etf-acc-fund",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "IUSA.L",
+      "severity": 0,
+      "issue": "Renamed 'iShares Core S&P 500 UCITS ETF B' about 27 Nov, label only; ISIN IE0031442068 unchanged; manager pays costs.",
+      "url": "https://www.ishares.com/uk/individual/en/products/251900/ishares-sp-500-ucits-etf-inc-fund",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Held line: Investegate XNAQ RNS table empty for 2 weeks; Business Wire channel (17 Nov Borsa Italiana delisting release for other sub-funds) unverified; no DWS notice touching XNAS found.",
+      "url": "https://www.investegate.co.uk/company/XNAQ",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "CNDX.L / EQQU.L / QQQ / QQQM: no notices found; QQQ post-conversion registrant and QQQM Trust II not checked.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1067839&type=&dateb=&owner=include&count=40",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "Nasdaq-100 December reconstitution: no methodology change since 1 May 2026; Anthropic and GM adds, CoreWeave and Nebius deletes expected (T3 only); announcement about 11 Dec, effective 21 Dec.",
+      "url": "https://indexes.nasdaqomx.com/docs/Methodology_Change_Log_NDX.pdf",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "NVDA (sp500/ndx100 constituent)",
+      "severity": 1,
+      "issue": "Huang reinstated as CEO and director by 8-K (event 22 Nov); Kress back as CFO, Jones chair; board-committee probe open; SEC probe unconfirmed in filings; 10-Q due about 4 Dec; no Item 3.01/4.02; dividend and buyback unchanged.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "US-Ireland treaty (15% fund-level US dividend rate): no protocol signed or published; renegotiation thread unsourced.",
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/treaties",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Irish Finance (No. 2) Bill 2026: investor-level changes for Irish residents only; non-Irish holders unchanged.",
+      "url": "https://www.dilloneustace.com/f/220868/x/d21bbcaeb5/finance-no-2-bill-2026-key-tax-measures-for-the-financial-services-industry.pdf",
+      "date": "2026-10"
+    }
+  ]
+}

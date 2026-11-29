@@ -1,0 +1,56 @@
+{
+  "pillar_id": "EVT06",
+  "week": "2026-W48",
+  "summary": "No change in 21-27 Nov 2026 to the tax or legal regime for a UAE-resident holder. US: routine Federal Register items only, the US$60k 706-NA threshold is confirmed, and no bill touches NRA estate tax or withholding. Ireland: the exit tax cut in the Finance (No.2) Bill applies to residents only, and non-resident declarations are unchanged. UAE: no CARF/CRS decision yet. Canada: C-43 leaves s.94.1 and s.128.1 alone. Two severity-1 watches (NVDA US situs; UAE CARF). Pillar unsaturated; all scores 0 with low confidence.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "US estate situs (706-NA above US$60k) and 30% dividend withholding on a direct holding; unchanged, watch.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "UAE CARF/CRS 2.0 Cabinet Decision still unpublished as of 27 Nov with a 1 Jan 2027 target; reporting-only watch.",
+      "url": "https://mof.gov.ae/en/news/",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Irish exit tax cut to 35% (passed Dáil 25 Nov) applies to Irish residents only; non-resident declarations unchanged; NAV-only RNS.",
+      "url": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+      "date": "2026-11-25"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "No change to the 15% Ireland-US treaty route or the Irish non-resident regime; Invesco notices unverified.",
+      "url": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/dail/4/amendment/numberedList/eng/b98a26d-drnl.pdf",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "No Irish regime change; Revenue eBriefs 170-176/26 not fund-related; Xtrackers notices unverified.",
+      "url": "https://www.revenue.ie/en/tax-professionals/ebrief/index.aspx",
+      "date": "2026-11-26"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "No US NRA withholding or 871(k)/1446(f) rule in the Federal Register for 21-27 Nov.",
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Canada's Bill C-43 (first reading 26 Nov) does not amend s.94.1 or s.128.1.",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+      "date": "2026-11-26"
+    }
+  ]
+}

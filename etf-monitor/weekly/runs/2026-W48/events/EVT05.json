@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT05",
+  "week": "2026-W48",
+  "summary": "No issuer, custodian, depositary or counterparty incident found in 21-27 Nov 2026. IBKR filed no 8-K after 5 Nov (verified on EDGAR); VWRA and Invesco Markets plc feeds show only NAV RNS; CBI published nothing in window. Two severity-1 watch items: unexplained IBKR share fall (move unsourced) and unconfirmed IBKR account entity/protection scheme. Pillar unsaturated; all scores 0, low confidence.",
+  "events": [
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "sp500",
+      "severity": 1,
+      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "IBKR custodian watch: reported ~13% share fall 16-20 Nov, cause unknown, no 8-K through 29 Nov.",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "IBKR account entity and protection scheme unconfirmed (IBIE/ICS EUR 20k vs IBUK/FSCS).",
+      "url": "https://www.investorcompensation.ie/claimant/compensation-limits.225.html",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Only daily NAV RNS 23-27 Nov; no depositary/administrator change.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "ACWD.L",
+      "severity": 0,
+      "issue": "No announcements seen in window.",
+      "url": "https://www.investegate.co.uk/company/ACWD",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Invesco Markets plc feed only NAV RNS 20-26 Nov; swap counterparties and S&P France review unchecked.",
+      "url": "https://www.investegate.co.uk/company/SPXP",
+      "date": "2026-11-26"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "DWS rebrand to Deutsche AM (web only); no fund notice readable.",
+      "url": "https://group.deutsche-am.com/",
+      "date": "2026-11-29"
+    },
+    {
+      "target": "NVDA",
+      "severity": 0,
+      "issue": "No custody or issuer event found.",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-11-29"
+    }
+  ]
+}

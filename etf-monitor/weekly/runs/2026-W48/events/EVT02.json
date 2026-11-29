@@ -1,0 +1,133 @@
+{
+ "pillar_id": "EVT02",
+ "week": "2026-W48",
+ "summary": "No fee, structure or listing change on held lines (VWRA, SPXS, XNAS) in 21-27 Nov 2026. No substitute crosses the 10 bp trigger: UBS Nasdaq-100 confirmed 0.13% (7 bp below XNAS); SPXS 9 bp above SPY5 but better tracking. Watch the 10 Dec Vanguard AGM (UCITS VI liquidity tools; circular shows no new gates). Options-income seed 0.45% (QYLD/QYLU); IB1T 0.15% waiver extended to end-2027. Irish UCITS preference unchanged.",
+ "events": [
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "OCF 0.14% (cut from 0.19% effective 28 Jul 2026), physical sampling, accumulating, LSE listing intact as at 27 Nov 2026; no notice in window (verifier-confirmed).",
+   "url": "https://www.vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "Watch: Vanguard Funds plc AGM 10 Dec 2026, Special Resolution 3 (UCITS VI LMT). T1 circular shows an existing 10% redemption gate conformed, no swing pricing or anti-dilution levy in the M&A mark-up; operational LMT choice comes later in the prospectus.",
+   "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+   "date": "2026-11-06"
+  },
+  {
+   "target": "Xtrackers FTSE All-World 1C (IE000L6ZMMC4)",
+   "severity": 0,
+   "issue": "0.07% TER per justETF, 7 bp below VWRA, under the 10 bp trigger; DWS confirmation pending.",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000L6ZMMC4",
+   "date": "2026-10-29"
+  },
+  {
+   "target": "Invesco FTSE All-World (FWRA)",
+   "severity": 0,
+   "issue": "Issuer factsheet 0.15%, 1 bp above VWRA; not a cheaper substitute.",
+   "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVII015_A_USD/KA/2026-06-30",
+   "date": "2026-06-30"
+  },
+  {
+   "target": "SPXS.L",
+   "severity": 0,
+   "issue": "0.05% OCF + 0.07% swap fee = 0.12% all-in, 9 bp above SPY5; realised tracking difference -0.4% (2024, 2025) vs SPY5 -0.2%, so no substitute case. No in-window notice found; RNS check incomplete.",
+   "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVI011_A_USD/KA/2026-06-30",
+   "date": "2026-06-30"
+  },
+  {
+   "target": "SPY5",
+   "severity": 0,
+   "issue": "0.03% TER since 1 Nov 2023, current at 31 Oct 2026; distributing line.",
+   "url": "https://www.ssga.com/uk/en_gb/intermediary/etfs/state-street-spdr-sp-500-ucits-etf-dist-spy5-gy",
+   "date": "2026-10-31"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 0,
+   "issue": "0.20% TER, physical; cheapest twins 0.13% are 7 bp cheaper, trigger not met. DWS notice unverified at T1.",
+   "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE000XC52910",
+   "date": "2026-10-29"
+  },
+  {
+   "target": "UBS Nasdaq-100 UCITS ETF Acc (IE000SB4G4I4)",
+   "severity": 0,
+   "issue": "Resolved: KID (20 Apr 2026) and factsheet (31 Oct 2026) give 0.13%, not 0.10%; gap to XNAS 7 bp, substitute rule not triggered.",
+   "url": "https://api.fundinfo.com/document/544cf8f3a672b342e1772bdb64a99aaf_148219/MR_DE_en_IE000SB4G4I4_YES_2026-10-31.pdf?apiKey=53baf9a3-cd29-4548-8a18-1bb76473cc9d",
+   "date": "2026-10-31"
+  },
+  {
+   "target": "Amundi Core Nasdaq-100 Acc (IE000A2YGZU5)",
+   "severity": 0,
+   "issue": "0.13% unhedged Acc; 0.22% is hedged/swap classes. ~EUR 9m AUM: liquidity/closure risk as substitute.",
+   "url": "https://www.test.de/Fonds-im-Test-Fuenf-Punkte-fuer-die-Besten-4331006-detail/investmentfonds2015projekt!IE000A2YGZU5/",
+   "date": "2026-08-31"
+  },
+  {
+   "target": "ndx100",
+   "severity": 1,
+   "issue": "Invesco EQQQ and iShares CNDX still at 0.30%, 17 bp above cheapest twins; no UCITS response to US fee war.",
+   "url": "https://www.justetf.com/ch-en/etf-profile.html?isin=IE0032077012",
+   "date": "2026-10-27"
+  },
+  {
+   "target": "SPY",
+   "severity": 0,
+   "issue": "0.0945% cap under trustee waiver to 1 Feb 2027; US-domiciled, structurally excluded.",
+   "url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022316/d77353dex99a96.htm",
+   "date": "2026-01-23"
+  },
+  {
+   "target": "sp500",
+   "severity": 1,
+   "issue": "Watch, unchanged: US-domiciled lines for UAE non-treaty owner (30% WHT, US$60k NRA estate threshold, not indexed). No bill in window; Irish UCITS preference holds.",
+   "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+   "date": "2026-09-29"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Section 899 dormant while side-by-side progresses (Sweden passed 25 Nov; France Senate amendment I-2770 25 Nov, not final). Notice 2026-61 extends 871(m) relief; treaty 15% WHT unchallenged.",
+   "url": "https://oecdpillars.com/pillar-two-developments-tracker-2026/",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "QYLD.L",
+   "severity": 0,
+   "issue": "TER and ongoing charges 0.45% (issuer page 25 Nov 2026, verifier-confirmed); 20 Nov roll near the money, strategy unchanged. Seed 0.45%; allocation 0%.",
+   "url": "https://globalxetfs.eu/en/funds/QYLD",
+   "date": "2026-11-25"
+  },
+  {
+   "target": "QYLU.L",
+   "severity": 0,
+   "issue": "Same fund as QYLD (USD Acc class): 0.45%. Information only.",
+   "url": "https://globalxetfs.eu/en/funds/QYLD",
+   "date": "2026-11-25"
+  },
+  {
+   "target": "IB1T.L",
+   "severity": 0,
+   "issue": "0.15% waiver extended to 31 Dec 2027, 0.25% from 1 Jan 2028 (issuer page 27 Nov 2026, verifier-confirmed). Crypto excluded.",
+   "url": "https://www.ishares.com/uk/professionals/en/products/337088",
+   "date": "2026-11-27"
+  },
+  {
+   "target": "BTCW.L",
+   "severity": 0,
+   "issue": "0.15% waiver to 31 Dec 2026, steps to 0.25% from 1 Jan 2027 unless extended; notice unfetched (403). Crypto excluded.",
+   "url": "https://www.wisdomtree.com/gb/important-notices/2026/q1/wisdomtree-issuer-x-limited-announces-extension-of-waiver-in-management-fees",
+   "date": "2026-03-26"
+  },
+  {
+   "target": "IBKR (commissions, FX, KID access)",
+   "severity": 0,
+   "issue": "No in-window change found; IBKR pages returned 403, unverified.",
+   "url": "https://www.interactivebrokers.com/support/faq/content/1136192471",
+   "date": ""
+  }
+ ]
+}

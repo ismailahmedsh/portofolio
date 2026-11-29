@@ -1,0 +1,56 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W48",
+  "summary": "Broker, venue and funding channel unchanged in 21-27 Nov 2026. US Thanksgiving closure and half-day were scheduled; the claimed Nasdaq circuit breaker on 23 Nov is refuted by the T1 halt feed. No issuer, index, IBKR pricing, peg or US tax change. Four watch items: US-ETF PRIIPs/KID access, W-8BEN expiry 31 Dec, NVDA governance, UAE wire cost. All group scores 0 at low confidence (unsaturated).",
+  "events": [
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "No in-window change to VWRA.L or fallbacks; VWRA confirmed held/buyable on LSEETF.",
+      "url": "https://www.ch.vanguard/en/private-investor/insights/we-are-lowering-fees-on-one-of-our-most-popular-etfs",
+      "date": "2026-08-02"
+    },
+    {
+      "target": "sp500",
+      "severity": 1,
+      "issue": "Watch: US-domiciled VOO/IVV access under PRIIPs/KID unconfirmed (T3 only); gate for US substitutes.",
+      "url": "https://financialexpertclass.com/?p=7802",
+      "date": "2026-07-01"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "Watch: Nasdaq MWCB claim for 23 Nov refuted by the T1 halt feed; CME E-mini options pause 25 Nov unverified.",
+      "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts&haltdate=11232026",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US markets closed 26 Nov, early close 1 p.m. ET 27 Nov (scheduled); wider LSE spreads on US-underlying lines.",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "date": "2026-11-26"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Watch: CEO exit, interim CEO, reported SEC civil disclosure probe (pre-window).",
+      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054",
+      "date": "2026-11-17"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Watch: W-8BEN forms signed in 2023 expire 31 Dec 2026; recertify to keep treaty-free 30% WHT handling correct.",
+      "url": "https://www.interactivebrokers.com/campus/trading-lessons/form-w-8ben/",
+      "date": ""
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Watch: ENBD Dh26.25 wire fee is ~1.05% of each AED 2,500 funding transfer; no in-window change.",
+      "url": "https://gulfnews.com/business/banking/emirates-nbd-to-charge-dh2625-for-directremit-money-transfers-from-september-2025-1.500179269",
+      "date": "2025-09-01"
+    }
+  ]
+}
