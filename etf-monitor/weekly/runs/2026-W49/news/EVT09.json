@@ -1,0 +1,579 @@
+{
+  "pillar_id": "EVT09",
+  "week": "2026-W49",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "global_equity",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Execution score for the VWRA.L December order. Verified Cboe closes give VIX/VIX3M of 0.918 (Dec 1), 0.899 (Dec 2), 0.909 (Dec 3), 0.961 (Dec 4): all below the 1.05 trigger and the engine's 1.00 flag (lead's Dec 1-2 VIX quotes were wrong but the conclusion holds). VWRA RNS in window were NAV-only. FOMC Dec 9 / CPI Dec 10 / ECB-BoE Dec 17 / BoJ Dec 18 fall after the order window. Residual risk is AED funding timing. Verifier: confidence capped low (pillar unsaturated).",
+      "falsifier": "AED deposit not credited at IBKR by Dec 4 so the order slips into Dec 7-11 (FOMC Dec 9, CPI Dec 10) -> -1; or an LSE/IBKR outage or Vanguard notice dated Dec 1-4; or VIX/VIX3M above 1.05 on a delayed order day.",
+      "fact_ids": [
+        "EVT09:W49:R1:MAC:F1",
+        "EVT09:W49:R1:MAC:F2",
+        "EVT09:W49:R1:MAC:F3",
+        "EVT09:W49:R1:MAC:F4",
+        "EVT09:W49:R1:MAC:F5",
+        "EVT09:W49:R1:MAC:F6",
+        "EVT09:W49:R1:MAC:F7",
+        "EVT09:W49:R1:CAL:F5",
+        "EVT09:W49:R1:CAL:F7",
+        "EVT09:W49:R1:CAL:F8",
+        "EVT09:W49:R1:CAL:F9",
+        "EVT09:W49:R1:ISS:F1"
+      ],
+      "n_sources": 6
+    },
+    {
+      "group": "us_large_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No S&P 500 order due this month, so no order-window conflict. Verified BLS: payrolls -6k with -78k revisions, making the Dec 9 FOMC (SEP) and Dec 10 CPI two-sided risks for later orders. IRS Notice 2026-61 (verified) removes the end-2026 871(m) cliff for synthetic S&P UCITS lines; no in-window withholding or estate-tax change. Verifier: confidence capped low (pillar unsaturated).",
+      "falsifier": "December order switches to SPXS.L or CSPX.L, an S&P 500 UCITS line shows a confirmed outage or premium/discount dislocation in its order window, or S&P DJI announces an off-cycle rebalance inside the window.",
+      "fact_ids": [
+        "EVT09:W49:R1:CAL:F1",
+        "EVT09:W49:R1:CAL:F3",
+        "EVT09:W49:R1:CAL:F5",
+        "EVT09:W49:R1:CAL:F6",
+        "EVT09:W49:R1:TAX:F1",
+        "EVT09:W49:R1:TAX:F4"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "tech_ai_semis",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No Nasdaq-100 order due, so no execution conflict; EVT09 scores are execution-only (-1..0). NVDA adverse news (verified NT 10-Q, ICFR non-reliance, export-control review) is carried as a line severity, not a group score. CNDX RNS routine. NDX reconstitution (~Dec 11/21) outside window, unverified. Verifier: confidence capped low (pillar unsaturated).",
+      "falsifier": "Order moves to XNAS.L in December, Nasdaq announces a special NDX rebalance inside the window, or a T2-confirmed SEC/DOJ/BIS action against NVDA reprices the tech sleeve in an order window.",
+      "fact_ids": [
+        "EVT09:W49:R1:NVDA:F1",
+        "EVT09:W49:R1:NVDA:F2",
+        "EVT09:W49:R1:NVDA:F3",
+        "EVT09:W49:R1:NVDA:F4",
+        "EVT09:W49:R1:ISS:F2",
+        "EVT09:W49:R1:TAX:F3"
+      ],
+      "n_sources": 4
+    }
+  ],
+  "severities": [
+    {
+      "target": "NVDA",
+      "severity": 2,
+      "issue": "Verified T1: NVIDIA Form 12b-25 (NT 10-Q) dated 2026-12-04: 10-Q for quarter ended Oct 25 is late due to the Board investigation (CEO relationship with a former Megaspeed executive) and newly identified material weaknesses; on Dec 3 FY2026 ICFR conclusion and PwC ICFR report 'should no longer be relied upon'; 'the investigation is reviewing whether there have been violations of export control rules.' No SEC/DOJ action named; no misstatement of prior financials. Blocks new NVDA buying under the severity-2 rule; not a sell instruction.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "NVDA dividend checklist",
+      "severity": 0,
+      "issue": "$0.25/share, record Dec 2 (ex-date inferred same day under T+1), payable Dec 23; 30% US withholding.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "date": "2026-11-17"
+    },
+    {
+      "target": "Engine MAC03 (v3/engine_v3.py line 174)",
+      "severity": 1,
+      "issue": "VIX and VIX3M not date-aligned before the ratio (Cboe has a Nov 26 VIX row, no VIX3M). W49 reading 0.99 reflects Nov 27 (23.76/23.82), stale vs Dec 1-4 (0.90-0.96). Code flags at >1.00, plan trigger is 1.05.",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Only routine NAV RNS 30 Nov-4 Dec (verified). VIX term structure did not block the December order.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "CNDX.L",
+      "severity": 0,
+      "issue": "Only routine NAV RNS 30 Nov-4 Dec.",
+      "url": "https://www.investegate.co.uk/company/CNDX",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "SPXS.L / EQQU.L / XNAS.L / CSPX.L / FWRA.L; LSE/IBKR venues",
+      "severity": 0,
+      "issue": "Unchecked (generic RNS feed, LSE page did not render, IBKR status 403). No adverse evidence found.",
+      "url": "https://www.investegate.co.uk/company/SPXS",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "Synthetic UCITS US equity lines (871(m))",
+      "severity": 0,
+      "issue": "Withdrawn: IRS Notice 2026-61 (verified) extends delta-one and QDD good-faith relief through 2028.",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "date": "2026-09-21"
+    },
+    {
+      "target": "US-listed lines held by non-treaty nonresident (NVDA, any US ETF)",
+      "severity": 1,
+      "issue": "Watch, unchanged: 30% dividend withholding and US situs estate tax above US$60k; no in-window IRS change.",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-39.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "US macro calendar (FOMC Dec 8-9 with SEP; CPI Dec 10)",
+      "severity": 1,
+      "issue": "Watch: if the VWRA.L order slipped past Dec 4 it lands in the FOMC/CPI week. Hike-pricing reports and a 'Fed chair testimony selloff' are unverified (no testimony on the Fed's official list).",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "date": "2026-12-09"
+    }
+  ],
+  "facts": [
+    {
+      "id": "EVT09:W49:R1:MAC:F1",
+      "claim": "Cboe VIX closed 19.08 on Dec 1 2026 (verifier correction: lead quoted 19.26; the CSV row reads 19.08).",
+      "date": "2026-12-01",
+      "source": "Cboe VIX history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/01/2026,21.370000,21.410000,19.080000,19.080000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "corrected"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F2",
+      "claim": "Cboe VIX3M closed 20.78 on Dec 1 2026; with VIX 19.08 the ratio is 0.918 (lead said 0.927), well under 1.05.",
+      "date": "2026-12-01",
+      "source": "Cboe VIX3M history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "quote": "12/01/2026,21.840000,21.880000,20.690000,20.780000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F3",
+      "claim": "VIX closed 18.21 on Dec 2 (verifier correction: lead quoted 18.38); VIX3M 20.25, ratio 0.899.",
+      "date": "2026-12-02",
+      "source": "Cboe VIX history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/02/2026,19.860000,19.930000,18.190000,18.210000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "corrected"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F4",
+      "claim": "VIX3M closed 20.25 on Dec 2 and 20.31 on Dec 3.",
+      "date": "2026-12-03",
+      "source": "Cboe VIX3M history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "quote": "12/03/2026,21.110000,21.240000,20.160000,20.310000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F5",
+      "claim": "VIX closed 18.46 on Dec 3; ratio to VIX3M 20.31 = 0.909.",
+      "date": "2026-12-03",
+      "source": "Cboe VIX history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/03/2026,18.610000,21.870000,18.060000,18.460000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F6",
+      "claim": "VIX3M closed 22.54 on Dec 4; with VIX 21.67 the ratio is 0.961, under 1.05 and under the engine's 1.00 flag.",
+      "date": "2026-12-04",
+      "source": "Cboe VIX3M history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "quote": "12/04/2026,21.300000,22.690000,20.900000,22.540000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F7",
+      "claim": "VIX closed 21.67 on Dec 4.",
+      "date": "2026-12-04",
+      "source": "Cboe VIX history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/04/2026,21.490000,22.420000,18.980000,21.670000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F8",
+      "claim": "Background: VIX has a Nov 26 row, VIX3M does not (11/25 to 11/27). Engine line 174 takes .dropna().iloc[-1] per series, so dates can mismatch. The W49 reading (VIX 23.9, ratio 0.99) matches Nov 27 closes (VIX 23.76, VIX3M 23.82; ratio 0.997), stale versus Dec 1-4.",
+      "date": "2026-11-26",
+      "source": "Cboe VIX/VIX3M history CSVs",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "11/26/2026,27.180000,27.540000,26.570000,26.800000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:MAC:F9",
+      "claim": "Background: VIX closed 35.89 on Nov 20 (intraday 40.03).",
+      "date": "2026-11-20",
+      "source": "Cboe VIX history CSV",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "11/20/2026,28.630000,40.030000,26.940000,35.890000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F1",
+      "claim": "BLS November Employment Situation (released Dec 4): payrolls essentially unchanged at -6,000.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "Total nonfarm payroll employment was essentially unchanged in November (-6,000)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F2",
+      "claim": "Unemployment rate 4.0%, 6.9 million unemployed.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F3",
+      "claim": "Sep+Oct payrolls revised down a combined 78,000.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "With these revisions, employment in September and October combined is 78,000 lower than previously reported.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F4",
+      "claim": "Average hourly earnings +3.0% y/y.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "Over the past 12 months, average hourly earnings have increased by 3.0 percent.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F5",
+      "claim": "FOMC meets Dec 8-9, 2026, with a Summary of Economic Projections.",
+      "date": "2026-12-07",
+      "source": "Federal Reserve Board, FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "quote": "* Meeting associated with a Summary of Economic Projections.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F6",
+      "claim": "November CPI release Dec 10, 2026 08:30 ET.",
+      "date": "2026-12-07",
+      "source": "BLS CPI release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "quote": "| November 2026 | Dec. 10, 2026 | 08:30 AM |",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F7",
+      "claim": "ECB monetary policy meeting Dec 16-17, press conference Dec 17.",
+      "date": "2026-12-07",
+      "source": "ECB calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "quote": "17/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F8",
+      "claim": "BoE MPC decision Thursday 17 December.",
+      "date": "2026-12-07",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "quote": "Thursday 17 December",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:CAL:F9",
+      "claim": "BoJ MPM Dec 17-18, 2026.",
+      "date": "2026-12-07",
+      "source": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "quote": "Dec. 17 (Thurs.), 18 (Fri.)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:ISS:F1",
+      "claim": "VWRA issued only routine 'Net Asset Value(s)' RNS on 30 Nov and 1-4 Dec (and 7 Dec); no structural notice.",
+      "date": "2026-12-04",
+      "source": "Investegate VWRA page",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "quote": "04 Dec 2026 07:01 AM RNS Net Asset Value(s)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:ISS:F2",
+      "claim": "CNDX issued only routine NAV RNS on 30 Nov and 1-4 Dec.",
+      "date": "2026-12-04",
+      "source": "Investegate CNDX page",
+      "url": "https://www.investegate.co.uk/company/CNDX",
+      "quote": "04 Dec 2026 07:10 AM Net Asset Value(s)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F1",
+      "claim": "NVIDIA filed Form 12b-25 (NT 10-Q) for the quarter ended Oct 25, 2026, citing the Board investigation and material weaknesses; intends to file within the extension.",
+      "date": "2026-12-04",
+      "source": "NVIDIA NT 10-Q, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "NVIDIA will need additional time to complete the preparation of its Form 10-Q for the fiscal quarter ended October 25, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F2",
+      "claim": "On Dec 3 NVIDIA determined FY2026 ICFR conclusion, PwC's ICFR report and prior disclosure-controls conclusions should no longer be relied upon; says no misstatement of previously issued financials.",
+      "date": "2026-12-04",
+      "source": "NVIDIA NT 10-Q, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "should no longer be relied upon",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F3",
+      "claim": "The Board investigation (opened Nov 8) covers the CEO's relationship with a former Megaspeed International executive and reviews possible export-control violations; the filing lists potential fines or penalties for export noncompliance as a risk, names no SEC/DOJ action.",
+      "date": "2026-12-04",
+      "source": "NVIDIA NT 10-Q, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "In addition, the investigation is reviewing whether there have been violations of export control rules.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F4",
+      "claim": "NVIDIA is re-evaluating disclosures following US Congressional hearings and re-evaluating certain Taiwan shipments of controlled products.",
+      "date": "2026-12-04",
+      "source": "NVIDIA NT 10-Q, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F5",
+      "claim": "Nov 23: Board reinstated Jensen Huang as CEO; investigation continues.",
+      "date": "2026-11-23",
+      "source": "NVIDIA 8-K exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "quote": "effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F6",
+      "claim": "Dividend $0.25/share payable Dec 23 to holders of record Dec 2 (ex-date = record date under T+1 is an inference).",
+      "date": "2026-11-17",
+      "source": "NVIDIA Q3 FY27 results",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "quote": "NVIDIA will pay its next quarterly cash dividend of $0.25 per share on December 23, 2026,",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R1:NVDA:F8",
+      "claim": "EDGAR: Form 3 filed Dec 2, Form 4 and NT 10-Q filed Dec 4; no 10-Q yet. Verifier: a Form 144 (proposed insider sale) was filed Dec 7, outside the window.",
+      "date": "2026-12-04",
+      "source": "SEC EDGAR submissions CIK 1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "quote": "NT 10-Q",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:TAX:F1",
+      "claim": "IRS Notice 2026-61 extends Notice 2024-44 871(m) transition relief two years (delta-one good-faith through 2028; QDD relief through 2028).",
+      "date": "2026-09-21",
+      "source": "IRS Notice 2026-61",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "quote": "Specifically, this Notice extends the transition relief provided in Notice 2024-44, 2024-25 I.R.B. 1737, for two years",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:TAX:F3",
+      "claim": "Notice 2026-61 extends QDD good-faith relief through 2028.",
+      "date": "2026-09-21",
+      "source": "IRS Notice 2026-61",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "quote": "this Notice extends through 2028 the period during which the IRS will take into account the extent to which the QDD made a good faith effort to comply",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "EVT09:W49:R1:TAX:F4",
+      "claim": "Only new IRS drop in window: Rev. Proc. 2026-39 (Dec 2) on scholarship-granting organizations; nothing on 871(m), withholding or estate tax.",
+      "date": "2026-12-02",
+      "source": "IRS Rev. Proc. 2026-39",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-39.pdf",
+      "quote": "This revenue procedure provides guidance to scholarship granting organizations (SGOs)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:UAE:F1",
+      "claim": "UAE National Day holiday is 2-3 December (Wed-Thu in 2026); Fri 4 Dec is a working day.",
+      "date": "2026-10-29",
+      "source": "u.ae official portal",
+      "url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+      "quote": "National Day - 2 and 3 December (2 days).",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:NVDA:F7",
+      "claim": "Form 3 (Dec 2) is Jen-Hsun Huang; Form 4 (Dec 4) is director Tench Coxe gift of 500,000 shares (code G), not an open-market sale.",
+      "date": "2026-12-04",
+      "source": "SEC EDGAR Form 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/0001197647-26-000015.txt",
+      "quote": "Gift without consideration.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:FED:F3",
+      "claim": "Fed press releases Nov 20-Dec 7 show only regulatory items; no monetary policy release.",
+      "date": "2026-12-04",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+      "quote": "FFIEC finalizes changes to the financial institutions rating system",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:FED:F4",
+      "claim": "No Chair testimony on Dec 2-3 appears on the Fed speeches/testimony list; 'testimony selloff' premise unconfirmed.",
+      "date": "2026-11-25",
+      "source": "Federal Reserve speeches list",
+      "url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
+      "quote": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:TAX:F2",
+      "claim": "IRS Ireland treaty page (updated Dec 4) shows no new protocol; 15% treaty dividend rate for Irish UCITS unchanged.",
+      "date": "2026-12-04",
+      "source": "IRS Ireland treaty documents",
+      "url": "https://www.irs.gov/businesses/international-businesses/ireland-tax-treaty-documents",
+      "quote": "Page Last Reviewed or Updated: 04-Dec-2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "EVT09:W49:R2:TAX:F1",
+      "claim": "IRS page (updated Nov 23) still sets the nonresident Form 706-NA threshold at US$60,000 of US-situated assets.",
+      "date": "2026-11-23",
+      "source": "IRS nonresident estate tax page",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "quote": "if the fair market value at death of the decedent's U.S.-situated assets exceeds $60,000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    }
+  ],
+  "open_threads": [
+    "AED funding and VWRA.L fill status Dec 1-4 (UAE National Day 2-3 Dec; fill needs owner's IBKR records). Slip into Dec 7-11 = FOMC/CPI conflict, possible -1 global_equity.",
+    "NVDA: 10-Q due within the 12b-25 extension (~Dec 9); T2 coverage; any SEC/DOJ/BIS step; identity and size of the Form 144 filed Dec 7.",
+    "Fed testimony selloff (~Dec 2-3) and Dec 9 hike pricing unverified; no testimony on the Fed's official list.",
+    "Venue and issuer checks for SPXS.L, EQQU.L, XNAS.L, CSPX.L, FWRA.L, LSE/IBKR outages and UCITS premium/discount unverified.",
+    "Index calendar (NDX reconstitution ~Dec 11/21, S&P rebalance, Dec 18 quad witching, FTSE GEIS Dec 21) unverified; low priority.",
+    "Engine fix (not news): align ^VIX and ^VIX3M by date in v3/engine_v3.py line 174 and set flag to the plan's 1.05.",
+    "871(m): watch Federal Register for the applicability-date amendment; next review late 2028."
+  ],
+  "verifier_changes": [
+    "Fetched and confirmed the only severity-2 source (NVDA NT 10-Q, sec.gov, dated 2026-12-04): all three quoted strings present ('should no longer be relied upon', export-control sentence, 'NVIDIA will need additional time...'). NVDA severity 2 survives; counter-fact search (EDGAR submissions) found no 10-Q yet and no enforcement step; a Form 144 filed Dec 7 (outside window) added as open thread.",
+    "No +/-2 group scores existed; no score changes. All three group scores remain 0.",
+    "Confidence lowered high->low (global_equity) and medium->low (us_large_broad, tech_ai_semis) under the unsaturated cap.",
+    "Corrected Cboe VIX quotes: Dec 1 close is 19.08 (lead 19.26) and Dec 2 close 18.21 (lead 18.38); ratios now 0.918 and 0.899. Nov 27 VIX close 23.76 (lead 23.81). Conclusion (below 1.05 and 1.00) unchanged.",
+    "Spot-checked and confirmed: BLS Employment Situation (Dec 4; -6,000, -78,000 revisions, 3.0% AHE), Investegate VWRA (NAV-only RNS 30 Nov-7 Dec), IRS Notice 2026-61 (two-year extension, through 2028), Cboe VIX3M rows Dec 1-4.",
+    "De-duplicated fact IDs (explorer-local F1..F10 collided) into EVT09:W49:R{round}:{topic}:F{n}; facts not re-fetched are marked not_rechecked."
+  ]
+}

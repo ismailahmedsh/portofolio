@@ -1,0 +1,477 @@
+{
+  "pillar_id": "NWS16",
+  "week": "2026-W49",
+  "window": "2026-11-28/2026-12-04",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "sp500_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "JEPI Dec payout $0.40906 (+18%) exceeds the $0.40 falsifier but rests on T3 aggregators only; no issuer release. Post-roll VIX collapse from 35.89 to 18.2-21.9 (Cboe T1, verified) implies capped upside, offset by still-above-average premium for the 18 Dec roll. AU complex filings routine (ASX T1, verified).",
+      "falsifier": "+1 if issuer confirms Dec payout plus T2 report while S&P stalls with VIX >~25 into 18 Dec roll; -1 if JEPI clearly lags SPX on TR over 20 Nov-4 Dec and VIX <18 into year-end rally, or 6 Dec ASX notice shows a sharp cut/overlay-linked revision.",
+      "fact_ids": [
+        "NWS16-W49-R1-T1-F1",
+        "NWS16-W49-R1-T1-F4",
+        "NWS16-W49-R1-T1-F5",
+        "NWS16-W49-R1-T1-F7",
+        "NWS16-W49-R1-T1-F9",
+        "NWS16-W49-R1-T3-F5",
+        "NWS16-W49-R1-T3-F6"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "ndx100_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "JEPQ Dec payout $0.64041 (+18.8%) exceeds the $0.60 falsifier on two T3 aggregators only (StockAnalysis returned 403 to verifier). VXN fell from 45.25 to 26-30 in window (Cboe T1, verified): premium elevated but ~1/3 lower for the 18 Dec roll. QYLD Nov payout $0.1587 and 19a-1 ROC share unverified. NVDA NT 10-Q (SEC T1, verified) adds two-sided NDX volatility. Net 0.",
+      "falsifier": "+1 if issuer confirms JEPQ Dec payout with T2 report while VXN >~30 and NDX flat; -1 if QYLD Nov 19a-1 shows sharply higher ROC, JEPQ/QYLD materially lag NDX on TR over 20 Nov-4 Dec, or NDX breaks out above strikes.",
+      "fact_ids": [
+        "NWS16-W49-R1-T1-F2",
+        "NWS16-W49-R1-T1-F3",
+        "NWS16-W49-R1-T1-F6",
+        "NWS16-W49-R1-T1-F8",
+        "NWS16-W49-R1-T2-F1",
+        "NWS16-W49-R1-T3-F7",
+        "NWS16-W49-R1-T5-F1"
+      ],
+      "n_sources": 5
+    },
+    {
+      "group": "global_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Explicit null check: JPM product-data feed (T1, verified 4 Dec) shows NAV 27.1322, OCF 0.35%, no liquidation/merger flag, last distribution USD 0.1721; LSE close 27.165 ~0.12% above NAV (T3). No in-window material development.",
+      "falsifier": "December JEPG declaration well below ~USD 0.15 or clearly above 0.1721 with T2 report; ICAV notice on fee/merger/overlay; NAV-price gap >1%.",
+      "fact_ids": [
+        "NWS16-W49-R1-T3-F1",
+        "NWS16-W49-R1-T3-F2",
+        "NWS16-W49-R1-T3-F3",
+        "NWS16-W49-R1-T3-F4"
+      ],
+      "n_sources": 2
+    }
+  ],
+  "severities": [
+    {
+      "target": "JEGA/JEPI/JPEQ (JPMorgan AU complex ETFs, ASX)",
+      "severity": 1,
+      "issue": "Watch. Price-sensitive Distribution Notice lodged 6 Dec 2026 (post-window), unread behind ASX terms gate; 16 Nov revision cause unexplained. Listing verified.",
+      "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/JEGA/announcements",
+      "date": "2026-12-06"
+    },
+    {
+      "target": "QYLD (Global X Nasdaq 100 Covered Call ETF)",
+      "severity": 1,
+      "issue": "Watch. Nov 19a-1 ROC split unverified (issuer HTTP 429); Nov payout $0.1587 down ~13% from Oct (T3).",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "JEPI/JEPQ December 2026 distributions",
+      "severity": 0,
+      "issue": "Info. Amounts on T3 aggregators only; issuer confirmation pending; no structural change.",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/resources/news-and-announcements/",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "JEPG.L / JEGA.L (JPMorgan ETFs (Ireland) ICAV)",
+      "severity": 0,
+      "issue": "No fee, merger, liquidation or overlay notice as of 4 Dec; OCF 0.35%; price ~0.12% above NAV.",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=IE0003UVYC20&country=gb&role=adv&language=en&userLoggedIn=false&version=7.10.0_1",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "QYLD LN (Global X UCITS Dist)",
+      "severity": 0,
+      "issue": "Info. Nov UCITS amount unconfirmed (calendar 404); no structural change seen.",
+      "url": "https://globalxetfs.eu/funds/qyld/",
+      "date": "2026-12-07"
+    }
+  ],
+  "facts": [
+    {
+      "id": "NWS16-W49-R1-T1-F1",
+      "claim": "JEPI Dec 2026 distribution $0.40906 (ex/record 1 Dec, paid 3 Dec), up from $0.34683 in Nov; above $0.40 falsifier.",
+      "date": "2026-12-01",
+      "source": "StockAnalysis.com JEPI dividend history",
+      "url": "https://stockanalysis.com/etf/jepi/dividend/",
+      "quote": "Dec 1, 2026 | $0.40906 | Dec 1, 2026 | Dec 3, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F2",
+      "claim": "JEPQ Dec 2026 distribution $0.64041 (ex 1 Dec, paid 3 Dec), up from $0.53922; above $0.60 falsifier.",
+      "date": "2026-12-01",
+      "source": "StockAnalysis.com JEPQ dividend history",
+      "url": "https://stockanalysis.com/etf/jepq/dividend/",
+      "quote": "Dec 1, 2026 | $0.64041 | Dec 1, 2026 | Dec 3, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unconfirmed_403"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F3",
+      "claim": "Digrin confirms JEPQ Dec 2026 payment 0.6404 USD (+18.77% m/m).",
+      "date": "2026-12-01",
+      "source": "Digrin JEPQ page",
+      "url": "https://www.digrin.com/stocks/detail/JEPQ/",
+      "quote": "2026-12-01 | 2026-12-03 | 0.6404 USD (18.77%)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F4",
+      "claim": "Digrin confirms JEPI Dec 2026 payment 0.4091 USD (+17.96% m/m).",
+      "date": "2026-12-01",
+      "source": "Digrin JEPI page",
+      "url": "https://www.digrin.com/stocks/detail/JEPI/",
+      "quote": "Last dividend for JPMorgan Equity Premium Income ETF (JEPI) as of Dec. 7, 2026 is 0.41 USD",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F5",
+      "claim": "Background: VIX closed 35.89 (intraday high 40.03) at the 20 Nov 2026 roll.",
+      "date": "2026-11-20",
+      "source": "Cboe VIX daily history (CSV)",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "11/20/2026,28.630000,40.030000,26.940000,35.890000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F6",
+      "claim": "Background: VXN closed 45.25 (high 48.74) on the 20 Nov roll day.",
+      "date": "2026-11-20",
+      "source": "Cboe VXN daily history (CSV)",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+      "quote": "11/20/2026,38.310000,48.740000,35.580000,45.250000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F7",
+      "claim": "In window VIX closed 21.85 (30 Nov), low 18.21 (2 Dec), 21.67 (4 Dec).",
+      "date": "2026-12-04",
+      "source": "Cboe VIX daily history (CSV)",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/04/2026,21.490000,22.420000,18.980000,21.670000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F8",
+      "claim": "In window VXN closed 30.36 (30 Nov), 26.20 (2 Dec), 30.33 (4 Dec).",
+      "date": "2026-12-04",
+      "source": "Cboe VXN daily history (CSV)",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+      "quote": "12/04/2026,29.180000,31.410000,28.000000,30.330000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F9",
+      "claim": "JPM AM news page shows no December 2026 ETF distribution release.",
+      "date": "2026-12-07",
+      "source": "J.P. Morgan AM News & Fund Announcements",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/resources/news-and-announcements/",
+      "quote": "2026 ETFs Estimated Capital Gain Distributions",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T1-F10",
+      "claim": "VIX spot 23.64 as of 7 Dec 2026 (post-window).",
+      "date": "2026-12-07",
+      "source": "Cboe VIX product page",
+      "url": "https://www.cboe.com/tradable_products/vix/",
+      "quote": "(as of December 7, 2026)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T2-F1",
+      "claim": "QYLD Nov 2026 distribution $0.1587 (ex 23 Nov, paid 27 Nov), down ~13% from $0.1826 in Oct.",
+      "date": "2026-11-23",
+      "source": "StockAnalysis.com QYLD dividend history",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "quote": "Nov 23, 2026 | $0.1587 | Nov 23, 2026 | Nov 27, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T2-F2",
+      "claim": "XYLD Nov 2026 distribution $0.3764 (ex 23 Nov), up from $0.3143 in Oct.",
+      "date": "2026-11-23",
+      "source": "StockAnalysis.com XYLD dividend history",
+      "url": "https://stockanalysis.com/etf/xyld/dividend/",
+      "quote": "Nov 23, 2026 | $0.3764 | Nov 23, 2026 | Nov 27, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T2-F3",
+      "claim": "QYLD trailing yield 12.84%, price $16.56 on 7 Dec; no in-window QYLD news listed.",
+      "date": "2026-12-07",
+      "source": "StockAnalysis.com QYLD overview",
+      "url": "https://stockanalysis.com/etf/qyld/",
+      "quote": "12.84%",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T2-F4",
+      "claim": "Global X Europe QYLD LN USD Distributing pays monthly; Nov amount not visible; calendar URL 404.",
+      "date": "2026-12-07",
+      "source": "Global X ETFs Europe fund page",
+      "url": "https://globalxetfs.eu/funds/qyld/",
+      "quote": "USD Distributing",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F1",
+      "claim": "JEPG official NAV USD 27.1322 on 4 Dec 2026 (+0.54%).",
+      "date": "2026-12-04",
+      "source": "J.P. Morgan AM product-data feed",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=IE0003UVYC20&country=gb&role=adv&language=en&userLoggedIn=false&version=7.10.0_1",
+      "quote": "\"price\": 27.1322, \"date\": \"2026-12-04\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F2",
+      "claim": "JEPG.L LSE close USD 27.165 on 4 Dec, ~0.12% above NAV; inside 1% falsifier.",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance chart API (JEPG.L)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/JEPG.L?range=1mo&interval=1d",
+      "quote": "Currency: \"USD\"; 2026-12-04 close 27.165",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F3",
+      "claim": "Latest JEPG distribution still USD 0.1721 (ex 12 Nov, paid 27 Nov); no December declaration yet.",
+      "date": "2026-12-04",
+      "source": "J.P. Morgan AM product-data feed",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=IE0003UVYC20&country=gb&role=adv&language=en&userLoggedIn=false&version=7.10.0_1",
+      "quote": "\"exDate\": \"2026-11-12\", \"dividendAmount\": 0.1721",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F4",
+      "claim": "No fee/liquidation/merger flag on JEPG; OCF 0.35%; AUM ~USD 1.73bn.",
+      "date": "2026-12-04",
+      "source": "J.P. Morgan AM product-data feed",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=IE0003UVYC20&country=gb&role=adv&language=en&userLoggedIn=false&version=7.10.0_1",
+      "quote": "\"isLiquidatedOrMergedAway\": false; \"ongoingCharge\": 0.35",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F5",
+      "claim": "Price-sensitive ASX Distribution Notice for JEGA complex lodged 6 Dec 2026 22:22 UTC (post-window, unread).",
+      "date": "2026-12-06",
+      "source": "ASX announcements API (Markit Digital) JEGA",
+      "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/JEGA/announcements",
+      "quote": "\"headline\":\"Distribution Notice\",\"isPriceSensitive\":true",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F6",
+      "claim": "In-window ASX filings routine: Notional Derivative Exposure and Outstanding ETF Securities, 4 Dec.",
+      "date": "2026-12-04",
+      "source": "ASX announcements API (Markit Digital) JEGA",
+      "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/JEGA/announcements",
+      "quote": "\"date\":\"2026-12-04T01:12:48.000Z\",...\"headline\":\"Notional Derivative Exposure\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T3-F7",
+      "claim": "JPEQ received same 6 Dec notice and a 4 Dec Notional Derivative Exposure report; nothing non-routine.",
+      "date": "2026-12-04",
+      "source": "ASX announcements API (Markit Digital) JPEQ",
+      "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/JPEQ/announcements",
+      "quote": "\"displayName\":\"JPMORGAN NASDAQ EQUITY PREMIUM INCOME COMPLEX ETF\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F1",
+      "claim": "NVIDIA filed NT 10-Q on 4 Dec 2026 for quarter ended 25 Oct 2026.",
+      "date": "2026-12-04",
+      "source": "NVIDIA Form NT 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F2",
+      "claim": "NVIDIA identified material weaknesses in ICFR; no misstatement of prior statements.",
+      "date": "2026-12-04",
+      "source": "NVIDIA Form NT 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "NVIDIA identified material weaknesses in its internal control over financial reporting, or ICFR",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F3",
+      "claim": "On 3 Dec NVIDIA determined FY2026 ICFR conclusion and related PwC report part should no longer be relied upon.",
+      "date": "2026-12-04",
+      "source": "NVIDIA Form NT 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "following discussions with the Audit Committee of the Board, NVIDIA determined on December 3, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F4",
+      "claim": "Board investigation covers possible export-control violations (Taiwan shipments).",
+      "date": "2026-12-04",
+      "source": "NVIDIA Form NT 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F5",
+      "claim": "NVIDIA reviewing disclosures after Congressional hearings.",
+      "date": "2026-12-04",
+      "source": "NVIDIA Form NT 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "quote": "NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F6",
+      "claim": "Background: Board reinstated Jensen Huang as CEO on 23 Nov 2026.",
+      "date": "2026-11-23",
+      "source": "NVIDIA press release, Ex. 99.1 to 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "quote": "confident that Mr. Huang's reinstatement poses no national security risk",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F7",
+      "claim": "December 2026 FOMC is 8-9 Dec with SEP (not 15-16 Dec).",
+      "date": "2026-12-07",
+      "source": "Federal Reserve FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "quote": "8-9*",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F8",
+      "claim": "Background: Gov. Cook said inflation well above target; preferred another 25bp hike in October.",
+      "date": "2026-11-20",
+      "source": "Federal Reserve, speech by Gov. Cook",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+      "quote": "I preferred to raise the target range another 1/4 percentage point.",
+      "tier": "T1",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "NWS16-W49-R1-T5-F9",
+      "claim": "No Fed speeches after 25 Nov (blackout); 1-4 Dec press releases non-monetary.",
+      "date": "2026-12-04",
+      "source": "Federal Reserve 2026 press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+      "quote": "FFIEC finalizes changes to financial institutions rating system",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    }
+  ],
+  "open_threads": [
+    "Issuer and T2 confirmation of JEPI/JEPQ December 2026 distributions (T3 only so far)",
+    "JEPI/JEPQ/QYLD total return vs SPX/NDX, 20 Nov-4 Dec, ex-date adjusted",
+    "Contents of 6 Dec ASX Distribution Notice and reason for 16 Nov AU revision",
+    "QYLD/XYLD November 19a-1 return-of-capital share (Global X 429)",
+    "QYLD LN November UCITS distribution amount (calendar 404)",
+    "Options-income flows, closures, launches, fee cuts Nov-Dec 2026 (not searched)",
+    "JPMorgan ICAV December UCITS declarations and RNS notices; JEPG NAV vs price 30 Nov-3 Dec",
+    "8-9 Dec FOMC (with SEP) as VIX/VXN driver ahead of 18 Dec roll (post-window context)",
+    "2026 Form 1042-S / 871(m) / qualified-interest character of JEPI/JEPQ/QYLD (info only)",
+    "NVDA NT 10-Q: T2 confirmation and any SEC/DOJ action (other pillars)"
+  ],
+  "verifier_changes": [
+    "No score of +/-2 and no severity >=2 in lead result; no downgrades required by the +/-2 or severity rules.",
+    "Unsaturated cap (|score|<=1, confidence low) applied: all three groups already 0/low; unchanged.",
+    "Each group retains >=2 valid dated sources; no zeroing needed.",
+    "Spot-checked and confirmed: Cboe VIX and VXN CSVs (20 Nov, 30 Nov-4 Dec rows match quotes exactly); JPM JEPG product-data feed (price 27.1322, dividendAmount 0.1721, ongoingCharge 0.35, isLiquidatedOrMergedAway false); ASX JEGA announcements (6 Dec Distribution Notice and 4 Dec filings match); SEC NVDA NT 10-Q (quoted text present).",
+    "StockAnalysis JEPI/JEPQ dividend pages returned HTTP 403/empty to verifier: T3-F1/T3-F2 marked unconfirmed/not_checked; does not change any score since both groups already sit at 0 because of T3-only support.",
+    "Fact IDs normalised to NWS16-W49-R1-Tn-Fm namespace (lead output reused F1..F10 across topics); facts not fetched marked verified=not_checked."
+  ]
+}

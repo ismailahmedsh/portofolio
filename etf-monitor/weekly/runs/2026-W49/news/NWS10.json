@@ -1,0 +1,61 @@
+{
+  "pillar_id": "NWS10",
+  "week": "2026-W49",
+  "window": ["2026-11-28", "2026-12-04"],
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 12,
+  "group_scores": [
+    {
+      "group": "india",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No verified in-window fact on the reported 4 Dec RBI 50 bp hike to 6.00%, Q2 FY27 GDP 7.9%, CPI/WPI, FPI flows or MSCI SAIR changes. Primary sites were blocked and the search budget was exhausted. The SEBI circulars (S1-S3, 25-27 Nov) were verified but predate the window and are background only: neutral to mildly positive on access. The score stays at the default 0. There is no valid dated in-window source.",
+      "falsifier": "-1 if the RBI statement plus a T2 report confirm the 50 bp hike was a hawkish surprise, or show INR weakness, reserve drawdown or FPI selling of more than about USD 2bn in the window. +1 if MoSPI confirms 7.9% growth with solid demand, the hike is shown as priced with a steady rupee, and FPI or SAIR inflows are confirmed.",
+      "fact_ids": ["S1", "S2", "S3"],
+      "n_sources": 0
+    },
+    {
+      "group": "em_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "The only in-window evidence is China's November NBS PMI (manufacturing 49.4%, non-manufacturing 49.7%, composite 50.0%; verified on the NBS page dated 1 Dec): soft stabilisation. The FRED broad-USD reading (C3, 27 Nov) is pre-window background. That leaves 1 valid in-window dated source, under the minimum of 2, so the score is 0 with low confidence.",
+      "falsifier": "-1 if broad USD rises more than 1% in the window, there is a renewed AI-chip rout in Taiex/KOSPI with heavy foreign selling, or disorderly INR stress follows the RBI decision. +1 if Chinese stimulus is confirmed and EM fund inflows are positive.",
+      "fact_ids": ["C1", "C2", "C3"],
+      "n_sources": 1
+    }
+  ],
+  "severities": [
+    {"target": "India - SEBI Significant Indices list", "severity": 0, "issue": "Half-yearly review left the list unchanged. BSE 200 and Nifty CPSE were retained despite falling below the threshold. Informational only.", "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795604722724.pdf", "date": "2026-11-25"},
+    {"target": "India - FPI access to commodity derivatives", "severity": 0, "issue": "FPIs are now permitted in physically settled non-agricultural commodity derivatives. This liberalises access and has no adverse effect.", "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795778944519.PDF", "date": "2026-11-27"},
+    {"target": "UCITS India equity funds (Section 115AD FPI tax line)", "severity": 0, "issue": "Not checked: the CBDT site returned 403. This is not a confirmed absence of change.", "url": "https://incometaxindia.gov.in/Pages/press-releases.aspx", "date": "2026-12-07"}
+  ],
+  "facts": [
+    {"id": "S1", "claim": "SEBI's 25 Nov 2026 half-yearly review of Significant Indices (review period Jan-Jun 2026) left the list unchanged.", "date": "2026-11-25", "source": "SEBI circular HO/47/17/12(53)2026-MRD-POD5/I/26407/2026", "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795604722724.pdf", "quote": "Accordingly, the list of Significant Indices specified in the Annexure-A of the said circular is unchanged.", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "S2", "claim": "BSE 200 and Nifty CPSE fell below the threshold but are retained under Para 5 of the May 2026 circular. Administrative change only.", "date": "2026-11-25", "source": "SEBI circular HO/47/17/12(53)2026-MRD-POD5/I/26407/2026", "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795604722724.pdf", "quote": "retained in the list in terms of Para 5 of the said circular", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "S3", "claim": "SEBI now permits FPIs to trade physically settled non-agricultural commodity derivatives, subject to safeguards.", "date": "2026-11-27", "source": "SEBI circular HO/47/16/13(17)2026-MRD-POD1/I/26650/2026", "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795778944519.PDF", "quote": "to permit FPIs to participate in non-cash (physically) settled non-agricultural commodity derivative contracts", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "C1", "claim": "China's NBS manufacturing PMI was 49.4% in November 2026, up 0.1 pt and still below 50.", "date": "2026-12-01", "source": "National Bureau of Statistics of China", "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html", "quote": "In November, the purchasing managers' index (PMI) of China's manufacturing industry was 49.4%", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "C2", "claim": "China's non-manufacturing business activity index was 49.7% (unchanged) and the composite PMI output index was 50.0% in November 2026.", "date": "2026-12-01", "source": "National Bureau of Statistics of China", "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html", "quote": "In November, the non-manufacturing business activity index was 49.7%, unchanged from the previous month.", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "C3", "claim": "The Fed Nominal Broad USD index was 123.9881 on 27 Nov 2026, down from 124.1034 on 25 Nov: flat to softer before the window.", "date": "2026-11-27", "source": "Federal Reserve Board H.10 via FRED (DTWEXBGS)", "url": "https://fred.stlouisfed.org/series/DTWEXBGS", "quote": "2026-11-27: 123.9881", "tier": "T1", "kind": "fact", "in_window": false, "verified": false},
+    {"id": "N1", "claim": "NVIDIA's newsroom for 1-3 Dec 2026 lists only blog-style items. None is India-related, and there is no India data-centre or customer announcement in the window.", "date": "2026-12-02", "source": "NVIDIA Newsroom", "url": "https://nvidianews.nvidia.com/news", "quote": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC", "tier": "T1", "kind": "null_check", "in_window": true, "verified": true}
+  ],
+  "open_threads": [
+    "RBI MPC 4 Dec 2026 decision details and whether it was a surprise or priced (unverified this week)",
+    "USD/INR FBIL rate and RBI reserves/forward book around the decision",
+    "MoSPI Q2 FY27 GDP (7.9%) verification; October CPI/WPI; October trade deficit",
+    "FPI net flows 14 Nov-4 Dec and MSCI Nov 2026 SAIR India flows",
+    "CBDT 115AD / Budget FY28 capital-gains null check; HIRE Act and H-1B fee litigation",
+    "Named T2 trigger for the mid-November INDA sell-off",
+    "Taiex/KOSPI and broad USD in the window; EPFR EM flows",
+    "SEBI 3 Dec 2026 REIT/InvIT circulars (low relevance)"
+  ],
+  "verifier_changes": [
+    "Duplicate fact IDs (F1-F3 used twice) renumbered: SEBI facts are S1-S3, China PMI facts C1-C2, FRED fact C3, NVIDIA fact N1. Group fact_ids remapped: india to S1-S3, em_broad to C1-C3.",
+    "No +/-2 scores and no severities of 2 or more, so no downgrades were needed. Unsaturated cap (|score| <= 1, confidence low) applied; both scores are already 0 with low confidence.",
+    "Verified: NBS PMI page (dated 1 Dec, quotes match); SEBI circulars dated 25 Nov and 27 Nov (quotes match after PDF text extraction; both out of window); NVIDIA newsroom (2 Dec item present, no India item).",
+    "S2 quote trimmed to the exact extracted text. N1 kind changed to null_check.",
+    "FRED DTWEXBGS (C3) not re-fetched; marked verified=false. It is pre-window background and does not affect any score.",
+    "india n_sources set to 0 (no valid in-window dated source); em_broad n_sources set to 1 (NBS only). Both are below 2, which confirms 0 with low confidence.",
+    "Counter-fact search on the RBI decision could not run: the shared web-search budget was exhausted. No score depends on it."
+  ]
+}

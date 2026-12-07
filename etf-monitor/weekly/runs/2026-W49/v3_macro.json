@@ -17,12 +17,12 @@
  },
  "MAC04": {
   "name": "Real rates and inflation",
-  "reading": "10y TIPS 2.95% (3m +0.53); core CPI 3m ann. 3.7% vs 12m 2.9%",
-  "flag": true
+  "reading": "10y TIPS 2.90% (3m +0.47); core CPI 3m ann. 3.7% vs 12m 2.9%",
+  "flag": false
  },
  "MAC05": {
   "name": "Dollar and AED peg",
-  "reading": "broad dollar 3m +4.4%; AED/USD 3.6729 (peg 3.6725)",
+  "reading": "broad dollar 3m +5.5%; AED/USD 3.6729 (peg 3.6725)",
   "flag": true
  },
  "MAC06": {
@@ -47,8 +47,8 @@
  },
  "MAC10": {
   "name": "Regime count",
-  "reading": "4 of 9 flags on (policy-uncertainty flag off)",
-  "flag": true,
-  "state": "stress"
+  "reading": "3 of 9 flags on (policy-uncertainty flag off)",
+  "flag": false,
+  "state": "watch"
  }
 }

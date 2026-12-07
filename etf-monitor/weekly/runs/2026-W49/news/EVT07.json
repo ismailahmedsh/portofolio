@@ -1,0 +1,519 @@
+{
+  "pillar_id": "EVT07",
+  "week": "2026-W49",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 10,
+  "group_scores": [
+    {
+      "group": "global_equity",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "In-window sanctions actions (OFAC 2 Dec single Iran-related individual, FinCEN UBL-UAE finding, UK 2 Dec Russia space package of 17 designations, shadow-fleet conference) name no FTSE All-World constituent; EU 22nd package not adopted as of 2 Dec; no scheduled LSE closure. RNS coverage for VWRA/FWRA incomplete.",
+      "falsifier": "UK list or EU 22nd-package annex names a listed China/HK parent in FTSE All-World; FTSE Russell/MSCI sanctions deletion notice; in-window VWRA.L RNS on closure/merger/fee; Irish Finance Bill change to fund-level taxation of Irish UCITS.",
+      "fact_ids": [
+        "S-F1",
+        "S-F2",
+        "S-F3",
+        "S-F4",
+        "S-F5",
+        "S-F7",
+        "U-F1",
+        "V-F2"
+      ],
+      "n_sources": 5
+    },
+    {
+      "group": "us_large_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No S&P 500 issuer in OFAC, BIS or UK actions in the window; UBL/FinCEN step is narrow. No in-window NYSE holiday. SPXS resolves on IBKR (conid 79000331) but UAE-account permission unverified; Section 899/NRA withholding check not completed.",
+      "falsifier": "SDN, Section 311 or Entity List action naming a US-listed issuer; retaliatory-tax or NRA withholding/estate-situs change advancing with dated T1+T2; IBKR confirms UAE account cannot trade SPXS.L; in-window Invesco notice for SPXS/CSPX/VUAA.",
+      "fact_ids": [
+        "S-F1",
+        "S-F2",
+        "S-F3",
+        "C-F1",
+        "V-F1"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "tech_ai_semis",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No new BIS Entity List or chip rule 28 Nov-4 Dec; NVIDIA newsroom has no China/H200/Megaspeed item. MOFCOM's 1 Dec statement criticised the remote-access rule but announced no countermeasure (verified), and its only new export control (No. 63) covers legged robots. 10 Jan 2027 affiliates-rule cliff and 19 Nov IFR are background only. No T2 press checked.",
+      "falsifier": "T1+T2 in-window evidence of a MOFCOM unreliable-entity action or countermeasure, a 1260H/NS-CMIC listing of a semis-chain parent, an adverse Megaspeed finding against NVDA, or a revoked H200 licence (-1); a pre-G20 deal extending the KL arrangement (+1).",
+      "fact_ids": [
+        "C-F1",
+        "C-F2",
+        "C-F6",
+        "M-F1",
+        "M-F2",
+        "M-F3"
+      ],
+      "n_sources": 3
+    }
+  ],
+  "severities": [
+    {
+      "target": "NVDA (tech_ai_semis, us_large_broad holdings)",
+      "severity": 1,
+      "issue": "Watch: affiliates-rule stay ends 10 Jan 2027; remote-access IFR in force; MOFCOM 1 Dec rhetoric without countermeasure. No BIS action in window. Megaspeed/H200 status unverified.",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "SE Asia AI data-centre supply chain (Malaysia/Singapore/Thailand)",
+      "severity": 1,
+      "issue": "Watch: 25 Nov Entity List additions (background) and IFR licence requirements. No further listings in window.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "date": "2026-11-25"
+    },
+    {
+      "target": "United Bank Limited (UAE branches)",
+      "severity": 1,
+      "issue": "FinCEN finding and proposed rule cutting UBL UAE from US correspondent banking; OFAC designation of a Dubai-based individual. Not a constituent of mapped groups.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "Resolves on IBKR LSEETF (conid 79000331); UAE-account trading permission unverified; no issuer notice found (incomplete coverage).",
+      "url": "https://www.interactivebrokers.com/en/general/education/pdfs/residence-restrictions.php",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Resolves on IBKR LSEETF (conid 555673102); UAE-account trading permission unverified; DWS product page returned empty.",
+      "url": "https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "EU 22nd Russia package",
+      "severity": 0,
+      "issue": "Not adopted as of 2 Dec 2026 (verified); 12 Oct act was an unnumbered listing package.",
+      "url": "https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/sanctions-adopted-following-russias-military-aggression-against-ukraine_en",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "UK Russia space package (16 entities, 1 individual)",
+      "severity": 0,
+      "issue": "Release and 2 Dec notice name no listed index constituent (release verified).",
+      "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "LSE / NYSE / Nasdaq venues",
+      "severity": 0,
+      "issue": "No scheduled closures 28 Nov-4 Dec; unplanned outages not searched.",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L / SPXS.L / XNAS.L Irish UCITS tax status",
+      "severity": 0,
+      "issue": "Irish Finance Bill 2026 and US Section 899/NRA withholding unchecked; no adverse change confirmed.",
+      "url": "https://www.oireachtas.ie/en/bills/bill/2026/",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "UAE FATF status / AED-USD peg",
+      "severity": 0,
+      "issue": "FATF and CBUAE pages returned 403; peg assumed intact.",
+      "url": "https://www.centralbank.ae/en/news-and-publications/",
+      "date": "2026-12-04"
+    }
+  ],
+  "facts": [
+    {
+      "id": "C-F1",
+      "claim": "Federal Register BIS documents 28 Nov-4 Dec 2026: only the S7 TDO renewal (4 Dec) and the ICTS final determination on RETN US LLC (1 Dec). No Entity List additions or chip rules.",
+      "date": "2026-12-04",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+      "quote": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "C-F2",
+      "claim": "Renewed BIS temporary denial order against S7 Airlines (Russia); unrelated to China chips.",
+      "date": "2026-12-04",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+      "quote": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "C-F3",
+      "claim": "BACKGROUND: Entity List rule published 25 Nov 2026 added 7 entities under Malaysia, Singapore and Thailand.",
+      "date": "2026-11-25",
+      "source": "Federal Register / BIS",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "quote": "acting contrary to the national security or foreign policy interests of the United States",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "C-F4",
+      "claim": "BACKGROUND: affiliates (50%) rule stay extended to 10 Jan 2027.",
+      "date": "2026-11-09",
+      "source": "Federal Register / BIS",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+      "quote": "further stayed until January 10, 2027",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "C-F5",
+      "claim": "BACKGROUND: BIS remote-access IFR (19 Nov 2026) on overseas data centres serving D:5/Macau-headquartered firms; licence requirements for ID/MY/SG/TH/BR.",
+      "date": "2026-11-19",
+      "source": "Federal Register / BIS",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "quote": "Addressing Remote Access to Advanced Semiconductors",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "C-F6",
+      "claim": "NVIDIA newsroom items 1-3 Dec 2026 are blog posts; none concerns China, H200 licences or Megaspeed.",
+      "date": "2026-12-03",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news",
+      "quote": "Genesis Mission",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "S-F1",
+      "claim": "OFAC's only action 28 Nov-4 Dec 2026 was an Iran-related designation on 2 Dec; next action 7 Dec (outside window), prior 23 Nov.",
+      "date": "2026-12-02",
+      "source": "OFAC Recent Actions",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "quote": "December 02, 2026: \"Iran-related Designation\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "S-F2",
+      "claim": "The 2 Dec OFAC designation was one individual, Omer Farooq Butt, Pakistani national based in Dubai.",
+      "date": "2026-12-02",
+      "source": "OFAC Recent Actions 20261202",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202",
+      "quote": "BUTT, Omer Farooq (a.k.a. BUTT, Umar Farooq)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "S-F3",
+      "claim": "Treasury/FinCEN finding and proposed rule to cut United Bank Limited UAE branches off from US correspondent banking; scope limited to UBL UAE.",
+      "date": "2026-12-02",
+      "source": "US Treasury press release sb0702",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702",
+      "quote": "Importantly, FinCEN's finding and proposed rule apply only to United Bank Limited UAE.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "S-F4",
+      "claim": "UK sanctioned 16 entities and 1 individual tied to Russian military space/procurement; release names no Chinese/HK or listed company.",
+      "date": "2026-12-02",
+      "source": "GOV.UK (FCDO)",
+      "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "quote": "The Russian military's attempts to weaponise space have been struck by a new package of UK sanctions",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "S-F5",
+      "claim": "Shadow-fleet ministerial conference agreed to work on options to restrict Russia's third-country oil product imports; no new designations.",
+      "date": "2026-12-04",
+      "source": "GOV.UK",
+      "url": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
+      "quote": "We reaffirmed our commitment to ramp up the economic pressure on Russia as long as it continues to attack Ukraine.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "S-F6",
+      "claim": "Bank of England judged Bank Sepah International plc not reasonably likely to recover; UK-specific, no index relevance.",
+      "date": "2026-11-30",
+      "source": "GOV.UK HM Treasury",
+      "url": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
+      "quote": "the Bank of England, as the UK Resolution Authority, has decided that Sepah is not reasonably likely to recover.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "S-F7",
+      "claim": "EC sanctions page: latest numbered package is the 21st (23 Jul 2026); 12 Oct 2026 was an unnumbered listing package; no 22nd package as of the 2 Dec update.",
+      "date": "2026-12-02",
+      "source": "European Commission DG FISMA",
+      "url": "https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/sanctions-adopted-following-russias-military-aggression-against-ukraine_en",
+      "quote": "Latest update: 2 December 2026 - FAQ on targeted vessels updated",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "S-F8",
+      "claim": "BACKGROUND: 12 Oct 2026 EU listing package listed 1,569 persons (826 Russian companies, 743 CEOs); not the 22nd package.",
+      "date": "2026-10-12",
+      "source": "European Commission news",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-largest-ever-package-listings-against-russia-2026-10-12_en",
+      "quote": "In response to Russia's continued and escalating aggression against Ukraine",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "S-F9",
+      "claim": "BACKGROUND: OFAC amended Russia-related general license and FAQs, 19 Nov 2026.",
+      "date": "2026-11-19",
+      "source": "OFAC Recent Actions",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "quote": "Issuance of Amended Russia-related General License and Frequently Asked Questions",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "S-F10",
+      "claim": "BACKGROUND: UAE IEC sanctions page shows no dated local terrorist list update in late Nov/early Dec 2026; latest dated entry March 2026.",
+      "date": "2026-03-11",
+      "source": "UAE Executive Office",
+      "url": "https://www.uaeiec.gov.ae/en-us/un-page",
+      "quote": "Amends twenty two Names on Sanctions Committee Taliban on 11 March 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "V-F1",
+      "claim": "NYSE 2026 calendar: Thanksgiving 26 Nov holiday, 27 Nov early close, next holiday 25 Dec; no scheduled closures 28 Nov-4 Dec.",
+      "date": "2026-11-27",
+      "source": "NYSE Holidays & Trading Hours",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "quote": "Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Friday, November 27, 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "V-F2",
+      "claim": "LSE business days: first 2026 exceptions after the window are 24 Dec half day and 25/28 Dec; no scheduled closures 28 Nov-4 Dec.",
+      "date": "2026-12-24",
+      "source": "London Stock Exchange",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "quote": "Markets closing process commences from 12:30 London time.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "M-F1",
+      "claim": "MOFCOM spokesperson (1 Dec) rejected the 30 Nov US China business-risk advisory and criticised the US remote-access / advanced-node rules; no countermeasure announced.",
+      "date": "2026-12-01",
+      "source": "MOFCOM spokesperson Q&A",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a5f8abc362f14cd7bd7703bd8913152c.html",
+      "quote": "美政府出台限制远程获取海外算力和先进制程半导体规则，企图打压中国人工智能发展，干涉中国与其他国家正常合作",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "M-F2",
+      "claim": "MOFCOM called China's own measures defensive; compliant foreign firms need not worry. Rhetorical, not escalation.",
+      "date": "2026-12-01",
+      "source": "MOFCOM spokesperson Q&A",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a5f8abc362f14cd7bd7703bd8913152c.html",
+      "quote": "有关措施也都是防御性的，是维护国家主权、安全、发展利益的制度保障，依法合规在华开展业务的企业完全不用担心",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "M-F3",
+      "claim": "MOFCOM/GAC Announcement 2026 No. 63 (30 Nov): export control on certain legged-robot items, effective 29 Dec; not semiconductors.",
+      "date": "2026-11-30",
+      "source": "MOFCOM/GAC",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      "quote": "本公告自2026年12月29日起正式实施。",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "M-F4",
+      "claim": "BACKGROUND: BIS press release (16 Nov) on remote-access IFR.",
+      "date": "2026-11-16",
+      "source": "BIS",
+      "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "quote": "cannot be circumvented through remote computing arrangements involving data centers in third countries",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "M-F5",
+      "claim": "BACKGROUND: first US-China Trade Council meeting (13 Nov) covered tariffs/agriculture; truce channel functioning.",
+      "date": "2026-11-14",
+      "source": "MOFCOM",
+      "url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_c564995ff6054093a1ed039e10c89aad.html",
+      "quote": "不断拉长合作清单，压缩问题清单",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "M-F6",
+      "claim": "BACKGROUND: BIS 13 Jan 2026 rule set case-by-case review for H200/MI325X to China; no newer H200 action seen.",
+      "date": "2026-01-13",
+      "source": "BIS",
+      "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "quote": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "U-F1",
+      "claim": "UK FCDO Russia notice 2 Dec 2026: 17 additions, all Russian except one Togo entity; no China/HK or listed index parent.",
+      "date": "2026-12-02",
+      "source": "UK FCDO Sanctions Notice",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+      "quote": "On 2 December 2026 the Foreign, Commonwealth and Development Office updated the UK Sanctions List on GOV.UK with the following 17 additions.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "U-F2",
+      "claim": "2 Dec UK list includes Russian procurement/ICT firms (incl. JSC Gazprom Space Systems), a GRU officer and Maison du Commerce du Togo.",
+      "date": "2026-12-02",
+      "source": "UK FCDO Sanctions Notice",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+      "quote": "17. Entity: JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "U-F3",
+      "claim": "UK 1 Dec Russia notice is an administrative correction to one shadow-fleet ship entry.",
+      "date": "2026-12-01",
+      "source": "UK FCDO Sanctions Notice",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0e9b787d0626d474c3111d/Sanctions_Notice__Russia__1_December_2026.pdf",
+      "quote": "updated the UK Sanctions List on GOV.UK with the following correction.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "U-F4",
+      "claim": "UK/France shadow-fleet conference to consider restricting Russia's oil-product imports and new vessel designation criteria.",
+      "date": "2026-12-04",
+      "source": "GOV.UK joint statement",
+      "url": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
+      "quote": "work on options to restrict Russia's access to imports of oil products from third countries",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "U-F5",
+      "claim": "OFAC: only action 28 Nov-4 Dec was the 2 Dec Iran-related designation; no NS-CMIC/China-military action.",
+      "date": "2026-12-02",
+      "source": "OFAC Recent Actions",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "quote": "Iran-related Designation",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "U-F6",
+      "claim": "BACKGROUND: WuXi AppTec removed from Section 1260H list (10 Nov); no newer 1260H notice from 20 Nov.",
+      "date": "2026-11-10",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/10/2026-22840.html",
+      "quote": "The Deputy Secretary of War has determined that WuXi AppTec should be removed from the most recent Section 1260H List",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "IBKR trading permission for SPXS.L and XNAS.L on the UAE account (buyable gate)",
+    "RNS and issuer notices for held lines and same-index substitutes, 28 Nov-4 Dec",
+    "MOFCOM countermeasure or unreliable-entity action over the BIS remote-access IFR",
+    "NVDA Megaspeed investigation and H200 licence/revenue-share status",
+    "Pre-G20 Miami signals, KL-arrangement extension and rare-earth No. 46/58 suspension",
+    "Alibaba/Apex Entity List challenge and 1260H/NS-CMIC listings",
+    "EU 22nd package adoption timing and annex contents",
+    "Full UK 2 Dec Russia space package entries vs index constituents",
+    "FTSE Russell/MSCI sanctions-related treatment notices",
+    "Irish Finance Bill 2026 Seanad stage (8-16 Dec) fund provisions",
+    "US Section 899 revival or NRA withholding / estate-situs changes",
+    "UAE FATF status, CBUAE measures and AED/USD peg context (MAC05)",
+    "UAE EOCN local terrorist list cabinet-resolution dates",
+    "LSE/NYSE/Nasdaq unplanned outages in the window",
+    "In-window T2 press coverage (explorers had no search budget)"
+  ],
+  "verifier_changes": [
+    "No +/-2 scores and no severity >=2 in lead result, so no forced downgrades; all scores already within |1|.",
+    "Spot-checked 5 cited URLs: OFAC recent actions (2 Dec Iran-related designation is the only in-window action; next 7 Dec outside window), Treasury sb0702 (2 Dec, UBL UAE quote present), GOV.UK UK space sanctions (2 Dec, quote present, no China/HK or listed names), MOFCOM 1 Dec spokesperson (quote present, no countermeasure), EC sanctions page (2 Dec update, latest numbered package is 21st, no 22nd). All confirmed.",
+    "Unsaturated cap: confidence lowered medium->low for global_equity and us_large_broad; tech_ai_semis already low.",
+    "Fact IDs disambiguated by explorer prefix (C=BIS/NVIDIA, S=OFAC/UK/EU, V=venues, M=MOFCOM, U=UK notices/1260H) because the lead output reused F1..Fn across explorers.",
+    "tech_ai_semis fact_ids: replaced S-F4 (UK Russia space package, not semis-relevant) with verified in-window MOFCOM facts M-F1, M-F2, M-F3.",
+    "global_equity fact_ids: added U-F1 (UK 2 Dec notice, 17 additions, no index parent).",
+    "Severities for Irish tax and UAE FATF/peg given a date (2026-12-04) for schema completeness; severity unchanged at 0.",
+    "Counter-fact search: verifier had no web-search step; noted no T2 press anywhere as an open thread. With scores at 0 this does not change any score."
+  ]
+}

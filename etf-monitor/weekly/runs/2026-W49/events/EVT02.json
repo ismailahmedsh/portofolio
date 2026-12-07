@@ -1,0 +1,105 @@
+{
+  "pillar_id": "EVT02",
+  "week": "2026-W49",
+  "summary": "No in-window fee cut, cheaper same-index twin (gap of 10 bp or more), structural notice or tax change for the world, S&P 500 or Nasdaq-100 lines. Watch items (severity 1): Vanguard 10 Dec AGM UCITS VI liquidity-tool powers, SPXS swap/TD unverified, SPY waiver expiry 1 Feb 2027, French Senate PLF debate 8-9 Dec, IBKR pages unreachable. All group scores 0, confidence low (unsaturated).",
+  "events": [
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Vanguard Funds plc Investor Choice Programme addendum: pass-through proxy voting only (about Mar-Jun 2027); no fee/dealing change; addendum not yet posted.",
+      "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+      "date": "2026-11-10"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 1,
+      "issue": "10 Dec 2026 AGM Special Resolution 3 (UCITS VI liquidity tools): enabling only; actual tools (ADL, swing pricing) will appear in the post-AGM prospectus; existing 10% primary-market gate kept. Watch.",
+      "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+      "date": "2026-11-06"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Xtrackers FTSE All-World 1C (IE000L6ZMMC4) 0.07% all-in fee; 7 bp gap to VWRA below 10 bp trigger; fund small (~USD 207m).",
+      "url": "https://etf.dws.com/download/asset/ece79058-4c9b-4d23-b626-a93c357820fa",
+      "date": "2026-10-30"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "Watch: no in-window notice, TER 0.05% unchanged; swap fee, counterparties and realised 2026 TD vs SPY5/CSPX not verified from a primary source.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
+      "date": "2026-10-29"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "SPY5 TER unchanged at 0.03%; no further cut announced.",
+      "url": "https://www.ssga.com/at/en_gb/intermediary/insights/lower-ter-ucits-etfs",
+      "date": "2026-06-24"
+    },
+    {
+      "target": "sp500",
+      "severity": 1,
+      "issue": "US SPY 0.0945% fee cap expires 1 Feb 2027; renewal not yet filed. Relevant only for US-listed comparisons.",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022316/d77353dex99a96.htm",
+      "date": "2026-01-23"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "TER unchanged at 0.20%; cheapest same-index lines (UBS, Amundi Core 0.13%) 7 bp cheaper, below trigger. DWS notice not located.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BMFKG444",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "UBS Nasdaq-100 (IE000SB4G4I4): rumoured 0.10% not supported; finanzen.net in-window page shows 0.13% (verified). KID not retrieved.",
+      "url": "https://www.finanzen.net/etf/ubs-nasdaq-100-etf-ie000sb4g4i4",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "iShares CNDX and Invesco EQQQ/EQAC remain at 0.30%; no cut.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B53SZB19",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "world/sp500/ndx100",
+      "severity": 1,
+      "issue": "France PLF 2027: I-2770 fell with Assembly rejection on 4 Nov; Senate debates 8-9 Dec (verified); CMP pending. No final vote in window. Section 899 revival trigger watch.",
+      "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "world/sp500/ndx100",
+      "severity": 0,
+      "issue": "No IRS/Treasury/Ways and Means change on withholding for Irish UCITS or Section 899 in window (Ways and Means listing verified).",
+      "url": "https://waysandmeans.house.gov/news/",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "world/sp500/ndx100",
+      "severity": 1,
+      "issue": "IBKR pricing/FX/KID public pages still 403; connector changelog shows nothing in window. No venue change found.",
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "QYLD.L",
+      "severity": 0,
+      "issue": "TER 0.45% (verified, as of 04 Dec 2026) for QYLD and QYLU; structure unchanged (100% ATM one-month overwrite, monthly distributions, unfunded TRS). Information only.",
+      "url": "https://globalxetfs.eu/funds/qyld/",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "BTCW / IB1T",
+      "severity": 0,
+      "issue": "Crypto excluded by owner; logged only. BTCW waiver ends 31 Dec 2026.",
+      "url": "",
+      "date": ""
+    }
+  ]
+}

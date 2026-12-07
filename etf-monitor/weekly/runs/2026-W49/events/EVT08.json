@@ -1,0 +1,84 @@
+{
+ "pillar_id": "EVT08",
+ "week": "2026-W49",
+ "summary": "Broker, venue and funding access is unchanged for the window: no IBKR LSE or fractional change, no venue outage, and the AED peg holds at 3.6725. The only directional item is NVIDIA's T1 NT 10-Q (4 Dec), which discloses material ICFR weaknesses and a Taiwan export-control review, so NVDA is at severity 2 and tech_ai_semis at -1 (low confidence, unsaturated). S&P 500 and Nasdaq-100/FTSE (Anthropic fast entry) maintenance is routine and effective 21 Dec. Owner action: W-8BEN forms signed in 2023 expire on 31 Dec 2026.",
+ "events": [
+  {
+   "target": "NVDA",
+   "severity": 2,
+   "issue": "Confirmed adverse change from a T1 filing. Material weaknesses in internal control over financial reporting were found on 3 Dec. NT 10-Q filed 4 Dec, with the extension running to about 9 Dec. Reliance on the FY26 controls opinion is withdrawn, and Taiwan shipments of controlled products are under export-control review. SEC civil probe and California AG subpoena are still open. CEO thread resolved: Huang reinstated 23 Nov. Quote: 'identified material weaknesses in its internal control over financial reporting'.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 1,
+   "issue": "Watch. Anthropic fast entry effective 21 Dec (Nasdaq T1, 3 Dec). Full reconstitution results come 11 Dec. NVDA governance overhang affects the largest constituent.",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+   "date": "2026-12-03"
+  },
+  {
+   "target": "IBKR account entity for a UAE resident (IBUK vs IB LLC) and PRIIPs scope",
+   "severity": 1,
+   "issue": "Watch, unresolved. The DIFC office is a Category 4 branch of IBUK. The carrying entity and whether PRIIPs applies to US-listed ETFs are unverified because primary pages returned 403. This bears on the 'confirmed buyable in IBKR' gate.",
+   "url": "https://ffnews.com/newsarticle/tradetech/interactive-brokers-opens-new-office-in-difc-dubai-investors-in-the-uae-and-gcc-benefit-from-ibkrs-global-trading-expertise",
+   "date": "2024-10-16"
+  },
+  {
+   "target": "Fractional eligibility of VWRA/CSPX/CNDX/XNAS/SPXS at IBKR (LSE)",
+   "severity": 1,
+   "issue": "Watch, unresolved. Treat these lines as whole-share-only until verified. Whole-share rounding plus minimum commission per line is binding at US$679 a month.",
+   "url": "https://www.expatwealthplus.com/interactive-brokers-review/",
+   "date": "2026-12"
+  },
+  {
+   "target": "IBKR W-8BEN (forms signed in 2023)",
+   "severity": 1,
+   "issue": "Action item: under the IRS three-year rule, a form signed in 2023 lapses on 31 Dec 2026. Recertify via the IBKR portal only, because phishing copies are circulating.",
+   "url": "https://www.irs.gov/instructions/iw8ben",
+   "date": "2026-04-30"
+  },
+  {
+   "target": "US-listed ETFs (VOO/IVV/QQQM/VT/SPY) held directly",
+   "severity": 1,
+   "issue": "Watch: US-situs estate exposure above the unindexed US$60k cap and 30% dividend WHT, with no US-UAE treaty. Irish UCITS stay preferred. No change in the window.",
+   "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+   "date": "2026-09-29"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Peg intact: the CBUAE reference rate was 3.6725 through 30 Nov. CBUAE is expected to mirror the 9 Dec Fed hike, which does not change conversion cost. No new remittance or wire fee change was found.",
+   "url": "https://centralbank.ae/media/3xenprjn/fx_nov26_en.pdf",
+   "date": "2026-11-30"
+  },
+  {
+   "target": "sp500",
+   "severity": 1,
+   "issue": "Watch. A pause of about 10 minutes at the open on 25 Nov (Bloomberg headline, CME spokesperson cited by a T3 outlet) was pre-window, with no repeat 28 Nov-4 Dec. No T1 CME notice was retrieved.",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-25/cme-e-mini-options-briefly-paused-during-chaotic-opening-session",
+   "date": "2026-11-25"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Null check: no in-window outage or MWCB found. The Nasdaq status page shows normal operation. Nasdaq and NYSE Arca 23x5 sessions start 6 Dec (access expansion, information only).",
+   "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=DN2026-8",
+   "date": "2026-09-24"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "Routine index maintenance: S&P 500 +LNG +ROIV -ARE -MOS, and FTSE GEIS December review plus Anthropic fast entry, all effective 21 Dec. No adverse issuer notice found.",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "IBKR Cboe KPI binary options (incl. NVDA KBNVD)",
+   "severity": 0,
+   "issue": "Information only: new prediction-market product at IBKR from 1 Dec, depending on affiliate and country. Options-income is at 0%.",
+   "url": "https://finviz.com/news/428657/interactive-brokers-expands-prediction-markets-offering-with-cboe-kpi-binary-options",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT06",
+  "week": "2026-W49",
+  "summary": "Quiet week for the UAE-resident tax/legal regime: no IRS rule, no US-Ireland treaty change, Irish Finance (No. 2) Bill 2026 not enacted (non-resident fund treatment unchanged), no UAE personal tax measure. Watches at severity 1: US$60k estate threshold, FinCEN 311 proposal on United Bank Limited UAE (4 Dec), UAE CARF from 1 Jan 2027, PRIIPs KID awaiting Council. All group scores 0, low confidence (unsaturated).",
+  "events": [
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "No in-window change to Irish fund tax for non-residents. Finance (No. 2) Bill 2026 still pending (Seanad Second Stage 8 Dec); s.739D(6) change only adds an Irish individual-investment-account category. VWRA RNS in window were NAV-only.",
+      "url": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "SPXS.L (Invesco Markets plc)",
+      "severity": 0,
+      "issue": "No in-window primary sign of change to the 15% US-Ireland treaty rate (IRS Ireland treaty page reviewed 4 Dec, no new protocol). Issuer circular check unverified.",
+      "url": "https://www.irs.gov/businesses/international-businesses/ireland-tax-treaty-documents",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "XNAS.L / EQQU.L / CNDX",
+      "severity": 0,
+      "issue": "No in-window change to treaty or Irish non-resident treatment. CNDX RNS NAV-only; Xtrackers and Invesco Markets II notices unverified.",
+      "url": "https://api.oireachtas.ie/v1/legislation?bill_year=2026&limit=200",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "NVDA (direct holding)",
+      "severity": 0,
+      "issue": "No dividend or corporate action 28 Nov-4 Dec. Standing 30% US withholding applies (no UAE-US treaty).",
+      "url": "https://nvidianews.nvidia.com/",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "US estate tax exposure (Form 706-NA, US$60,000 threshold)",
+      "severity": 1,
+      "issue": "Threshold unchanged per IRS page updated 23 Nov 2026; standing watch on direct US-situs holdings for a non-treaty UAE resident.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "UAE banking channel (FinCEN 311 proposal on United Bank Limited UAE)",
+      "severity": 1,
+      "issue": "Proposed Section 311 special measure published 4 Dec (verifier-confirmed), alongside OFAC/Treasury action on UAE branches of a Pakistan-based bank. Watch on US correspondent access; owner's bank not known to be affected.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "UAE resident owner: CARF/CRS 2.0 reporting",
+      "severity": 1,
+      "issue": "UAE implementing instrument effective 1 Jan 2027, first exchanges 2028. Reporting obligation only, no rate change. Cabinet Decision text not located; page date stamp ambiguous and outside window.",
+      "url": "https://mof.gov.ae/en/public-finance/international-relations/automatic-exchange-of-information-aeoi-crypto-asset-reporting-framework-carf/",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "US-domiciled ETF substitutes (VT/VOO/QQQM) access via PRIIPs KID",
+      "severity": 1,
+      "issue": "PRIIPs KID amendment passed EP 12 Nov 2026 and awaits Council; scope and application date unconfirmed, so UCITS-only access gate stands.",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0166(COD)",
+      "date": "2026-11-12"
+    },
+    {
+      "target": "Canada former-resident exposure (s.94/94.1 NRT, s.128.1 departure tax)",
+      "severity": 0,
+      "issue": "No in-window draft legislation, ways-and-means motion or consultation found.",
+      "url": "https://www.canada.ca/en/department-finance/programs/consultations.html",
+      "date": "2026-12-07"
+    }
+  ]
+}

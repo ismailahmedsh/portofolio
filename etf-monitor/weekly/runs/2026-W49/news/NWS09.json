@@ -1,0 +1,543 @@
+{
+ "pillar_id": "NWS09",
+ "week": "2026-W49",
+ "saturated": false,
+ "rounds": 2,
+ "explorers": 11,
+ "group_scores": [
+  {
+   "group": "china",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "Mixed, not contracting. Verified T1: NBS manufacturing PMI 49.4, composite 50.0, production 50.5. PBoC injected 1,397bn overnight on 1 Dec at an unchanged 1.25% (liquidity, not easing). MOFCOM's actions were narrow (legged-robot controls effective 29 Dec, approvals for compliant applications). On the downside, CPCA retail is -24% y/y with a year-end trade-in cliff, but that is T3. Vanke and the Politburo fall after the window. Verifier confirms 0.",
+   "falsifier": "+1 if the CEWC sets 2027 deficit, special-bond or trade-in amounts above 2026 (T1+T2). -1 if two independent in-window sources confirm a new US chip curb behind the 3 Dec HK sell-off, a RatingDog/credit downturn, a failed Vanke vote then default, or CRIC top-100 sales down >30% y/y.",
+   "fact_ids": [
+    "A-F1",
+    "A-F2",
+    "A-F3",
+    "A-F4",
+    "A-F5",
+    "A-F6",
+    "A-F9",
+    "B-F1",
+    "B-F3",
+    "B-F4",
+    "B-F5",
+    "B-F13",
+    "B-F14",
+    "D-F1",
+    "D-F4",
+    "D-F7"
+   ],
+   "n_sources": 5
+  },
+  {
+   "group": "em_broad",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "China nets neutral on verified in-window T1 data (composite PMI 50.0, ample PBoC liquidity). Korea, Taiwan and India flows were not retrieved. The EEM relative move is price only.",
+   "falsifier": "Two independent in-window sources showing sustained foreign net selling or buying in Taiwan, Korea or India, a large CEWC surprise, or a sharp CNY move.",
+   "fact_ids": [
+    "A-F2",
+    "A-F5"
+   ],
+   "n_sources": 2
+  },
+  {
+   "group": "em_asia_other",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "Null check. No dated in-window source (n_sources 0), so the score is forced to 0 with low confidence. The BIS IFR (16 Nov) and USTR 301 (25 Nov) items are background only.",
+   "falsifier": "A T2 report plus a BIS or company primary source confirming licence denials or halted GPU shipments to SE Asian data centres, or Section 301 actions imposing large tariffs on EM Asia.",
+   "fact_ids": [
+    "B-F6",
+    "B-F12"
+   ],
+   "n_sources": 0
+  }
+ ],
+ "severities": [
+  {
+   "target": "China AI/cloud platforms (Tencent, Alibaba): BIS remote-access IFR",
+   "severity": 1,
+   "issue": "Lowered from 2. The T1 quote is confirmed on the BIS page, but the release is dated 16 Nov, outside the window. FR publication and effective dates are still unverified.",
+   "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+   "date": "2026-11-16"
+  },
+  {
+   "target": "China Vanke (22 Vanke MTN004)",
+   "severity": 1,
+   "issue": "Second extension sought: 5% upfront, 3-year deferral, vote 8 Dec, maturity 15 Dec. Source dated 5 Dec, after the window. A failed vote would raise this to 2.",
+   "url": "https://www.caixinglobal.com/2026-12-05/vanke-seeks-second-bond-extension-with-5-upfront-payment-102511933.html",
+   "date": "2026-12-05"
+  },
+  {
+   "target": "China autos / consumption (trade-in subsidy cliff)",
+   "severity": 1,
+   "issue": "Verified: Nov retail -24% y/y and subsidies expire at year-end, so a January cliff is likely without a 2027 programme.",
+   "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+   "date": "2026-12-03"
+  },
+  {
+   "target": "China policy path (Politburo/CEWC 2027)",
+   "severity": 1,
+   "issue": "7 Dec Politburo (after the window) used standard pro-growth wording with no quantified commitments. CEWC pending.",
+   "url": "https://english.news.cn/20261207/81650d2fe1bf461c87d81f46974d7aa8/c.html",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "Chinese legged-robot exporters (MOFCOM export control)",
+   "severity": 1,
+   "issue": "Verified: licence requirement effective 29 Dec 2026; compliant applications will be approved.",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+   "date": "2026-11-30"
+  },
+  {
+   "target": "US firms in China (State/DHS/USTR business risk advisory)",
+   "severity": 1,
+   "issue": "MOFCOM rejected the advisory without a countermeasure. Watch item.",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a5f8abc362f14cd7bd7703bd8913152c.html",
+   "date": "2026-12-01"
+  },
+  {
+   "target": "US investors in China tech (Treasury outbound NPRM, COINS Act)",
+   "severity": 1,
+   "issue": "Comments closed 7 Dec 2026. A final rule could widen prohibited China tech investments.",
+   "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+   "date": "2026-10-22"
+  },
+  {
+   "target": "China/EM Asia exports (USTR 14 Section 301 excess-capacity cases)",
+   "severity": 1,
+   "issue": "Determinations issued 25 Nov. Coverage and rates unverified (release 404).",
+   "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "date": "2026-11-25"
+  },
+  {
+   "target": "NVDA (governance and government investigations)",
+   "severity": 1,
+   "issue": "Huang reinstated while probes continue. No new 8-K in the window.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+   "date": "2026-11-23"
+  },
+  {
+   "target": "MSCI China index (November 2026 review deletions)",
+   "severity": 1,
+   "issue": "The reported 38 China deletions are unverified and undated (generic index page). Low reliability.",
+   "url": "https://www.msci.com/index-review",
+   "date": ""
+  }
+ ],
+ "facts": [
+  {
+   "id": "A-F1",
+   "claim": "NBS official manufacturing PMI Nov 2026 49.4, up 0.1 pt from 49.3, still contraction.",
+   "date": "2026-11-30",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+   "quote": "the purchasing managers' index (PMI) of China's manufacturing industry was 49.4%",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "A-F2",
+   "claim": "NBS composite PMI output index rose 0.3 pt to 50.0; non-manufacturing 49.7 unchanged.",
+   "date": "2026-11-30",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+   "quote": "the composite PMI output index was 50.0%, an increase of 0.3 percentage points from the previous month",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "A-F3",
+   "claim": "Services activity 49.7 (-0.3), construction 49.5 (+1.5), production index 50.5 (+0.7), new orders flat 49.4.",
+   "date": "2026-11-30",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+   "quote": "The production index was 50.5%, an increase of 0.7 percentage points from the previous month",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "A-F4",
+   "claim": "Industrial profits Jan-Oct 2026 6,737.36bn yuan, +16.0% y/y; October +20.1% y/y.",
+   "date": "2026-11-28",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html",
+   "quote": "the total profits of industrial enterprises above the designated size nationwide reached 6,737.36 billion yuan",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "A-F5",
+   "claim": "PBoC 1,397bn yuan overnight reverse repo at fixed 1.25% on 1 Dec, fully meeting dealer demand.",
+   "date": "2026-12-01",
+   "source": "People's Bank of China OMO No.233",
+   "url": "http://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120108501543972/index.html",
+   "quote": "开展了13970亿元隔夜逆回购操作，全额满足了一级交易商需求",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "A-F6",
+   "claim": "PBoC 223bn yuan overnight reverse repo at 1.25% on 4 Dec; policy rate unchanged in window.",
+   "date": "2026-12-04",
+   "source": "People's Bank of China OMO No.236",
+   "url": "http://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120408485382818/index.html",
+   "quote": "开展了2230亿元隔夜逆回购操作，全额满足了一级交易商需求",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "A-F7",
+   "claim": "Background: 25 Nov PBoC OMO 617bn overnight reverse repo at 1.25%; 500bn outright reverse repo tenor not found.",
+   "date": "2026-11-25",
+   "source": "People's Bank of China OMO No.229",
+   "url": "http://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112508510987799/index.html",
+   "quote": "开展了6170亿元隔夜逆回购操作",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "A-F8",
+   "claim": "Background: PBoC issued 50bn yuan offshore bills in HK on 24 Nov (3m 1.32%, 1y 1.41%).",
+   "date": "2026-11-24",
+   "source": "People's Bank of China OMO No.228",
+   "url": "http://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112413453178865/index.html",
+   "quote": "以利率招标方式发行了2026年第十期和第十一期央行票据",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "A-F9",
+   "claim": "After window: 7 Dec Politburo called for more proactive fiscal and appropriately accommodative monetary policy; no special-bond figures.",
+   "date": "2026-12-07",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261207/81650d2fe1bf461c87d81f46974d7aa8/c.html",
+   "quote": "A more proactive and effective fiscal policy should be implemented",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "A-F10",
+   "claim": "After window: FX reserves 3.3841tn USD end-Nov; PBoC gold 78.94m oz, 25th monthly addition.",
+   "date": "2026-12-07",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261207/632cdf78df0448d893a6e5ca4ddd7f64/c.html",
+   "quote": "3.3841 trillion U.S. dollars",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "B-F1",
+   "claim": "MOFCOM announced export controls on certain legged-robot items effective 29 Dec 2026, citing military dual use; no target country.",
+   "date": "2026-11-30",
+   "source": "MOFCOM spokesperson Q&A",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+   "quote": "相关措施将于12月29日起正式实施。",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "B-F2",
+   "claim": "MOFCOM frames legged-robot controls as non-proliferation; compliant licences will be approved.",
+   "date": "2026-11-30",
+   "source": "MOFCOM spokesperson Q&A",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+   "quote": "对符合规定的申请，中方将予以批准。",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "B-F3",
+   "claim": "MOFCOM on 1 Dec rejected the 30 Nov State/DHS/USTR China business risk advisory as a smear; no countermeasure.",
+   "date": "2026-12-01",
+   "source": "MOFCOM spokesperson Q&A",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a5f8abc362f14cd7bd7703bd8913152c.html",
+   "quote": "中方敦促美方停止出台对中国的单边限制措施，停止对中国的恶意抹黑",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F4",
+   "claim": "3 Dec MOFCOM press conference covered WTO anniversary and overseas-security guide only; no US, export-control, rare-earth or UEL news.",
+   "date": "2026-12-03",
+   "source": "MOFCOM press conference transcript",
+   "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y3r/index.html",
+   "quote": "加入世贸组织是中国对外开放的里程碑",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F5",
+   "claim": "MOFCOM release index 28 Nov-7 Dec shows no rare-earth or unreliable-entity announcement.",
+   "date": "2026-12-07",
+   "source": "MOFCOM news release index",
+   "url": "https://www.mofcom.gov.cn/xwfb/index.html",
+   "quote": "商务部新闻发言人就对部分腿式机器人相关物项实施出口管制答记者问",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F6",
+   "claim": "Background: 16 Nov BIS interim final rule aligns remote-access controls on advanced chips with physical-shipment controls; FR public-inspection doc 2026-23529; no publication or effective date on the release.",
+   "date": "2026-11-16",
+   "source": "BIS press release",
+   "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+   "quote": "remote access to advanced super intelligence (SI) chips and servers",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": true
+  },
+  {
+   "id": "B-F7",
+   "claim": "Background: 17 Nov MOFCOM opposed BIS remote-access measure and threatened countermeasures; none tied to it by 7 Dec.",
+   "date": "2026-11-17",
+   "source": "MOFCOM spokesperson Q&A",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_c9c0beb01b8640d3ba9160b73d315716.html",
+   "quote": "若美方一意孤行，中方将采取反制措施，坚定维护国家主权、安全、发展利益。",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "B-F8",
+   "claim": "Background: 23 Nov NVIDIA reinstated Huang as CEO; foreign-intelligence targeting probe; new National Security and Export Control Committee.",
+   "date": "2026-11-23",
+   "source": "NVIDIA 8-K Ex. 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+   "quote": "the Board is confident that Mr. Huang's reinstatement poses no national security risk.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "B-F9",
+   "claim": "No NVIDIA 8-K filed 24 Nov-7 Dec 2026.",
+   "date": "2026-12-07",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=10",
+   "quote": "2026-11-23",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F10",
+   "claim": "NVIDIA newsroom 1-3 Dec: GTC Washington DC posts only; nothing on China or export controls.",
+   "date": "2026-12-03",
+   "source": "NVIDIA newsroom",
+   "url": "https://nvidianews.nvidia.com/news",
+   "quote": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F11",
+   "claim": "Treasury outbound NPRM (COINS Act) issued 22 Oct 2026, comments due 7 Dec 2026; nothing new in window.",
+   "date": "2026-10-22",
+   "source": "US Treasury",
+   "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+   "quote": "a submission deadline of December 7, 2026",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "B-F12",
+   "claim": "Background: 25 Nov USTR determinations and proposed actions in 14 Section 301 excess-capacity investigations; release 404, coverage unknown.",
+   "date": "2026-11-25",
+   "source": "USTR press release index",
+   "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "quote": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "B-F13",
+   "claim": "USTR releases 28 Nov-7 Dec: supporter statements (2 Dec), robotics trip; nothing on maritime 301; US-China Board of Trade ag working group met 25 Nov.",
+   "date": "2026-12-02",
+   "source": "USTR press release index",
+   "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "quote": "Readout of the First Meeting of the Agricultural Working Group under the Framework of the U.S.-China Board of Trade",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "B-F14",
+   "claim": "SCMP headline only (article 403): mainland investors put net US$1.5bn into HK stocks amid 'AI rout' on 3 Dec; cause unconfirmed.",
+   "date": "2026-12-03",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/business/markets",
+   "quote": "Mainland Chinese investors put net US$1.5b into Hong Kong stocks amid AI rout",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "D-F1",
+   "claim": "CPCA prelim: Nov 2026 passenger car retail 1.693m, -24% y/y, +3% m/m.",
+   "date": "2026-12-03",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+   "quote": "China's passenger car retail sales totaled 1.693 million units in November, according to preliminary data.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "D-F2",
+   "claim": "Nov NEV retail 1.189m (-10% y/y, 11th straight decline); penetration record 70.2%.",
+   "date": "2026-12-03",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+   "quote": "Based on preliminary data, China's passenger NEV retail penetration rate came in at 70.2% in November.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "D-F3",
+   "claim": "Jan-Nov 2026 passenger car retail 16.67m, -22% y/y.",
+   "date": "2026-12-03",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+   "quote": "In the first 11 months of this year, China's cumulative passenger car retail sales stood at 16.67 million units.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "D-F4",
+   "claim": "CPCA expects pre-expiry replacement demand to support December; implies January cliff.",
+   "date": "2026-12-03",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+   "quote": "vehicle replacement demand ahead of the expiration of trade-in subsidies at year-end",
+   "tier": "T3",
+   "kind": "opinion",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "D-F5",
+   "claim": "CPCA Nov NEV wholesale est. +8% y/y on exports; no fundamental domestic demand improvement.",
+   "date": "2026-12-02",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
+   "quote": "the seasonal boost to sales weakened significantly, with no fundamental improvement in demand.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": false
+  },
+  {
+   "id": "D-F6",
+   "claim": "Background: passenger car retail Nov 1-22 984k, -25% y/y.",
+   "date": "2026-11-25",
+   "source": "CnEVPost (CPCA)",
+   "url": "https://cnevpost.com/2026/11/25/china-passenger-nev-retail-sales-nov-1-22/",
+   "quote": "984,000 units from November 1 to 22, down 25% year-on-year",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "D-F7",
+   "claim": "After window: Vanke seeks second extension on 22 Vanke MTN004 (~CNY1.2bn, due 15 Dec), 5% upfront, rest deferred 3y; vote 8 Dec.",
+   "date": "2026-12-05",
+   "source": "Caixin Global",
+   "url": "https://www.caixinglobal.com/2026-12-05/vanke-seeks-second-bond-extension-with-5-upfront-payment-102511933.html",
+   "quote": "Bondholders are scheduled to meet on Dec. 8.",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  },
+  {
+   "id": "D-F8",
+   "claim": "Background: Jan-Oct land-sale receipts -25.8% to CNY1.85trn (year needs checking).",
+   "date": "2026-11-23",
+   "source": "Caixin Global",
+   "url": "https://www.caixinglobal.com/2026-11-23/chinas-fiscal-revenue-returns-to-growth-but-spending-remains-weak-102507832.html",
+   "quote": "land-sale receipts plummeted by 25.8% to 1.85 trillion yuan",
+   "tier": "T2",
+   "kind": "fact",
+   "in_window": false,
+   "verified": false
+  }
+ ],
+ "open_threads": [
+  "Cause of the 3 Dec HK AI rout and any Nvidia/export-control link (T3 only so far)",
+  "RatingDog November PMIs and November credit/TSF",
+  "CRIC top-100 November developer sales",
+  "Vanke 8 Dec bondholder vote and 15 Dec maturity",
+  "CEWC date and 2027 deficit, special-bond and trade-in targets",
+  "USTR 14 Section 301 excess-capacity coverage and rates",
+  "BIS remote-access IFR Federal Register dates (doc 2026-23529); SE Asia data-centre impact",
+  "Korea/Taiwan foreign flows, Korean stabilisation fund, India FPI flows",
+  "HSI/HSCEI weekly closes and the 22,536 vs 25,898 level conflict (price only)",
+  "MSCI November review China deletions",
+  "CSRC long-term funds rules and Central Huijin follow-up to the 27 Nov State Council meeting",
+  "PBoC 25 Nov 500bn outright reverse repo tenor and CNY fixing",
+  "MoF Jan-Oct land-sale revenue year check",
+  "Maritime Section 301 ahead of the 10 Jan 2027 deadline",
+  "MiniMax model on Huawei chips (4 Dec)"
+ ],
+ "verifier_changes": [
+  "No group score at +/-2, so the +/-2 survival test was not triggered. All scores are already within the |1| unsaturated cap and at low confidence.",
+  "Severity for the BIS remote-access IFR lowered from 2 to 1. The page exists and the T1 quote 'remote access to advanced super intelligence (SI) chips and servers' is on it, but the release is dated 16 Nov 2026, outside the 28 Nov-4 Dec window. The Federal Register effective date is still unverified.",
+  "Verified (page exists, in window, quote present): NBS PMI release (dated 1 Dec 09:30, reference period Nov; A-F1/A-F2/A-F3), PBoC OMO No.233 of 1 Dec (A-F5), MOFCOM legged-robot Q&A of 30 Nov (B-F1/B-F2), CnEVPost CPCA 3 Dec (D-F1/D-F4).",
+  "em_asia_other has n_sources 0, so the score is held at 0 with low confidence per the fewer-than-2-sources rule. china (5) and em_broad (2) pass the source-count rule.",
+  "Flagged: the Vanke (5 Dec) and Politburo (7 Dec) severities rest on out-of-window sources, and the MSCI severity is undated. All stay at 1 as watch items.",
+  "Fact IDs prefixed by explorer (A-, B-, D-) to remove duplicate IDs and match the lead's fact_ids.",
+  "Counter-fact search for the 3 Dec HK sell-off could not be run because the shared web-search budget was exhausted. Not required, since no score is at +/-2."
+ ]
+}

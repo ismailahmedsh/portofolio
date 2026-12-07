@@ -1,0 +1,49 @@
+{
+  "pillar_id": "EVT07",
+  "week": "2026-W49",
+  "summary": "No in-window sanctions, export-control, capital-control or venue event moves any mapped group or held line. OFAC acted once (2 Dec, one Iran-related individual) alongside the FinCEN UBL-UAE finding; UK 2 Dec Russia space package names no listed constituent; EU 22nd package not adopted; BIS published no Entity List or chip rule; MOFCOM criticised the remote-access rule without a countermeasure. Watch items: NVDA 10 Jan 2027 affiliates-rule cliff, and unverified IBKR UAE-account permission for SPXS.L and XNAS.L.",
+  "events": [
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "NVDA/semis export-control watch: affiliates-rule stay ends 10 Jan 2027, remote-access IFR in force, MOFCOM 1 Dec rhetoric without countermeasure; no in-window BIS action.",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a5f8abc362f14cd7bd7703bd8913152c.html",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "Resolves on IBKR LSEETF (conid 79000331); UAE-account trading permission unverified.",
+      "url": "https://www.interactivebrokers.com/en/general/education/pdfs/residence-restrictions.php",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Resolves on IBKR LSEETF (conid 555673102); UAE-account trading permission unverified.",
+      "url": "https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "UK 2 Dec Russia space package and OFAC/FinCEN UBL-UAE actions name no FTSE All-World constituent; EU 22nd package not adopted.",
+      "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "No S&P 500 issuer in in-window OFAC/BIS/UK actions; no NYSE closures in window.",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "No in-window LSE closure or issuer notice found (RNS coverage incomplete).",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "pillar_id": "NWS06",
+  "week": "2026-W49",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "healthcare_biotech",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Routine in-window flow: one FDA accelerated approval (Velexbru, T1), two PDUFA slips of 3 months (Vertex povetacicept, Exelixis zanzalintinib), a new acting FDA commissioner (BioSpace T3, verified), and only a sub-$2B bolt-on (Shionogi/F2G). White House index titles show no in-window MFN/Section 232 pharma action. CY2028 MA/Part D rule and IRA cycle-3 prices predate the window (background). No T2 managed-care estimate cuts, so -1 trigger not met; 0, leaning slightly negative.",
+      "falsifier": "-1 if a T2 report dated 28 Nov-4 Dec shows UNH/CVS/HUM/ELV EPS or price-target cuts tied to the CY2028 rule/ADVaNCE MA, an in-window Section 232 pharma proclamation or MFN action, or an adverse AbbVie v. HHS (Botox) ruling. +1 on a T2-confirmed $10B+ pharma M&A wave.",
+      "fact_ids": [
+        "MA:F1",
+        "MA:F2",
+        "MA:F3",
+        "PDUFA:F1",
+        "PDUFA:F2",
+        "PDUFA:F3",
+        "PDUFA:F4",
+        "PDUFA:F5"
+      ],
+      "n_sources": 5
+    },
+    {
+      "group": "utilities_realestate",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Only substantive in-window T1 evidence is the Treasury bear move (10y 4.93% to 5.08%, 30y to 5.42%, 30 Nov-3 Dec), a valuation headwind for utilities and REITs. The policy de-rating thesis rests on pre-window T3 background and in-window T3 opinion on PJM's mega-queue (verified); a Texas PUC large-load-pays approval cuts the other way. No T2 confirmation or PJM auction delay; 0, leaning negative.",
+      "falsifier": "-1 if Reuters/Bloomberg attribute utility/IPP weakness to state data-centre curbs or FERC/PJM action, PJM delays the 9-15 Dec 2028/29 auction, or a T2 read shows REIT/utility de-rating with the 10y above 5%. Toward neutral/positive if the 10y falls back below 4.9% and the auction clears on schedule near the cap.",
+      "fact_ids": [
+        "UTL:F1",
+        "UTL:F2",
+        "UTL:F3",
+        "UTL:F4",
+        "UTL:F5",
+        "UTL:F6"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "consumer",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Two independent in-window T1 sources (both re-verified): Salesforce US Cyber Week online sales $83.5B, +4.8% y/y (just under ~5-6% forecast) on US discounts 4pts deeper at 35%; NRF record 219.7M shoppers but spend per shopper only ~+2.6%. Volume bought with markdowns points to Q4 gross-margin pressure, but top line is in line, not a miss. Diesel still ~+46% y/y but falling two weeks; gasoline relief helps real incomes. TSLA/AMZN (XLY heavyweights) not covered. Net 0, leaning slightly negative on margins. Confidence capped to low (pillar unsaturated).",
+      "falsifier": "-1 if early-December retailer guidance (DG, DLTR, Five Below, Lululemon) cuts margins citing markdowns or freight, Adobe/Mastercard show US growth clearly below 4%, or TSLA November deliveries / AMZN holiday commentary are weak. +1 if Adobe/Mastercard show US Cyber Week above +6% with stable margins or TSLA deliveries clearly beat.",
+      "fact_ids": [
+        "CYB:F1",
+        "CYB:F2",
+        "CYB:F3",
+        "CYB:F5",
+        "CYB:F6",
+        "CYB:F9",
+        "CYB:F10"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "us_factor_dividend",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window evidence on SCHD/VYM flows or Q4 distributions (Schwab 403, search budget exhausted). BLS November payrolls -6k with -78k revisions (re-verified) mildly favours defensives, but unemployment fell to 4.0% and wages +3.0% y/y argue against recession rotation. BLS falling unemployment conflicts with MAC01 Sahm 'ON' label (-0.03): flag-definition issue. Only one valid source, so 0 with low confidence by rule.",
+      "falsifier": "+/-1 if two in-window sources show sustained SCHD/VYM inflows or a clear post-payrolls rotation into value/defensives (+), or large dividend-ETF outflows or a dividend cut at a top holding (-).",
+      "fact_ids": [
+        "DIV:F1",
+        "DIV:F2",
+        "DIV:F3",
+        "DIV:F4"
+      ],
+      "n_sources": 1
+    }
+  ],
+  "severities": [
+    {
+      "target": "US managed care (UNH, CVS, HUM, ELV) - Medicare Advantage line",
+      "severity": 1,
+      "issue": "Watch: CY2028 proposed rule adds mandatory ADVaNCE MA model (shadow risk-adjustment test from 2029), drops Star Ratings reward factor, requires MA plans to enforce MFPs for Part B drugs. Proposed only; no in-window T2 estimate cuts verified. Rule dated pre-window.",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug",
+      "date": "2026-11-20"
+    },
+    {
+      "target": "US FDA governance (healthcare_biotech review timing)",
+      "severity": 1,
+      "issue": "Another acting commissioner (Brenner replaces Diamantas; verified 2 Dec). Two late-2026 PDUFA dates slipped 3 months (Vertex povetacicept to 28 Feb 2027; Exelixis zanzalintinib to 3 Mar 2027).",
+      "url": "https://www.biospace.com/business/fda-names-new-temp-leader-summit-rebounds-from-rejection-vertex-hit-with-delay",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "US utilities and REITs: rate sensitivity",
+      "severity": 1,
+      "issue": "Treasury 10y rose 4.93% to 5.08% (30 Nov-3 Dec), 30y 5.42%: direct valuation headwind. T2 market read pending.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "PJM-exposed IPPs (Vistra, Constellation, Talen) and PJM wires utilities",
+      "severity": 1,
+      "issue": "PJM large-load reform proposes a combined annual queue whose first cycle would not finish until 2029 (verified, opinion piece); pending at FERC. Post-midterm officials promising to rein in data centres; no enacted PJM-state moratorium confirmed.",
+      "url": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "US discretionary retailers (XLY ex-AMZN/TSLA)",
+      "severity": 1,
+      "issue": "Cyber Week US online +4.8% on discounts 4pts deeper (35%) (verified); NRF spend per shopper ~+2.6%; diesel +46% y/y. Watch Q4 gross margins.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "MAC01 Sahm flag (defensive-rotation driver)",
+      "severity": 1,
+      "issue": "BLS unemployment falling (4.2/4.1/4.0%, Sep-Nov) yet MAC01 shows Sahm -0.03 marked ON; reconcile flag definition before it drives any defensive tilt.",
+      "url": "https://www.bls.gov/news.release/empsit.t01.htm",
+      "date": "2026-12-04"
+    }
+  ],
+  "facts": [
+    {
+      "id": "MA:F1",
+      "claim": "CMS issued the CY2028 MA/Part D proposed rule (CMS-4214-P2): mandatory ADVaNCE MA CMMI model from 2029 with shadow risk-adjustment test, Star Ratings cut to 15 measures with reward factor removed, MA plans to enforce MFPs for certain Part B drugs.",
+      "date": "2026-11-20",
+      "source": "CMS fact sheet",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug",
+      "quote": "aims to revitalize competition in MA and Part D and give beneficiaries more meaningful choices",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "MA:F2",
+      "claim": "CMS announced negotiated Medicare prices for 13 high-cost drugs effective 2028 (IRA cycle 3); background, seen as newsroom listing only.",
+      "date": "2026-11-23",
+      "source": "CMS newsroom listing",
+      "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+      "quote": "Lower negotiated prices for 13 high-cost drugs, effective 2028",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "MA:F3",
+      "claim": "whitehouse.gov presidential actions index shows no pharma/MFN/Section 232 pharma action 28 Nov-4 Dec 2026 (titles only; negative evidence).",
+      "date": "2026-12-04",
+      "source": "whitehouse.gov presidential actions index",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "quote": "National Pearl Harbor Remembrance Day, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F1",
+      "claim": "FDA granted accelerated approval to Deciphera's Velexbru (tirabrutinib) for relapsed primary CNS lymphoma.",
+      "date": "2026-12-03",
+      "source": "US FDA press announcement",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "quote": "granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F2",
+      "claim": "Shionogi to acquire F2G for $800M upfront plus up to $750M CVRs (~$1.55B total); small bolt-on.",
+      "date": "2026-12-01",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/business/shionogi-buys-antifungal-partner-for-up-to-1-6b-expanding-infectious-disease-portfolio",
+      "quote": "Shionogi is buying out partner F2G, a U.K.-based biotech developing a new class of antifungal medicines",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F3",
+      "claim": "FDA extended Vertex povetacicept (IgAN) BLA review by 3 months to 28 Feb 2027 (major amendment).",
+      "date": "2026-11-30",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months",
+      "quote": "Vertex's kidney era delayed as FDA extends povetacicept review by 3 months",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F4",
+      "claim": "Sara Brenner returns as acting FDA commissioner replacing Kyle Diamantas; analysts expect continued churn.",
+      "date": "2026-12-02",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/business/fda-names-new-temp-leader-summit-rebounds-from-rejection-vertex-hit-with-delay",
+      "quote": "Sara Brenner will be the next in what analysts believe could be a long line of acting FDA commissioners.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "PDUFA:F5",
+      "claim": "RTTNews FDA calendar: Exelixis zanzalintinib PDUFA (3 Dec) extended to 3 Mar 2027; Cogent, Roche giredestrant, PolyPid approved early 23-24 Nov. Page dated after window.",
+      "date": "2026-12-07",
+      "source": "RTTNews FDA calendar",
+      "url": "https://www.rttnews.com/corpinfo/fdacalendar.aspx",
+      "quote": "the FDA notified the company that it is extending the decision date by 3 months to March 3, 2027",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F6",
+      "claim": "FDA novel approvals 2026 lists Welgemda (23 Nov) and Ekitna (24 Nov), just before window.",
+      "date": "2026-11-24",
+      "source": "US FDA Novel Drug Approvals 2026",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "quote": "| 56. | Welgemda | ribitol | 11/23/2026 | To treat limb-girdle muscular dystrophy type 2I/R9 |",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "PDUFA:F7",
+      "claim": "EMA CHMP December meeting 7-10 Dec 2026; agenda published 7 Dec; no highlights yet (post-window).",
+      "date": "2026-12-07",
+      "source": "EMA",
+      "url": "https://www.ema.europa.eu/en/committees/chmp/chmp-agendas-minutes-highlights",
+      "quote": "Agenda of the CHMP meeting 7-10 December 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "UTL:F1",
+      "claim": "US Treasury 10y par yield rose from 4.93% (30 Nov) to 5.08% (3 Dec); 30y 5.31% to 5.42%.",
+      "date": "2026-12-03",
+      "source": "US Treasury Daily Par Yield Curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "quote": "12/03/2026,4.29,4.30,4.35,4.34,4.45,4.52,4.71,4.86,4.89,4.92,4.99,5.08,5.47,5.42",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "UTL:F2",
+      "claim": "Baseline: 10y 4.93% on 30 Nov and 4.94% on 27 Nov.",
+      "date": "2026-11-30",
+      "source": "US Treasury Daily Par Yield Curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "quote": "11/30/2026,4.28,4.29,4.31,4.32,4.40,4.50,4.64,4.74,4.74,4.76,4.83,4.93,5.35,5.31",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "UTL:F3",
+      "claim": "PJM proposed combined annual 'mega queue' for generation and large loads; first cycle would not finish until 2029 (opinion, CEBA).",
+      "date": "2026-12-01",
+      "source": "Utility Dive (opinion)",
+      "url": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
+      "quote": "And the first cycle would not finish until 2029.",
+      "tier": "T3",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "UTL:F4",
+      "claim": "Texas PUC approved El Paso Electric $500M gas plant for a Meta data centre, Meta paying all costs.",
+      "date": "2026-12-04",
+      "source": "Utility Dive",
+      "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+      "quote": "The approval requires Meta to pay for all costs associated with the plant.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "UTL:F5",
+      "claim": "Background: Q3 utility executives sought to reassure investors after midterm winners promised to rein in data centres; no sell-off quantified.",
+      "date": "2026-11-25",
+      "source": "Utility Dive",
+      "url": "https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/",
+      "quote": "promising to rein in data centers",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "UTL:F6",
+      "claim": "Background: Vistra CEO called for guardrails on data-centre development; no PJM-state moratorium cited.",
+      "date": "2026-11-24",
+      "source": "Utility Dive",
+      "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
+      "quote": "there has to be some guardrails on this development",
+      "tier": "T3",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F1",
+      "claim": "Salesforce: Cyber Week 2026 global online sales record $352.4B, +4.7% y/y.",
+      "date": "2026-12-03",
+      "source": "Salesforce press release",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "quote": "spent a record $352.4 billion in global online sales (up 4.7% year over year)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F2",
+      "claim": "Salesforce: US Cyber Week online sales $83.5B, +4.8% y/y, slightly below ~5-6% forecast.",
+      "date": "2026-12-03",
+      "source": "Salesforce press release",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "quote": "$83.5 billion in the U.S. (up 4.8% year over year)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "CYB:F3",
+      "claim": "Salesforce: average discounts 35% US (+4pts) and 31% global.",
+      "date": "2026-12-03",
+      "source": "Salesforce press release",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "quote": "Average discount rates climbed to 31% globally (up 3% year over year) and 35% in the U.S. (up 4% year over year)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "CYB:F4",
+      "claim": "Salesforce: AI agents influenced $77.5B of Cyber Week spend.",
+      "date": "2026-12-03",
+      "source": "Salesforce press release",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "quote": "influencing nearly $1 in every $4 spent online during Cyber Week, or $77.5 billion",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F5",
+      "claim": "NRF/Prosper: record 219.7M shoppers Thanksgiving-Cyber Monday vs 202.9M last year.",
+      "date": "2026-12-01",
+      "source": "NRF press release",
+      "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend",
+      "quote": "The figure surpasses the previous record of 202.9 million set last year.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "CYB:F6",
+      "claim": "NRF: average weekend spend $346.73 vs $337.86 (~+2.6%).",
+      "date": "2026-12-01",
+      "source": "NRF press release",
+      "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend",
+      "quote": "Consumers spent $346.73 on average on holiday-related purchases during the Thanksgiving weekend",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "CYB:F7",
+      "claim": "NRF: record 154.3M in-store shoppers, 132M online.",
+      "date": "2026-12-01",
+      "source": "NRF press release",
+      "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend",
+      "quote": "A record 154.3 million consumers shopped in stores over the Thanksgiving holiday weekend.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F8",
+      "claim": "Background: NRF forecast Nov-Dec 2026 holiday sales +4.2% to $1.013T.",
+      "date": "2026-10-15",
+      "source": "NRF press release",
+      "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient",
+      "quote": "total spending of $1.013 trillion",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F9",
+      "claim": "EIA: US diesel $5.474/gal on 30 Nov, -$0.221 w/w, +$1.716 y/y (~+46%); second weekly decline.",
+      "date": "2026-11-30",
+      "source": "US EIA Gasoline and Diesel Fuel Update",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/",
+      "quote": "U.S. | 5.937 | 5.695 | 5.474 | 1.934 | 1.716 | -0.221",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "CYB:F10",
+      "claim": "EIA: US regular gasoline $3.505/gal on 30 Nov, -$0.137 w/w, +$0.520 y/y.",
+      "date": "2026-11-30",
+      "source": "US EIA Gasoline and Diesel Fuel Update",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/",
+      "quote": "U.S. | 3.805 | 3.642 | 3.505 | 0.471 | 0.520 | -0.137",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "DIV:F1",
+      "claim": "BLS November 2026 payrolls -6,000; unemployment 4.0%.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "Total nonfarm payroll employment was essentially unchanged in November (-6,000),",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "DIV:F2",
+      "claim": "Sep/Oct payrolls revised down a combined 78k (Sep +60k to +3k; Oct +165k to +144k).",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "from +165,000 to +144,000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "DIV:F3",
+      "claim": "Unemployment rate path 4.5% (Nov 2025), 4.2%/4.1%/4.0% (Sep-Nov 2026); Sahm trigger not approached on BLS data.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation Table A-1",
+      "url": "https://www.bls.gov/news.release/empsit.t01.htm",
+      "quote": "Unemployment rate 4.3 3.9 3.8 4.5 4.1 4.1 4.2 4.1 4.0",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    },
+    {
+      "id": "DIV:F4",
+      "claim": "Average hourly earnings +0.2% m/m, +3.0% y/y.",
+      "date": "2026-12-04",
+      "source": "BLS Employment Situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "quote": "Over the past 12 months, average hourly earnings have increased by 3.0 percent.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "DIV:F5",
+      "claim": "NVIDIA newsroom 1-3 Dec showed only blogs/interviews around GTC Washington DC (off-pillar; not used in scoring).",
+      "date": "2026-12-02",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news",
+      "quote": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_rechecked"
+    }
+  ],
+  "open_threads": [
+    "Managed-care T2 estimate or price-target cuts after the CY2028 MA/Part D rule (healthcare -1 trigger)",
+    "Section 232 pharma tariff and MFN actions beyond White House titles (commerce.gov, CMS Innovation Center)",
+    "AbbVie v. HHS (Botox) ruling status",
+    "Large-cap pharma M&A wave (T2 sweep)",
+    "EMA CHMP 7-10 Dec outcomes (post-window, highlights ~11 Dec)",
+    "PJM 2028/29 auction on schedule 9-15 Dec or delayed; FERC December action on PJM large-load",
+    "T2 confirmation of utility/IPP sell-off driver; REIT reaction to 10y above 5%",
+    "State data-centre moratoria and PUC large-load tariffs after the midterms",
+    "Adobe and Mastercard Cyber Week actuals; retailer guidance on markdowns and diesel pass-through; TSLA and AMZN developments",
+    "SCHD/VYM flows and Q4 distributions",
+    "MAC01 Sahm 'ON' label vs falling BLS unemployment: reconcile flag definition",
+    "S&P 500 December rebalance and Nasdaq-100 reconstitution (likely announced after window)"
+  ],
+  "verifier_changes": [
+    "No +/-2 scores and no severity >=2 in lead result; no downgrades of those types required.",
+    "Spot-checked 5 cited URLs (Salesforce 3 Dec, NRF 1 Dec, BLS 4 Dec, BioSpace 2 Dec, Utility Dive 1 Dec): all exist, dated in window, quoted text present.",
+    "consumer: confidence medium -> low (pillar unsaturated; confidence cap at low).",
+    "us_factor_dividend: n_sources=1 (<2 valid dated sources) -> confirmed score 0, confidence low.",
+    "Fact IDs namespaced by thread prefix (MA, PDUFA, UTL, CYB, DIV) to resolve duplicate F1..Fn ids in lead output.",
+    "Flagged out-of-window facts: PDUFA:F5 (RTTNews page dated 7 Dec) and PDUFA:F7 (EMA, 7 Dec) are post-window; MA:F1/F2, PDUFA:F6, UTL:F5/F6, CYB:F8 are pre-window background.",
+    "DIV:F5 (NVIDIA newsroom) is off-pillar; retained in facts but excluded from scoring.",
+    "DIV:F2 quote replaced with on-page revision text ('from +165,000 to +144,000') since original quote did not support the revision claim."
+  ]
+}

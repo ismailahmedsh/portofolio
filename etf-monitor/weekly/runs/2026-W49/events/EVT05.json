@@ -1,0 +1,56 @@
+{
+  "pillar_id": "EVT05",
+  "week": "2026-W49",
+  "summary": "No adverse in-window issuer, custodian or counterparty event. IBKR filed no 8-K. Vanguard filed only NAV notices. There was no depositary sanction. S&P kept SocGen and BNP on Stable outlooks after the France outlook cut. Watch items at severity 1: IBKR (unverified gaps), the unread Xtrackers notice of 1 Dec on XNAS.L, and the SPXS swap counterparties.",
+  "events": [
+    {
+      "target": "IBKR",
+      "severity": 1,
+      "issue": "Watch. No 8-K in the window (latest 2026-10-15, verified). The only in-window filing is a routine director Form 4 on 2 Dec. November metrics, enforcement or ratings, and the entity and protection scheme for a UAE resident are unverified.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=8-K&dateb=&owner=include&count=20",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Watch. The Xtrackers (IE) plc 'Important Notice to Shareholders' of 1 Dec is unread. A DWS to Deutsche AM rebrand is live, so the notice may be a rename.",
+      "url": "https://www.londonstockexchange.com/stock/XNAS/xtrackers/company-page",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "Watch. Swap counterparties are unnamed. S&P kept SocGen (01/12) and BNP (30/11) on Stable outlooks after the France outlook cut (verified). Moody's on SocGen and Fitch on BNP stay Negative from before the window.",
+      "url": "https://investors.societegenerale.com/en/financial-non-financial-information/ratings/credit-ratings",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Only daily NAV RNS from 30 Nov to 4 Dec. No change of service provider.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "No CBI, FCA, CSSF or SEC depositary sanction. The CBI fine on Cantor Fitzgerald Ireland (EUR 1.27m, verified) does not involve a depositary.",
+      "url": "https://www.centralbank.ie/news/article/press-release-central-bank-takes-enforcement-action-against-cantor-fitzgerald-ireland-limited-breaches-of-remuneration-rules-3-december-2026",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Not verified. No evidence of an incident.",
+      "url": "https://www.londonstockexchange.com/resources/service-announcements?serviceAnnouncements_year=2026",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "NAV notices only, or no announcements, in the window. EQQU, FWRA, CSPX and SPY5 were not checked.",
+      "url": "https://www.investegate.co.uk/company/CNDX",
+      "date": "2026-12-04"
+    }
+  ]
+}

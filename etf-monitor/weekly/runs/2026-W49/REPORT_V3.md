@@ -92,10 +92,56 @@ Same months for the fund and its underlying index. After-tax return deducts 30% 
 | MAC01 Recession indicators | 10y-3m +0.67 pts; inverted 0 of last 6 months; Sahm -0.03 | ON |
 | MAC02 Credit stress | HY spread 3.55% (3m +0.87); Baa-10y 1.52 | off |
 | MAC03 Volatility (execution only) | VIX 23.9, VIX/VIX3M 0.99 | off |
-| MAC04 Real rates and inflation | 10y TIPS 2.95% (3m +0.53); core CPI 3m ann. 3.7% vs 12m 2.9% | ON |
-| MAC05 Dollar and AED peg | broad dollar 3m +4.4%; AED/USD 3.6729 (peg 3.6725) | ON |
+| MAC04 Real rates and inflation | 10y TIPS 2.90% (3m +0.47); core CPI 3m ann. 3.7% vs 12m 2.9% | off |
+| MAC05 Dollar and AED peg | broad dollar 3m +5.5%; AED/USD 3.6729 (peg 3.6725) | ON |
 | MAC06 Stock-bond correlation | 1-year daily SPY/IEF correlation +0.15 | ON |
 | MAC07 Oil and growth shock | oil 98.3 USD, 3m +2.4% | off |
 | MAC08 Financial conditions | NFCI -0.41 | off |
 | MAC09 Market drawdown, trend and breadth | world -7.6% from high (-7.6% from 52-week high); below 10-month average; 12-1 return +7.8%; equal-weight vs S&P 500 6m +7.0% | off |
-| MAC10 Regime count | 4 of 9 flags on (policy-uncertainty flag off) | ON |
+| MAC10 Regime count | 3 of 9 flags on (policy-uncertainty flag off) | off |
+
+## News view N (display only; 50 neutral, 25-75)
+
+| Fund group | N |
+|---|---|
+| asia_dev_other | 37.5 |
+| em_asia_other | 43.8 |
+| mena_gulf | 43.8 |
+| govt_bonds | 54.2 |
+| em_broad | 47.9 |
+| tech_ai_semis | 48.8 |
+| global_equity | 50.0 |
+| us_large_broad | 50.0 |
+| developed_ex_us | 50.0 |
+| gold_precious | 50.0 |
+| credit_bonds | 50.0 |
+| utilities_realestate | 50.0 |
+| us_small_mid_value | 50.0 |
+| us_factor_dividend | 50.0 |
+| materials_mining_metals | 50.0 |
+| financials | 50.0 |
+| industrials_defense_infra | 50.0 |
+| consumer | 50.0 |
+| healthcare_biotech | 50.0 |
+| europe | 50.0 |
+| japan | 50.0 |
+| china | 50.0 |
+| india | 50.0 |
+| latam | 50.0 |
+| energy_oil | 50.0 |
+| commodities_broad | 50.0 |
+| clean_energy_thematic | 50.0 |
+| sp500_premium_income | 50.0 |
+| ndx100_premium_income | 50.0 |
+| global_premium_income | 50.0 |
+
+Your sleeves: world 50.0, sp500 50.0, ndx100 49.3. News moves no money until REC08 passes (104 weeks of log).
+
+## Structural events on lines
+
+- VWRA.L: EVT01 severity 0: NAV RNS only. The Investor Choice notice covers proxy voting only.; EVT02 severity 0: Vanguard Funds plc Investor Choice Programme addendum: pass-through proxy voting only (about Mar-Jun 2027); no fee/dealing change; addendum not yet posted.; EVT02 severity 1: 10 Dec 2026 AGM Special Resolution 3 (UCITS VI liquidity tools): enabling only; actual tools (ADL, swing pricing) will appear in the post-AGM prospectus; existing 10% primary-market gate kept. Watch.; EVT04 severity 1: Indonesia constituents in FTSE All-World (VWRA.L): FTSE deletes HSC Indonesian securities 21 Dec; status unchanged; MSCI Standalone decision by June 2027. Immaterial to the line.; EVT04 severity 0: VWRA.L / Vanguard Funds plc: AGM 10 Dec routine; no fee or benchmark change; Investor Choice governance only.; EVT05 severity 0: Only daily NAV RNS from 30 Nov to 4 Dec. No change of service provider.; EVT06 severity 0: No in-window change to Irish fund tax for non-residents. Finance (No. 2) Bill 2026 still pending (Seanad Second Stage 8 Dec); s.739D(6) change only adds an Irish individual-investment-account category. VWRA RNS in window were NAV-only.; EVT07 severity 0: No in-window LSE closure or issuer notice found (RNS coverage incomplete).; EVT09 severity 0: Only routine NAV RNS 30 Nov-4 Dec (verified). VIX term structure did not block the December order.
+- FWRA.L: EVT01 severity 1: Third round with the shareholder notice unverified. Only the 1 Dec NAV RNS is visible.
+- SPXS.L: EVT01 severity 0: No in-window notice. The swap-counterparty list is unverified.; EVT02 severity 1: Watch: no in-window notice, TER 0.05% unchanged; swap fee, counterparties and realised 2026 TD vs SPY5/CSPX not verified from a primary source.; EVT04 severity 0: SPXS.L / S&P 500 same-index substitutes: Routine quarterly rebalance (LNG, ROIV in; ARE, MOS out) effective 21 Dec; no SPXS notice; HMRC reporting status confirmed.; EVT05 severity 1: Watch. Swap counterparties are unnamed. S&P kept SocGen (01/12) and BNP (30/11) on Stable outlooks after the France outlook cut (verified). Moody's on SocGen and Fitch on BNP stay Negative from before the window.; EVT07 severity 1: Resolves on IBKR LSEETF (conid 79000331); UAE-account trading permission unverified.
+- CNDX.L: EVT09 severity 0: Only routine NAV RNS 30 Nov-4 Dec.
+- XNAS.L: EVT01 severity 1: An 'Important notice to shareholders Xtrackers (IE) plc' RNS on LSE at 09:55 on 1 Dec (page verified). The body is not visible and no funds are named. Investegate's full 1 Dec scan does not list it, which is a conflict. Watch until the notice text is read on etf.dws.com.; EVT02 severity 0: TER unchanged at 0.20%; cheapest same-index lines (UBS, Amundi Core 0.13%) 7 bp cheaper, below trigger. DWS notice not located.; EVT04 severity 1: XNAS.L and NDX substitutes (CNDX, EQQU, QQQM, QQQ): Nasdaq confirms ANT joins NDX via Fast Entry effective 21 Dec; full reconstitution and capping results 11 Dec. Same-index group unchanged.; EVT04 severity 0: XNAS.L (Xtrackers Nasdaq 100 UCITS ETF 1C): 1 Dec Xtrackers (IE) plc index-change EGM notices attributed by DWS to Genomic Healthcare and Innovation funds, not XNAS; RNS body unread.; EVT05 severity 1: Watch. The Xtrackers (IE) plc 'Important Notice to Shareholders' of 1 Dec is unread. A DWS to Deutsche AM rebrand is live, so the notice may be a rename.; EVT07 severity 1: Resolves on IBKR LSEETF (conid 555673102); UAE-account trading permission unverified.; EVT08 severity 1: Watch. Anthropic fast entry effective 21 Dec (Nasdaq T1, 3 Dec). Full reconstitution results come 11 Dec. NVDA governance overhang affects the largest constituent.
+- ACWD.L: EVT01 severity 0: Issuer is SSGA SPDR ETFs Europe I PLC. No notices in the window.

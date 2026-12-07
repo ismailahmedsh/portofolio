@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT09",
+  "week": "2026-W49",
+  "summary": "Deposit-week execution was clear: verified Cboe closes put VIX/VIX3M at 0.90-0.96 on Dec 1-4 (below the 1.05 trigger), VWRA RNS routine, central-bank cluster after the window. All group scores 0, low confidence (unsaturated). NVDA at severity 2 on its own verified NT 10-Q (ICFR non-reliance, export-control review): block new buying, no sell. Watches at 1: engine VIX/VIX3M date-join bug, FOMC/CPI week if funding slipped, US withholding/estate exposure. 871(m) risk withdrawn (Notice 2026-61).",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 2,
+      "issue": "Verified T1: NVIDIA Form 12b-25 (NT 10-Q) dated 2026-12-04: 10-Q for quarter ended Oct 25 is late due to the Board investigation (CEO relationship with a former Megaspeed executive) and newly identified material weaknesses; on Dec 3 FY2026 ICFR conclusion and PwC ICFR report 'should no longer be relied upon'; 'the investigation is reviewing whether there have been violations of export control rules.' No SEC/DOJ action named; no misstatement of prior financials. Blocks new NVDA buying under the severity-2 rule; not a sell instruction.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "NVDA",
+      "severity": 0,
+      "issue": "$0.25/share, record Dec 2 (ex-date inferred same day under T+1), payable Dec 23; 30% US withholding.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "date": "2026-11-17"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Engine MAC03 (v3/engine_v3.py line 174): VIX and VIX3M not date-aligned before the ratio (Cboe has a Nov 26 VIX row, no VIX3M). W49 reading 0.99 reflects Nov 27 (23.76/23.82), stale vs Dec 1-4 (0.90-0.96). Code flags at >1.00, plan trigger is 1.05.",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Only routine NAV RNS 30 Nov-4 Dec (verified). VIX term structure did not block the December order.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "CNDX.L",
+      "severity": 0,
+      "issue": "Only routine NAV RNS 30 Nov-4 Dec.",
+      "url": "https://www.investegate.co.uk/company/CNDX",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "SPXS.L/EQQU.L/XNAS.L/CSPX.L/FWRA.L and LSE/IBKR venues: Unchecked (generic RNS feed, LSE page did not render, IBKR status 403). No adverse evidence found.",
+      "url": "https://www.investegate.co.uk/company/SPXS",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Synthetic UCITS US equity lines (871(m)): Withdrawn: IRS Notice 2026-61 (verified) extends delta-one and QDD good-faith relief through 2028.",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "date": "2026-09-21"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Watch, unchanged: 30% dividend withholding and US situs estate tax above US$60k; no in-window IRS change.",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-39.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "US macro calendar (FOMC Dec 8-9, CPI Dec 10): Watch: if the VWRA.L order slipped past Dec 4 it lands in the FOMC/CPI week. Hike-pricing reports and a 'Fed chair testimony selloff' are unverified (no testimony on the Fed's official list).",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "date": "2026-12-09"
+    }
+  ]
+}

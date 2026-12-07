@@ -1,0 +1,98 @@
+{
+ "pillar_id": "EVT01",
+ "week": "2026-W49",
+ "summary": "No structural fund corporate action (closure, merger, delisting or class loss) was confirmed on any held or chosen line between 28 Nov and 4 Dec 2026. NVDA is on watch at severity 1: a T1 NT 10-Q shows ICFR material weaknesses and no misstatement, with the 10-Q due about 9 Dec. XNAS is on watch at severity 1: an Xtrackers (IE) plc shareholder notice was posted 1 Dec, but its text is unread. FWRA is on watch at severity 1 with its notice unverified. Index rebalances (S&P 500, NDX with Anthropic, MSCI, FTSE) are routine.",
+ "events": [
+  {
+   "target": "NVDA",
+   "severity": 1,
+   "issue": "Watch. The T1 NT 10-Q (verified) shows a late 10-Q, ICFR material weaknesses, non-reliance on the FY26 ICFR conclusion and no misstatement, with filing intended by about 9 Dec. There is no listing or structural event. It goes to 2 on a missed deadline with a Nasdaq deficiency notice, or on a restatement.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 1,
+   "issue": "An 'Important notice to shareholders Xtrackers (IE) plc' RNS on LSE at 09:55 on 1 Dec (page verified). The body is not visible and no funds are named. Investegate's full 1 Dec scan does not list it, which is a conflict. Watch until the notice text is read on etf.dws.com.",
+   "url": "https://www.londonstockexchange.com/en/news/article/important-notice-to-shareholders-xtrackers-ie-plc/1633-74-dd-70-b9-43458a",
+   "date": "2026-12-01"
+  },
+  {
+   "target": "FWRA.L",
+   "severity": 1,
+   "issue": "Third round with the shareholder notice unverified. Only the 1 Dec NAV RNS is visible.",
+   "url": "https://www.londonstockexchange.com/en/news/article/net-asset-value-s/096d-0a-50-0d-20-43299f",
+   "date": "2026-12-01"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "NAV RNS only. The Investor Choice notice covers proxy voting only.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "SPXS.L",
+   "severity": 0,
+   "issue": "No in-window notice. The swap-counterparty list is unverified.",
+   "url": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-sp-500-ucits-etf-acc.html",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "ACWD.L",
+   "severity": 0,
+   "issue": "Issuer is SSGA SPDR ETFs Europe I PLC. No notices in the window.",
+   "url": "https://www.investegate.co.uk/company/ACWD",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "ACWI",
+   "severity": 0,
+   "issue": "Annual 497J prospectus refresh only (30 Nov).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526481391/d873097d497j.htm",
+   "date": "2026-11-30"
+  },
+  {
+   "target": "VT",
+   "severity": 0,
+   "issue": "No 497, N-14 or 8-K filings from 20 Nov to 7 Dec.",
+   "url": "https://data.sec.gov/submissions/CIK0000857489.json",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "QQQ",
+   "severity": 0,
+   "issue": "Routine N-CSR and NPORT-P only.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067839&type=&dateb=&owner=include&count=40",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "SPY",
+   "severity": 0,
+   "issue": "SSGA rebrand only.",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-sp-500-etf-trust-spy",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "Routine S&P 500 rebalance: LNG and ROIV in, ARE and MOS out, effective 21 Dec (verified).",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "ndx100",
+   "severity": 0,
+   "issue": "Routine: Anthropic Fast Entry into NDX effective 21 Dec; reconstitution results on 11 Dec.",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+   "date": "2026-12-03"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Irish UCITS tax and venue for a non-resident: the Finance (No. 2) Bill is unenacted and resident-only, and the US$60k NRA estate threshold is unchanged.",
+   "url": "https://kpmg.com/ie/en/insights/tax/finance-bill-2026/investment-funds-life-assurance.html",
+   "date": "2026-10-20"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "pillar_id": "EVT04",
+  "week": "2026-W49",
+  "summary": "Verified: Nvidia's 4 Dec NT 10-Q (ICFR material weaknesses, non-reliance on prior control opinions, Taiwan export review) is the only severity-2 event; it blocks new NVDA buys until a clean 10-Q. Index events (S&P 500 rebalance, ANT Nasdaq-100 fast entry, GICS changes deferred to 2028, FTSE/MSCI scheduled reviews) are routine. tech_ai_semis -1 low; us_large_broad and global_equity 0 low.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 2,
+      "issue": "NVDA (held; top weight in VWRA, SPXS, XNAS): T1 NT 10-Q (4 Dec, verified on EDGAR): Q3 FY2027 10-Q late, extension to ~9 Dec; ICFR material weaknesses; FY2026 ICFR conclusions (management and PwC) and Q1/Q2 disclosure-controls conclusions 'should no longer be relied upon'. No restatement, no Item 4.02. Blocks new NVDA buys until a clean 10-Q is filed.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "NVDA export-control exposure (Taiwan shipments; board probe): Re-evaluating controlled-product shipments in Taiwan; potential export fines named; board probe since 8 Nov covers export-control violations.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "tech_ai_semis",
+      "severity": 1,
+      "issue": "US semis China sales (NDAA chip package): Bloomberg: Senate Banking chair signed off on attaching AI Overwatch, Chip Security and MATCH acts to the NDAA; text unpublished, votes pending.",
+      "url": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "XNAS.L and NDX substitutes (CNDX, EQQU, QQQM, QQQ): Nasdaq confirms ANT joins NDX via Fast Entry effective 21 Dec; full reconstitution and capping results 11 Dec. Same-index group unchanged.",
+      "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+      "date": "2026-12-03"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "Anthropic PBC (ANT) single-name supply: Up to 303m shares unlock 15 Dec per secondary account (424B4 unverified); partly offset by ~$12.7bn NDX passive demand.",
+      "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+      "date": "2026-11-27"
+    },
+    {
+      "target": "tech_ai_semis",
+      "severity": 1,
+      "issue": "GICS-based sector ETFs / tech_ai_semis definition: Final GICS changes confirmed but deferred to 2028; impacted-company lists due January 2027.",
+      "url": "https://press.spglobal.com/2026-11-30-S-P-DOW-JONES-INDICES-AND-MSCI-ANNOUNCE-REVISIONS-TO-THE-GLOBAL-INDUSTRY-CLASSIFICATION-STANDARD-GICS-R-STRUCTURE-IN-2028",
+      "date": "2026-11-30"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 1,
+      "issue": "Indonesia constituents in FTSE All-World (VWRA.L): FTSE deletes HSC Indonesian securities 21 Dec; status unchanged; MSCI Standalone decision by June 2027. Immaterial to the line.",
+      "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622482",
+      "date": "2026-11-13"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "SPXS.L / S&P 500 same-index substitutes: Routine quarterly rebalance (LNG, ROIV in; ARE, MOS out) effective 21 Dec; no SPXS notice; HMRC reporting status confirmed.",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "VWRA.L / Vanguard Funds plc: AGM 10 Dec routine; no fee or benchmark change; Investor Choice governance only.",
+      "url": "https://fund-docs.vanguard.com/VF_AGM_2026_Circular_EN.pdf",
+      "date": "2026-11-06"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "XNAS.L (Xtrackers Nasdaq 100 UCITS ETF 1C): 1 Dec Xtrackers (IE) plc index-change EGM notices attributed by DWS to Genomic Healthcare and Innovation funds, not XNAS; RNS body unread.",
+      "url": "https://etf.deutsche-am.com/en-gb/information/etf-documents/notice-to-shareholders/",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Anthropic fast entry to FTSE All-World / MSCI / Russell 1000: Information only: routine float-weighted entries (MSCI 30 Nov close, Russell 14 Dec, FTSE 21 Dec).",
+      "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622566",
+      "date": "2026-11-19"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US NRA estate tax / US$60k cap: Form 706-NA threshold US$60,000 unchanged.",
+      "url": "https://irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    }
+  ]
+}
