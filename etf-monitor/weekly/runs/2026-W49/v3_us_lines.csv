@@ -1,0 +1,179 @@
+,name,type,venue,index,info_only,CST01,yield_12m_pct,TAX01,TAX05,after_tax_yield_pct,CST10,price_usd,ELG05_days,median_traded_usd,years,us_situs
+SPY,State Street SPDR S&P 500 ETF Trust,broad_us,US,S&P 500,False,9.45,1.05,31.5,5.0,0.74,46.97198045613806,721.280029296875,0,33472937526.80664,26.9,True
+VOO,Vanguard S&P 500 ETF,broad_us,US,S&P 500,False,3.0,1.12,33.6,5.0,0.78,42.59612067980092,662.9400024414062,0,4663366881.982422,16.2,True
+IVV,iShares Core S&P 500 ETF,broad_us,US,S&P 500,False,3.0,1.16,34.8,5.0,0.81,43.74712781530904,724.6099853515625,0,4534914893.371582,26.6,True
+SPYM,State Street SPDR Portfolio S&P 500 ETF,broad_us,US,S&P 500,False,2.0,1.07,32.2,5.0,0.75,40.1376955469113,84.9000015258789,0,1153308328.7353516,21.1,True
+VTI,Vanguard Morningstar Total Stock Market ETF,broad_us,US,CRSP US Total Market,False,3.0,1.11,33.2,5.0,0.78,42.23182334648391,356.30499267578125,0,1160090829.91333,25.5,True
+ITOT,iShares Core S&P Total U.S. Stock Market ETF,broad_us,US,S&P Total Market,False,3.0,1.07,32.0,5.0,0.75,41.02324632027292,157.860107421875,0,240960449.6246338,22.9,True
+SCHB,Schwab U.S. Broad Market ETF,broad_us,US,Dow Jones US Broad Stock Market,False,3.0,1.1,33.1,5.0,0.77,42.07612081234201,27.82990074157715,0,333457925.17089844,17.1,True
+QQQ,Invesco QQQ Trust,broad_us,US,Nasdaq-100,False,18.0,0.48,14.4,5.0,0.34,38.37547625541782,644.260009765625,0,26666804262.55493,26.9,True
+QQQM,Invesco NASDAQ 100 ETF,broad_us,US,Nasdaq-100,False,15.0,0.5,14.9,5.0,0.35,35.86404604781757,265.2900085449219,0,1017564691.7724609,6.1,True
+DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,broad_us,US,Dow Jones Industrial Average,False,16.0,1.42,42.5,5.0,0.99,64.48716958807816,505.0,0,1648942941.833496,26.9,True
+RSP,Invesco S&P 500 Equal Weight ETF,broad_us,US,S&P 500 Equal Weight,False,20.0,1.46,43.7,5.0,1.02,69.679274941147,218.38999938964844,0,1711733768.296814,23.6,True
+IWM,iShares Russell 2000 ETF,broad_us,US,Russell 2000,False,19.0,1.0,30.1,5.0,0.7,55.05163669449958,272.2699890136719,0,6782237021.911621,26.5,True
+IJH,iShares Core S&P Mid-Cap ETF,broad_us,US,S&P MidCap 400,False,5.0,1.24,37.1,5.0,0.87,48.13213858845792,72.83999633789062,0,537006731.6627502,26.5,True
+IJR,iShares Core S&P Small-Cap ETF,broad_us,US,S&P SmallCap 600,False,6.0,1.25,37.4,5.0,0.87,49.33841513519474,137.16600036621094,0,468599891.3391113,26.5,True
+VB,Vanguard Morningstar Small-Cap ETF,broad_us,US,CRSP US Small Cap,False,3.0,1.27,38.1,5.0,0.89,47.073134902756344,287.391357421875,0,153297376.13220215,22.9,True
+VO,Vanguard Morningstar Mid-Cap ETF,broad_us,US,CRSP US Mid Cap,False,3.0,1.36,40.8,5.0,0.95,49.77932779946005,80.9800033569336,0,213970623.3947754,22.9,True
+VT,Vanguard Total World Stock Index Fund ETF Shares,world,US,FTSE Global All Cap,False,6.0,1.61,48.4,5.0,1.13,60.34054532846096,149.69500732421875,0,421960875.0,18.4,True
+ACWI,iShares MSCI ACWI ETF,world,US,MSCI ACWI,False,32.0,1.5,44.9,5.0,1.05,82.83437569762705,150.16000366210938,0,353695150.138855,18.7,True
+URTH,iShares MSCI World ETF,world,US,MSCI World,False,24.0,1.44,43.3,5.0,1.01,73.24646766355389,196.86000061035156,0,126765830.48706055,14.9,True
+VXUS,Vanguard Total International Stock Index Fund ETF Shares,ex_us,US,FTSE Global All Cap ex US,False,5.0,2.48,74.3,5.0,1.73,85.30359194794285,80.125,0,454105598.9379883,15.9,True
+IXUS,iShares Core MSCI Total International Stock ETF,ex_us,US,MSCI ACWI ex USA IMI,False,7.000000000000001,3.12,93.7,5.0,2.19,106.72385577433737,89.7040023803711,0,160599692.47055054,14.1,True
+VEA,Vanguard FTSE Developed Markets Index Fund ETF Shares,ex_us,US,FTSE Developed All Cap ex US,False,3.0,2.51,75.4,5.0,1.76,84.36376913303474,67.81500244140625,0,698301336.0961914,19.4,True
+IEFA,iShares Core MSCI EAFE ETF,ex_us,US,MSCI EAFE IMI,False,7.000000000000001,3.48,104.3,5.0,2.43,117.31211936677528,94.57499694824219,0,911641112.7693176,14.1,True
+EFA,iShares MSCI EAFE ETF,ex_us,US,MSCI EAFE,False,32.0,3.31,99.3,5.0,2.32,137.29826704029986,101.61499786376953,0,1352606536.8804932,25.3,True
+VGK,Vanguard FTSE Europe ETF,ex_us,US,FTSE Developed Europe,False,6.0,2.97,89.2,5.0,2.08,101.18588215133916,86.83499908447266,0,190060850.64544678,21.7,True
+EWJ,iShares MSCI Japan ETF,ex_us,US,MSCI Japan,False,49.0,3.97,119.2,5.0,2.78,174.21234461604118,89.625,0,362725865.6921387,26.9,True
+VWO,Vanguard FTSE Emerging Markets Index Fund ETF Shares,em,US,FTSE Emerging Markets,False,6.0,2.27,68.2,5.0,1.59,80.2238873151638,53.54499816894531,0,440380801.50909424,21.7,True
+IEMG,iShares Core MSCI Emerging Markets ETF,em,US,MSCI Emerging Markets IMI,False,9.0,2.53,76.0,5.0,1.77,90.99744948203096,70.91999816894531,0,995154939.84375,14.1,True
+EEM,iShares MSCI Emerging Markets ETF,em,US,MSCI Emerging Markets,False,72.0,1.92,57.5,5.0,1.34,135.5185891141377,58.084999084472656,0,1431200781.1203003,23.6,True
+INDA,iShares MSCI India ETF,em,US,MSCI India,False,61.0,0.0,0.0,0.0,0.0,61.982219093028654,52.974998474121094,0,271365008.73565674,14.8,True
+MCHI,iShares MSCI China ETF,em,US,MSCI China,False,59.0,2.33,69.9,5.0,1.63,134.924787001905,47.0099983215332,0,98102461.86676025,15.7,True
+XLK,State Street Technology Select Sector SPDR ETF,sector,US,Technology Select Sector,False,8.0,0.53,16.0,5.0,0.37,29.949114198724,157.0749969482422,0,1761190750.1678467,26.9,True
+XLF,State Street Financial Select Sector SPDR ETF,sector,US,Financial Select Sector,False,8.0,1.46,43.9,5.0,1.03,57.93007887426521,56.3849983215332,0,1986660875.0,26.9,True
+XLV,State Street Health Care Select Sector SPDR ETF,sector,US,Health Care Select Sector,False,8.0,1.38,41.3,5.0,0.96,55.307880292776716,185.11500549316406,0,1561123769.7860718,26.9,True
+XLE,State Street Energy Select Sector SPDR ETF,sector,US,Energy Select Sector,False,8.0,2.42,72.6,5.0,1.69,86.5982415495434,62.91999816894531,0,1989785963.356018,26.9,True
+XLI,State Street Industrial Select Sector SPDR ETF,sector,US,Industrial Select Sector,False,8.0,1.13,33.8,5.0,0.79,47.80526534842283,167.10499572753906,0,1335474743.8964844,26.9,True
+XLY,State Street Consumer Discretionary Select Sector SPDR ETF,sector,US,Consumer Discretionary Select Sector,False,8.0,0.79,23.8,5.0,0.56,37.80773603549982,117.6050033569336,0,779719775.0701904,26.9,True
+XLP,State Street Consumer Staples Select Sector SPDR ETF,sector,US,Consumer Staples Select Sector,False,8.0,2.37,71.2,5.0,1.66,85.18239216992795,92.56999969482422,0,1219030088.2026672,26.9,True
+XLU,State Street Utilities Select Sector SPDR ETF,sector,US,Utilities Select Sector,False,8.0,2.75,82.4,5.0,1.92,96.36317432439739,44.099998474121094,0,1008418854.8812866,26.9,True
+XLB,State Street Materials Select Sector SPDR ETF,sector,US,Materials Select Sector,False,8.0,1.66,49.9,5.0,1.16,63.86180797441137,51.904998779296875,0,549937411.0908508,26.9,True
+XLRE,State Street Real Estate Select Sector SPDR ETF,sector,US,Real Estate Select Sector,False,8.0,3.25,97.5,5.0,2.28,111.48397491638917,44.399200439453125,0,303523488.7313843,11.2,True
+XLC,State Street Communication Services Select Sector SPDR ETF,sector,US,Communication Services Select Sector,False,8.0,1.25,37.5,5.0,0.88,51.490706090628656,110.45500183105469,0,667682684.9975586,8.5,True
+VGT,Vanguard Information Technology Index Fund ETF Shares,sector,US,MSCI US IMI Information Technology 25/50,False,9.0,0.46,13.8,5.0,0.32,28.757357495789375,102.93000030517578,0,553890619.3161011,22.9,True
+VHT,Vanguard Health Care Index Fund ETF Shares,sector,US,MSCI US IMI Health Care 25/50,False,9.0,1.34,40.3,5.0,0.94,55.277338705255836,343.5899963378906,0,73500611.48071289,22.9,True
+VNQ,Vanguard Real Estate Index Fund ETF Shares,sector,US,MSCI US IMI Real Estate 25/50,False,13.0,3.52,105.7,5.0,2.47,124.6857201247071,96.69499969482422,0,385686524.420166,22.2,True
+XBI,State Street SPDR S&P Biotech ETF,sector,US,S&P Biotechnology Select Industry,False,35.0,0.34,10.2,5.0,0.24,51.156456996260204,160.6999969482422,0,1322514122.9003906,20.8,True
+KRE,State Street SPDR S&P Regional Banking ETF,sector,US,S&P Regional Banks Select Industry,False,35.0,2.44,73.2,5.0,1.71,114.19839609035286,66.01000213623047,0,1136066699.142456,20.5,True
+VUG,Vanguard Morningstar Growth ETF,factor,US,CRSP US Large Cap Growth,False,3.0,0.44,13.1,5.0,0.3,22.039128380141126,79.45999908447266,0,553007070.9197998,22.9,True
+VTV,Vanguard Morningstar Value ETF,factor,US,CRSP US Large Cap Value,False,3.0,1.86,55.8,5.0,1.3,64.78307385907218,223.86753845214844,0,633549930.9692383,22.9,True
+IWF,iShares Russell 1000 Growth ETF,factor,US,Russell 1000 Growth,False,18.0,0.4,12.0,5.0,0.28,35.98110784747369,108.01000213623047,0,722452451.9775391,26.5,True
+IWD,iShares Russell 1000 Value ETF,factor,US,Russell 1000 Value,False,18.0,1.38,41.3,5.0,0.96,65.27080695084832,256.55999755859375,0,471488291.1376953,26.5,True
+MTUM,iShares MSCI USA Momentum Factor ETF,factor,US,MSCI USA Momentum SR Variant,False,15.0,0.7,21.1,5.0,0.49,42.122317133188695,65.73999786376953,0,273379929.385376,13.6,True
+QUAL,iShares MSCI USA Quality Factor ETF,factor,US,MSCI USA Sector Neutral Quality,False,15.0,0.88,26.3,5.0,0.61,47.31022793371707,53.84000015258789,0,232830651.56860352,13.4,True
+USMV,iShares MSCI USA Min Vol Factor ETF,factor,US,MSCI USA Minimum Volatility,False,15.0,1.37,41.1,5.0,0.96,62.105258879282566,102.93499755859375,0,172790067.64526367,15.1,True
+VLUE,iShares MSCI USA Value Factor ETF,factor,US,MSCI USA Enhanced Value,False,15.0,1.7,51.1,5.0,1.19,72.03340321958808,181.6999969482422,0,89593741.41082764,13.6,True
+AVUV,Avantis US Small Cap Value ETF,factor,US,Active (small cap value),False,25.0,1.3,38.9,5.0,0.91,69.84384895074956,117.18499755859375,0,160062968.43566895,7.2,True
+SPLV,Invesco S&P 500 Low Volatility ETF,factor,US,S&P 500 Low Volatility,False,25.0,2.15,64.4,5.0,1.5,95.38486225180262,77.88500213623047,0,145172881.52160645,15.6,True
+VBR,Vanguard Morningstar Small-Cap Value ETF,factor,US,CRSP US Small Cap Value,False,5.0,1.83,54.8,5.0,1.28,65.79143889701513,241.9300994873047,0,62955739.44854736,22.9,True
+SCHD,Schwab U.S. Dividend Equity ETF,dividend,US,Dow Jones US Dividend 100,False,6.0,2.97,89.0,5.0,2.08,100.93643535079768,35.580101013183594,0,820455620.8152771,15.1,True
+VIG,Vanguard Dividend Appreciation Index Fund ETF Shares,dividend,US,S&P US Dividend Growers,False,4.0,1.49,44.8,5.0,1.04,54.7509339867456,244.32240295410156,0,265793639.26391602,20.6,True
+VYM,Vanguard High Dividend Yield Index Fund ETF Shares,dividend,US,FTSE High Dividend Yield,False,4.0,2.29,68.8,5.0,1.61,78.7743225133829,160.30909729003906,0,171015513.2156372,20.1,True
+DGRO,iShares Core Dividend Growth ETF,dividend,US,Morningstar US Dividend Growth,False,8.0,1.87,56.0,5.0,1.31,70.02473344769061,79.9749984741211,0,120072779.03747559,12.5,True
+NOBL,ProShares S&P 500 Dividend Aristocrats ETF,dividend,US,S&P 500 Dividend Aristocrats,False,35.0,1.93,57.8,5.0,1.35,98.73320421232992,60.959999084472656,0,64901550.90522766,13.2,True
+HDV,iShares Core High Dividend ETF,dividend,US,Morningstar Dividend Yield Focus,False,8.0,3.32,99.7,5.0,2.33,113.7093123848688,30.780000686645508,0,130368762.66479492,15.7,True
+SDY,State Street SPDR S&P Dividend ETF,dividend,US,S&P High Yield Dividend Aristocrats,False,35.0,2.3,69.0,5.0,1.61,110.0132951360984,164.10000610351562,0,31445297.479248047,21.1,True
+JEPI,JPMorgan Equity Premium Income ETF,options_income,US,Active (S&P 500 covered call ELN),False,35.0,7.44,223.1,5.0,5.21,264.11303949214175,56.375,0,241684163.24768066,6.5,True
+JEPQ,JPMorgan Nasdaq Equity Premium Income ETF,options_income,US,Active (Nasdaq-100 covered call ELN),False,35.0,12.07,362.1,5.0,8.45,403.04239479867925,53.005001068115234,0,351566101.76086426,4.6,True
+QYLD,Global X NASDAQ 100 Covered Call ETF,options_income,US,Cboe Nasdaq-100 BuyWrite V2,False,60.0,12.85,385.5,5.0,8.99,451.4378689199284,16.56999969482422,0,94447018.44787598,13.0,True
+XYLD,Global X S&P 500 Covered Call ETF,options_income,US,Cboe S&P 500 BuyWrite,False,60.0,10.83,324.9,5.0,7.58,390.8730462405033,38.93000030517578,0,20000400.0,13.5,True
+DIVO,Amplify CWP Enhanced Dividend Income ETF,options_income,US,Active (dividend + covered call),False,56.00000000000001,6.59,197.7,5.0,4.61,259.6487056270421,45.42499923706055,0,40154335.441970825,10.0,True
+SPYI,Neos S&P 500(R) High Income ETF,options_income,US,Active (S&P 500 option income),False,68.0,12.61,378.2,5.0,8.82,452.19208266955343,50.10710144042969,0,156074885.28442383,4.3,True
+BOTZ,Global X Robotics & Artificial Intelligence ETF,theme_ai,US,Indxx Global Robotics & AI Thematic,False,68.0,0.59,17.7,5.0,0.41,91.7062280177768,29.79010009765625,0,23836675.372505188,10.2,True
+AIQ,Global X Artificial Intelligence & Technology ETF,theme_ai,US,Indxx AI & Big Data,False,68.0,0.08,2.4,5.0,0.06,76.42609587632212,55.2401008605957,0,70477597.71881104,8.6,True
+ROBO,Robo Global Robotics and Automation Index ETF,theme_ai,US,ROBO Global Robotics & Automation,False,95.0,0.43,13.0,5.0,0.3,113.9388821915626,67.61000061035156,0,8538454.225158691,13.1,True
+SMH,VanEck Semiconductor ETF,theme_semis,US,MVIS US Listed Semiconductor 25,False,35.0,0.26,7.8,5.0,0.18,48.801537183721756,423.95001220703125,0,4489528197.436523,26.5,True
+SOXX,iShares Semiconductor ETF,theme_semis,US,NYSE Semiconductor,False,33.0,0.32,9.5,5.0,0.22,48.45842289465238,132.1199951171875,0,4805336167.602539,25.4,True
+CIBR,First Trust NASDAQ Cybersecurity ETF,theme_cyber,US,Nasdaq CTA Cybersecurity,False,57.99999999999999,0.36,10.9,5.0,0.25,74.85358869355227,108.44999694824219,0,218596146.1982727,11.4,True
+BUG,Global X Cybersecurity ETF,theme_cyber,US,Indxx Cybersecurity,False,50.0,0.02,0.6,5.0,0.01,56.62450277706119,56.04999923706055,0,96937053.27606201,7.1,True
+HACK,Amplify Cybersecurity ETF,theme_cyber,US,Nasdaq ISE Cyber Security Select,False,60.0,0.04,1.3,5.0,0.03,67.27115577664514,139.64999389648438,0,48004087.64038086,12.1,True
+ITA,iShares U.S. Aerospace & Defense ETF,theme_defence,US,Dow Jones US Select Aerospace & Defense,False,37.0,0.26,7.9,5.0,0.18,50.86701640483644,71.7838363647461,0,174980732.17010498,20.6,True
+XAR,State Street SPDR S&P Aerospace & Defense ETF,theme_defence,US,S&P Aerospace & Defense Select Industry,False,35.0,0.19,5.6,5.0,0.13,46.5535338133712,225.6199951171875,0,65027850.814819336,15.2,True
+PPA,Invesco Aerospace & Defense ETF,theme_defence,US,SPADE Defense,False,57.99999999999999,0.41,12.4,5.0,0.29,76.36590696870948,160.1300048828125,0,36826876.58691406,21.1,True
+SHLD,Global X Defense Tech ETF,theme_defence,US,Global X Defense Tech,False,50.0,0.68,20.3,5.0,0.47,76.27901240983954,62.66999816894531,0,61054016.82281494,3.2,True
+ICLN,iShares Global Clean Energy ETF,theme_clean_energy,US,S&P Global Clean Energy Transition,False,38.0,1.24,37.2,5.0,0.87,81.17397220691151,14.842000007629395,0,93399434.56363678,18.5,True
+TAN,Invesco Solar ETF,theme_clean_energy,US,MAC Global Solar Energy,False,70.0,0.0,0.0,0.0,0.0,70.98221909302865,37.29499816894531,0,41259028.47747803,18.6,True
+QCLN,First Trust NASDAQ Clean Edge Green Energy Index Fund,theme_clean_energy,US,Nasdaq Clean Edge Green Energy,False,59.0,0.12,3.7,5.0,0.09,68.68502647758835,41.31999969482422,0,4119217.9725646973,19.8,True
+PBW,Invesco WilderHill Clean Energy ETF,theme_clean_energy,US,WilderHill Clean Energy,False,63.0,3.0,90.0,5.0,2.1,159.0294028975941,22.2549991607666,0,8722725.0,21.8,True
+URA,Global X Uranium ETF,theme_clean_energy,US,Solactive Global Uranium & Nuclear Components,False,69.0,7.09,212.7,5.0,4.96,287.6352830767262,29.399999618530273,0,136664161.8888855,16.1,True
+BND,Vanguard Total Bond Market Index Fund ETF Shares,bond,US,Bloomberg US Aggregate Float Adjusted,False,3.0,3.83,114.9,5.0,2.68,123.85842376179897,70.87629699707031,0,776340978.515625,19.7,True
+AGG,iShares Core U.S. Aggregate Bond ETF,bond,US,Bloomberg US Aggregate,False,3.0,3.83,114.8,5.0,2.68,123.76484278944889,95.52839660644531,0,1114682237.7563477,23.2,True
+BNDX,Vanguard Total International Bond Index Fund ETF Shares,bond,US,Bloomberg Global Agg ex-USD Float Adj (USD hedged),False,7.000000000000001,4.41,132.4,5.0,3.09,145.35050602393412,47.707801818847656,0,213734937.95013428,13.5,True
+SHY,iShares 1-3 Year Treasury Bond ETF,bond,US,ICE US Treasury 1-3 Year,False,15.0,3.31,99.3,5.0,2.32,120.2592092822042,81.25749969482422,0,351383793.53027344,24.4,True
+IEF,iShares 7-10 Year Treasury Bond ETF,bond,US,ICE US Treasury 7-10 Year,False,15.0,3.78,113.3,5.0,2.64,134.30124597232052,90.88500213623047,0,949789483.2939148,24.4,True
+TLT,iShares 20+ Year Treasury Bond ETF,bond,US,ICE US Treasury 20+ Year,False,15.0,4.46,133.8,5.0,3.12,154.8245070817253,80.44542694091797,0,3101430061.340332,24.4,True
+GOVT,iShares U.S. Treasury Bond ETF,bond,US,ICE US Treasury Core,False,5.0,3.5,105.1,5.0,2.45,116.11448335090182,22.114999771118164,0,265961170.6680298,14.8,True
+SGOV,iShares 0-3 Month Treasury Bond ETF,bond,US,ICE 0-3 Month US Treasury,False,9.0,3.32,99.6,5.0,2.32,114.55724881461501,100.47699737548828,0,2184108539.060211,6.5,True
+BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF,bond,US,Bloomberg 1-3 Month US Treasury Bill,False,13.52,3.36,100.9,5.0,2.36,120.44262705416236,91.44999694824219,0,1015901776.1604309,19.5,True
+TIP,iShares TIPS Bond ETF,bond,US,ICE US Treasury Inflation Linked,False,18.0,4.01,120.4,5.0,2.81,144.425537627564,104.21499633789062,0,223467148.87390137,23.0,True
+VGIT,Vanguard Intermediate-Term Treasury Index Fund ETF Shares,bond,US,Bloomberg US Treasury 3-10 Year,False,3.0,3.69,110.8,5.0,2.58,119.74016854995389,57.2599983215332,0,322769948.0167389,17.0,True
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,bond,US,Markit iBoxx USD Liquid Investment Grade,False,14.000000000000002,4.5,134.9,5.0,3.15,154.8810591185698,103.05500030517578,0,3193370257.033539,24.4,True
+VCIT,Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares,bond,US,Bloomberg US Corporate 5-10 Year,False,3.0,4.67,140.2,5.0,3.27,149.19154897422013,78.82499694824219,0,855178825.0,17.0,True
+HYG,iShares iBoxx $ High Yield Corporate Bond ETF,bond,US,Markit iBoxx USD Liquid High Yield,False,49.0,5.67,170.0,5.0,3.97,224.9428558210956,76.19999694824219,0,3621265234.2544556,19.7,True
+JNK,State Street SPDR Bloomberg High Yield Bond ETF,bond,US,Bloomberg High Yield Very Liquid,False,40.0,6.37,191.0,5.0,4.46,236.99431353531818,91.34500122070312,0,336279528.8391113,19.0,True
+EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,bond,US,JP Morgan EMBI Global Core,False,39.0,5.06,151.7,5.0,3.54,196.69140393225032,89.95500183105469,0,739096135.1318359,19.0,True
+MUB,iShares National Muni Bond ETF,bond,US,ICE AMT-Free US National Municipal,False,5.0,3.03,90.9,5.0,2.12,101.92647202285555,103.41500091552734,0,1229441499.7421265,19.2,True
+GLD,SPDR Gold Shares,gold,US,LBMA Gold Price PM,False,40.0,0.0,0.0,0.0,0.0,40.982219093028654,344.885009765625,0,3100106636.279297,22.1,True
+IAU,iShares Gold Trust,gold,US,LBMA Gold Price PM,False,25.0,0.0,0.0,0.0,0.0,25.98221909302865,70.7300033569336,0,371647493.66760254,21.9,True
+GLDM,SPDR Gold MiniShares,gold,US,LBMA Gold Price PM,False,10.0,0.0,0.0,0.0,0.0,10.982219093028652,74.46499633789062,0,350034450.0,8.4,True
+SGOL,abrdn Physical Gold Shares ETF,gold,US,LBMA Gold Price PM,False,17.0,0.0,0.0,0.0,0.0,17.98221909302865,35.829898834228516,0,103325884.81521606,17.2,True
+RYLD,Global X Russell 2000 Covered Call ETF,options_income,US,Cboe Russell 2000 BuyWrite,False,60.0,12.43,373.0,5.0,8.7,438.95053385938763,14.969099998474121,0,7639715.093708038,7.6,True
+DJIA,Global X Dow 30 Covered Call ETF,options_income,US,Cboe DJIA BuyWrite,False,60.0,9.83,295.0,5.0,6.88,361.02490151363867,21.77989959716797,0,1582380.0270080566,4.8,True
+QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,options_income,US,Cboe Nasdaq-100 Half BuyWrite,False,35.0,18.73,561.9,5.0,13.11,602.8619102832507,26.600000381469727,0,1957360.0524902344,6.2,True
+XYLG,Global X S&P 500 Covered Call & Growth ETF,options_income,US,Cboe S&P 500 Half BuyWrite,False,35.0,13.25,397.4,5.0,9.27,438.3468290870669,27.700000762939453,0,699998.0037689209,6.2,True
+PBP,Invesco S&P 500 BuyWrite ETF,options_income,US,Cboe S&P 500 BuyWrite,False,28.999999999999996,12.7,380.9,5.0,8.89,415.8386582358948,21.834999084472656,0,1450503.9810180664,18.9,True
+IDVO,Amplify CWP International Enhanced Dividend Income ETF,options_income,US,Active (intl dividend stocks + covered calls),False,65.0,6.68,200.5,5.0,4.68,271.43859493195487,37.25,0,9762997.779083252,4.2,True
+QDVO,Amplify CWP Growth & Income ETF,options_income,US,Active (growth stocks + covered calls),False,56.00000000000001,11.81,354.2,5.0,8.27,416.2207807604148,26.65999984741211,0,5401952.122497559,2.3,True
+QQQI,NEOS NASDAQ-100(R) High Income ETF,options_income,US,Active (Nasdaq-100 + index call options),False,68.0,15.7,470.9,5.0,10.99,544.9052353122817,48.31999969482422,0,230630400.0,2.9,True
+IWMI,NEOS Russell 2000 High Income ETF,options_income,US,Active (Russell 2000 + index call options),False,68.0,15.22,456.5,5.0,10.65,530.4784666353727,47.57979965209961,0,22277033.603668213,2.5,True
+QQQH,NEOS Nasdaq-100 Hedged Equity Income ETF,options_income,US,Active (Nasdaq-100 hedged equity income),False,68.0,9.64,289.2,5.0,6.75,363.1681869007322,50.4900016784668,0,1287019.9645996094,7.0,True
+BTCI,NEOS ETF Trust - NEOS Bitcoin High Income ETF,options_income,US,Active (bitcoin ETPs + call options),True,,47.6,1427.9,5.0,33.32,,19.03660011291504,0,17988683.164215088,2.1,True
+GPIX,Goldman Sachs S&P 500 Premium Income ETF,options_income,US,Active (S&P 500 + dynamic overwrite),False,28.999999999999996,8.11,243.2,5.0,5.67,278.18190718500466,52.130001068115234,0,72165312.80479431,3.1,True
+GPIQ,,options_income,US,Active (Nasdaq-100 + dynamic overwrite),False,28.999999999999996,10.57,317.1,5.0,7.4,352.0378676337834,50.130001068115234,0,96276953.81469727,3.1,True
+BALI,iShares U.S. Large Cap Premium Income Active ETF,options_income,US,Active (US large cap + covered calls),False,35.0,7.51,225.2,5.0,5.26,266.21587465936153,32.099998474121094,0,12574407.531738281,3.2,True
+ISPY,ProShares S&P 500 High Income ETF,options_income,US,Active (S&P 500 + daily covered calls),False,55.00000000000001,5.86,175.9,5.0,4.1,236.84312466406124,44.57500076293945,0,2851144.108581543,3.0,True
+QDTE,Roundhill Nasdaq-100 0DTE Covered Call ETF Strategy ETF,options_income,US,Nasdaq-100 0DTE covered call strategy,False,96.0,46.22,1386.6,5.0,32.35,1488.5393576342417,25.076499938964844,0,12202559.676742554,2.8,True
+XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,options_income,US,S&P 500 0DTE covered call strategy,False,97.0,29.38,881.5,5.0,20.57,984.5309917086004,35.77000045776367,0,5792360.092163086,2.8,True
+RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,options_income,US,Russell 2000 0DTE covered call strategy,False,97.0,41.29,1238.6,5.0,28.9,1341.542362836599,24.584999084472656,0,2075795.9747314453,2.2,True
+KNG,FT Cboe Vest S&P 500 Dividend Aristocrats Target Income ETF,options_income,US,Cboe S&P 500 Dividend Aristocrats Target Income,False,74.0,8.05,241.5,5.0,5.64,321.49486703230764,52.755001068115234,0,14288693.622207642,8.7,True
+FTHI,First Trust BuyWrite Income ETF,options_income,US,Active (US equity + index buy-write),False,75.0,9.52,285.7,5.0,6.67,366.6514325872233,22.190000534057617,0,16389837.673187256,12.9,True
+FTQI,First Trust Nasdaq BuyWrite Income ETF,options_income,US,Active (Nasdaq equity + index buy-write),False,75.0,12.18,365.5,5.0,8.53,446.469590425032,20.774999618530273,0,9165583.903503418,12.9,True
+BUYW,Main Buywrite ETF,options_income,US,Active (ETF buy-write),False,97.0,5.96,178.9,5.0,4.17,281.84625132925675,14.524999618530273,0,6458496.203613281,4.2,True
+FEPI,REX FANG & Innovation Equity Premium Income ETF,options_income,US,Active (FANG/innovation stocks + covered calls),False,65.0,29.83,894.9,5.0,20.88,965.9003995226302,34.2400016784668,0,7546592.303466797,3.2,True
+SVOL,Simplify Volatility Premium ETF,options_income,US,Active (short VIX futures volatility premium),True,78.0,25.1,752.9,5.0,17.57,836.8638482120465,13.508099555969238,0,5246639.761734009,5.6,True
+TLTW,iShares 20+ Year Treasury Bond Buywrite Strategy ETF,options_income,US,Cboe TLT 2% OTM BuyWrite (Treasury bond buy-write),False,35.0,10.95,328.4,5.0,7.66,369.4001626123659,20.690099716186523,0,31153019.388580322,4.3,True
+HYGW,iShares High Yield Corporate Bond Buywrite Strategy ETF,options_income,US,Cboe HYG BuyWrite (high-yield bond buy-write),False,69.0,11.41,342.3,5.0,7.99,417.29687119366787,27.649999618530273,0,496538.0910873413,4.3,True
+ULTY,YieldMax Ultra Option Income Strategy ETF,options_income,US,Active (multi-stock option income),True,130.0,103.74,3112.3,5.0,72.62,3248.286842341136,19.027700424194336,0,10811879.642486572,2.8,True
+YMAX,YieldMax Universe Fund of Option Income ETFs,options_income,US,Fund of YieldMax option income ETFs,True,133.0,60.71,1821.4,5.0,42.5,1960.4208586963164,6.364200115203857,0,8337500.095367432,2.9,True
+TSLY,YieldMax TSLA Option Income Strategy ETF,options_income,US,Active (synthetic TSLA + options),True,107.0,75.65,2269.5,5.0,52.95,2382.455262181861,19.0802001953125,0,9335789.665603638,4.0,True
+NVDY,YieldMax NVDA Option Income Strategy ETF,options_income,US,Active (synthetic NVDA + options),True,109.00000000000001,75.98,2279.3,5.0,53.18,2394.3094059610607,7.135000228881836,0,20806234.252166748,3.6,True
+MSTY,Yieldmax MSTR Option Income Strategy ETF,options_income,US,Active (synthetic MSTR + options),True,103.0,239.72,7191.5,5.0,167.8,7300.5316651298735,6.389999866485596,0,29671199.21398163,2.8,True
+CONY,YieldMax COIN Option Income Strategy ETF,options_income,US,Active (synthetic COIN + options),True,104.0,161.16,4834.9,5.0,112.82,4944.913599614951,10.220000267028809,0,9050183.919525146,3.3,True
+JEPI.L,JPM US Equity Premium Income Active UCITS ETF USD Dist,options_income_ucits,LSE,"Active (US equity + covered call ELNs), USD dist",False,35.0,7.55,18.0,5.0,7.55,59.66977245814871,24.424999237060547,0,646912.0580253601,2.1,False
+JEIP.L,JPM US Equity Premium Income Active UCITS ETF USD Dist,options_income_ucits,LSE,"Active (US equity + covered call ELNs), GBp line",False,35.0,7.56,18.0,5.0,7.56,59.66977245814871,24.40477162721043,0,392038.44956609816,2.1,False
+JEPQ.L,JPM Nasdaq Equity Premium Income Active UCITS ETF USD Dist,options_income_ucits,LSE,"Active (Nasdaq-100 + covered call ELNs), USD dist",False,35.0,12.52,18.0,5.0,12.52,59.66977245814871,24.325000762939453,0,6753376.477058411,2.1,False
+JEQP.L,JPM Nasdaq Equity Premium Income Active UCITS ETF USD Dist,options_income_ucits,LSE,"Active (Nasdaq-100 + covered call ELNs), GBp line",False,35.0,12.53,18.0,5.0,12.53,59.66977245814871,24.329351303577425,0,2087634.5072858944,2.1,False
+JEQA.L,JPM Nasdaq Equity Premium Income Active UCITS ETF USD Acc,options_income_ucits,LSE,"Active (Nasdaq-100 + covered call ELNs), USD acc",False,35.0,0.0,18.0,0.0,0.0,54.66977245814871,30.344999313354492,0,516898.6025466919,2.1,False
+JEPG.L,JPM Global Equity Premium Income Active UCITS ETF - USD (dist),options_income_ucits,LSE,"Active (global equity + covered call ELNs), USD dist",False,35.0,8.43,18.0,5.0,8.43,59.66977245814871,27.155000686645508,0,1396270.6495666504,3.0,False
+JEGP.L,JPM Global Equity Premium Income Active UCITS ETF - USD (dist),options_income_ucits,LSE,"Active (global equity + covered call ELNs), GBp line",False,35.0,776.92,18.0,5.0,776.92,59.66977245814871,27.118579446077348,0,892385.251374026,3.0,False
+JEGA.L,JPM Global Equity Premium Income Active UCITS ETF - USD (acc),options_income_ucits,LSE,"Active (global equity + covered call ELNs), USD acc",False,35.0,0.0,18.0,0.0,0.0,54.66977245814871,33.744998931884766,0,41979.85038757324,3.0,False
+QYLD.L,Global X NASDAQ 100 Covered Call UCITS ETF Dis,options_income_ucits,LSE,"Cboe Nasdaq-100 BuyWrite V2, USD dist",False,,13.06,0.0,5.0,13.06,,15.022000312805176,0,730832.9309463501,4.0,False
+QYLP.L,Global X NASDAQ 100 Covered Call UCITS ETF Dis,options_income_ucits,LSE,"Cboe Nasdaq-100 BuyWrite V2, GBP line",False,,13.01,0.0,5.0,13.01,,15.073535034563747,0,859010.2626638348,4.0,False
+QYLU.L,Global X NASDAQ 100 Covered Call UCITS ETF Acc,options_income_ucits,LSE,"Cboe Nasdaq-100 BuyWrite V2, USD acc",False,,0.0,0.0,0.0,0.0,,23.78499984741211,0,86188.58275604248,4.0,False
+XYLU.L,Global X S&P 500 Covered Call UCITS ETF Inc,options_income_ucits,LSE,"Cboe S&P 500 BuyWrite, USD dist",False,,15.24,0.0,0.0,15.24,,14.682000160217285,0,181823.68004989624,3.4,False
+XYLP.L,Global X S&P 500 Covered Call UCITS ETF Inc,options_income_ucits,LSE,"Cboe S&P 500 BuyWrite, GBP line",False,,13.55,0.0,5.0,13.55,,14.731546361654637,0,243361.9116385325,3.4,False
+QQQI.L,Nasdaq 100 Daily Covered Call UCITS ETF USD Distributing,options_income_ucits,LSE,"Nasdaq-100 daily covered call, USD dist",False,,0.84,0.0,5.0,0.84,,6.772500038146973,0,6939.95631814003,0.2,False
+QQQP.L,Nasdaq 100 Daily Covered Call UCITS ETF USD Distributing,options_income_ucits,LSE,"Nasdaq-100 daily covered call, GBp line",False,,0.84,0.0,5.0,0.84,,6.779319459188555,0,1386.7047712939693,0.2,False
+SPYI.L,Infrastructure Capital S&P 500 Option Income UCITS ETF USD Dis,options_income_ucits,LSE,"Active (S&P 500 + option income), GBp line",False,,0.91,18.0,5.0,0.91,,45.840216826796535,0,596.6403154288232,0.2,False
+FEPI.L,REX Tech Innovation Premium Income UCITS ETF Distributing,options_income_ucits,LSE,"Active (tech innovation + covered calls), USD dist",False,65.0,30.4,18.0,5.0,30.4,89.66977245814871,18.31399917602539,0,69246.13000679016,1.4,False
+FEPG.L,REX Tech Innovation Premium Income UCITS ETF Distributing,options_income_ucits,LSE,"Active (tech innovation + covered calls), GBp line",False,65.0,27.48,18.0,5.0,27.48,89.66977245814871,18.382898316360663,0,103938.64352373361,1.4,False
+YMAG.L,YieldMax Big Tech Option Income UCITS ETF,options_income_ucits,LSE,"Active (big tech + options), USD",False,99.0,30.23,18.0,5.0,30.23,123.66977245814871,34.97999954223633,0,39765.70547103882,1.7,False
+YMAP.L,YieldMax Big Tech Option Income UCITS ETF,options_income_ucits,LSE,"Active (big tech + options), GBp line",False,99.0,27.78,18.0,5.0,27.78,123.66977245814871,34.998636575937276,0,96393.41906214952,1.7,False
+CHPY.L,YieldMax Semiconductor Option Income UCITS ETF USD Dis,options_income_ucits,LSE,"Active (semiconductors + options), USD dist",False,,40.1,18.0,5.0,40.1,,39.86750030517578,0,144627.05319213867,0.8,False
+CHPP.L,YieldMax Semiconductor Option Income UCITS ETF USD Dis,options_income_ucits,LSE,"Active (semiconductors + options), GBp line",False,,38.22,18.0,5.0,38.22,,39.83589936852455,0,206957.6682604015,0.7,False
+TQQQ,ProShares UltraPro QQQ,leveraged_info,US,Nasdaq-100 3x daily,True,78.0,1.03,31.0,5.0,0.72,114.93308171693835,47.0099983215332,0,4391697694.379425,16.8,True
+SOXL,Direxion Daily Semiconductor Bull 3X Shares,leveraged_info,US,NYSE Semiconductor 3x daily,True,75.0,0.28,8.3,5.0,0.19,89.2845551680326,33.60499954223633,0,10204510591.308594,16.7,True
+QLD,ProShares Ultra QQQ,leveraged_info,US,Nasdaq-100 2x daily,True,89.0,0.18,5.3,5.0,0.12,100.29043813241735,70.08000183105469,0,424381578.0593872,20.5,True
+SSO,ProShares Ultra S&P500,leveraged_info,US,S&P 500 2x daily,True,84.0,0.78,23.5,5.0,0.55,113.47679014732111,60.779998779296875,0,255797980.67626953,20.5,True
+SPXL,Direxion Daily S&P500 Bull 3X Shares,leveraged_info,US,S&P 500 3x daily,True,84.0,0.64,19.3,5.0,0.45,109.2430957806425,226.6251983642578,0,484672630.52368164,18.1,True
+UPRO,ProShares UltraPro S&P500,leveraged_info,US,S&P 500 3x daily,True,88.0,0.95,28.6,5.0,0.67,122.63084551210186,118.43499755859375,0,313410987.80822754,17.5,True
+TECL,Direxion Daily Technology Bull 3X Shares,leveraged_info,US,Technology Select Sector 3x daily,True,87.0,8.23,247.0,5.0,5.76,339.9714478937731,103.95999908447266,0,119324701.2512207,17.9,True
+SOXS,Direxion Daily Semiconductor Bear 3X Shares,leveraged_info,US,NYSE Semiconductor -3x daily,True,100.0,22.8,684.0,5.0,15.96,790.0029225149942,52.130001068115234,0,3664480121.0487366,16.7,True
+TSLL,Direxion Daily TSLA Bull 2X Shares,leveraged_info,US,TSLA 2x daily,True,83.0,11.06,331.9,5.0,7.74,420.8953498856262,8.731200218200684,0,500383499.7344971,4.3,True
+NVDL,GraniteShares 2x Long NVDA Daily ETF,leveraged_info,US,NVDA 2x daily,True,105.0,0.0,0.0,0.0,0.0,105.98221909302865,10.119999885559082,0,359451257.2265625,4.0,True
+USD,ProShares Ultra Semiconductors,leveraged_info,US,Dow Jones US Semiconductors 2x daily,True,94.0,1.14,34.1,5.0,0.8,134.05446782882296,36.540000915527344,0,54263251.32141113,19.8,True
+FAS,Direxion Daily Financial Bull 3X Shares,leveraged_info,US,Financial Select Sector 3x daily,True,88.0,9.15,274.6,5.0,6.41,368.56899385392944,159.72000122070312,0,62066464.41192627,18.0,True
+SQQQ,ProShares UltraPro Short QQQ,leveraged_info,US,Nasdaq-100 -3x daily,True,94.0,6.95,208.4,5.0,4.86,308.3466627133679,46.8650016784668,0,2044586508.556366,16.8,True
+TMF,Direxion Daily 20+ Year Treasury Bull 3X Shares,leveraged_info,US,ICE US Treasury 20+ Year 3x daily,True,90.0,4.89,146.6,5.0,3.42,242.62147619216856,28.600799560546875,0,156901211.17897034,17.6,True
+TNA,Direxion Daily Small Cap Bull 3X Shares,leveraged_info,US,Russell 2000 3x daily,True,105.0,0.35,10.4,5.0,0.24,121.4170017017243,51.75,0,275126455.6251526,18.0,True

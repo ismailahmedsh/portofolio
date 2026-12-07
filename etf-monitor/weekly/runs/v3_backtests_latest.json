@@ -1,6 +1,6 @@
 {
  "rec07": {
-  "period": "2003-01 to 2026-11-11",
+  "period": "2003-01 to 2026-12-07",
   "periods": [
    [
     "2003",
@@ -23,100 +23,100 @@
   "rows": [
    {
     "mix": "Your mix 70/20/10",
-    "final": 886835,
-    "paid_in": 194118,
-    "mwr": 11.23,
-    "twr": 11.18,
+    "final": 859501,
+    "paid_in": 194797,
+    "mwr": 10.96,
+    "twr": 10.99,
     "max_dd": -52.3,
     "worst_year": -38.5,
     "mwr_2003_2007": 14.79,
     "mwr_2008_2014": 7.43,
     "mwr_2015_2019": 10.35,
-    "mwr_2020_2026": 13.75
+    "mwr_2020_2026": 13.02
    },
    {
     "mix": "100% world",
-    "final": 729598,
-    "paid_in": 194118,
-    "mwr": 9.9,
-    "twr": 10.28,
+    "final": 709560,
+    "paid_in": 194797,
+    "mwr": 9.65,
+    "twr": 10.11,
     "max_dd": -53.2,
     "worst_year": -38.6,
     "mwr_2003_2007": 16.39,
     "mwr_2008_2014": 5.62,
     "mwr_2015_2019": 8.89,
-    "mwr_2020_2026": 12.26
+    "mwr_2020_2026": 11.61
    },
    {
     "mix": "100% S&P 500",
-    "final": 1062047,
-    "paid_in": 194118,
-    "mwr": 12.44,
-    "twr": 11.5,
+    "final": 1030681,
+    "paid_in": 194797,
+    "mwr": 12.18,
+    "twr": 11.31,
     "max_dd": -50.8,
     "worst_year": -36.8,
     "mwr_2003_2007": 10.17,
     "mwr_2008_2014": 10.09,
     "mwr_2015_2019": 11.78,
-    "mwr_2020_2026": 14.95
+    "mwr_2020_2026": 14.23
    },
    {
     "mix": "100% Nasdaq-100",
-    "final": 2034197,
-    "paid_in": 194118,
-    "mwr": 16.72,
-    "twr": 15.86,
+    "final": 1939599,
+    "paid_in": 194797,
+    "mwr": 16.33,
+    "twr": 15.57,
     "max_dd": -49.8,
     "worst_year": -41.8,
     "mwr_2003_2007": 12.84,
     "mwr_2008_2014": 14.22,
     "mwr_2015_2019": 16.8,
-    "mwr_2020_2026": 19.47
+    "mwr_2020_2026": 18.37
    },
    {
     "mix": "80/10/10",
-    "final": 853116,
-    "paid_in": 194118,
-    "mwr": 10.97,
-    "twr": 11.01,
+    "final": 826957,
+    "paid_in": 194797,
+    "mwr": 10.69,
+    "twr": 10.82,
     "max_dd": -52.6,
     "worst_year": -38.7,
     "mwr_2003_2007": 15.31,
     "mwr_2008_2014": 6.96,
     "mwr_2015_2019": 10.06,
-    "mwr_2020_2026": 13.5
+    "mwr_2020_2026": 12.78
    },
    {
     "mix": "60/25/15",
-    "final": 953734,
-    "paid_in": 194118,
-    "mwr": 11.72,
-    "twr": 11.55,
+    "final": 923115,
+    "paid_in": 194797,
+    "mwr": 11.44,
+    "twr": 11.35,
     "max_dd": -51.9,
     "worst_year": -38.6,
     "mwr_2003_2007": 14.3,
     "mwr_2008_2014": 8.09,
     "mwr_2015_2019": 10.9,
-    "mwr_2020_2026": 14.29
+    "mwr_2020_2026": 13.53
    },
    {
     "mix": "50/30/20",
-    "final": 1022647,
-    "paid_in": 194118,
-    "mwr": 12.19,
-    "twr": 11.86,
+    "final": 988632,
+    "paid_in": 194797,
+    "mwr": 11.9,
+    "twr": 11.65,
     "max_dd": -51.7,
     "worst_year": -38.6,
     "mwr_2003_2007": 13.8,
     "mwr_2008_2014": 8.74,
     "mwr_2015_2019": 11.44,
-    "mwr_2020_2026": 14.8
+    "mwr_2020_2026": 14.01
    }
   ]
  },
  "rec04": {
   "rule": "Quarterly: a sleeve qualifies when its X (3-month average) is 55 or more at two consecutive quarter-ends and its expected alpha against your mix is positive; target = band max x clip((X - 55) / 15), 0 or at least 5%, changes of 2.5 to 5 points a quarter, total tilt at most 15%, at most 2 of any 12 deposits. Candidates: developed ex-US (EFA, band 10%), emerging markets (EEM, band 7.5%). Factor and small-cap sleeves excluded: no proxy passes the splice test.",
-  "period": "2008-01 to 2026-11-11",
+  "period": "2008-01 to 2026-12-07",
   "periods": [
    [
     "2008",
@@ -132,71 +132,71 @@
    ]
   ],
   "owner_mix": {
-   "final": 558521,
-   "paid_in": 153394,
-   "mwr": 12.42,
-   "twr": 9.8,
+   "final": 541855,
+   "paid_in": 154073,
+   "mwr": 12.05,
+   "twr": 9.57,
    "max_dd": -49.2,
    "worst_year": -34.0,
    "mwr_2008_2014": 12.19,
    "mwr_2015_2019": 10.44,
-   "mwr_2020_2026": 13.67
+   "mwr_2020_2026": 12.93
   },
   "n_trials": 26,
   "trial_ir_spread_assumed": 0.25,
   "variants": {
    "with priors, same month": {
-    "final": 554361,
-    "paid_in": 153394,
-    "mwr": 12.35,
-    "twr": 9.75,
+    "final": 537819,
+    "paid_in": 154073,
+    "mwr": 11.98,
+    "twr": 9.52,
     "max_dd": -49.2,
     "worst_year": -34.0,
     "mwr_2008_2014": 12.19,
     "mwr_2015_2019": 10.41,
-    "mwr_2020_2026": 13.56,
+    "mwr_2020_2026": 12.82,
     "info_ratio_annual": -0.24,
     "deflated_prob": 0.001,
     "beats_mix_every_period": false
    },
    "with priors, one month later": {
-    "final": 554818,
-    "paid_in": 153394,
-    "mwr": 12.36,
-    "twr": 9.75,
+    "final": 538261,
+    "paid_in": 154073,
+    "mwr": 11.99,
+    "twr": 9.52,
     "max_dd": -49.2,
     "worst_year": -34.0,
     "mwr_2008_2014": 12.19,
     "mwr_2015_2019": 10.43,
-    "mwr_2020_2026": 13.56,
+    "mwr_2020_2026": 12.82,
     "info_ratio_annual": -0.21,
     "deflated_prob": 0.001,
     "beats_mix_every_period": false
    },
    "priors = 0, same month": {
-    "final": 558521,
-    "paid_in": 153394,
-    "mwr": 12.42,
-    "twr": 9.8,
+    "final": 541855,
+    "paid_in": 154073,
+    "mwr": 12.05,
+    "twr": 9.57,
     "max_dd": -49.2,
     "worst_year": -34.0,
     "mwr_2008_2014": 12.19,
     "mwr_2015_2019": 10.44,
-    "mwr_2020_2026": 13.67,
+    "mwr_2020_2026": 12.93,
     "info_ratio_annual": 0.0,
     "deflated_prob": 0.0,
     "beats_mix_every_period": false
    },
    "priors = 0, one month later": {
-    "final": 558521,
-    "paid_in": 153394,
-    "mwr": 12.42,
-    "twr": 9.8,
+    "final": 541855,
+    "paid_in": 154073,
+    "mwr": 12.05,
+    "twr": 9.57,
     "max_dd": -49.2,
     "worst_year": -34.0,
     "mwr_2008_2014": 12.19,
     "mwr_2015_2019": 10.44,
-    "mwr_2020_2026": 13.67,
+    "mwr_2020_2026": 12.93,
     "info_ratio_annual": 0.0,
     "deflated_prob": 0.0,
     "beats_mix_every_period": false
@@ -204,8 +204,8 @@
   },
   "gate_pass": false,
   "latest_X": {
-   "exus": 65.0,
-   "eimi": 48.8
+   "exus": 64.3,
+   "eimi": 47.2
   }
  },
  "cross_wrapper": [
@@ -214,42 +214,42 @@
    "us_line": "SPY",
    "london_line": "CSPX.L",
    "from": "2010-09",
-   "months": 194,
-   "us_final": 448598,
-   "us_mwr": 13.91,
-   "uc_final": 462038,
-   "uc_mwr": 14.22,
-   "paid_in": 131675,
-   "london_advantage_usd": 13440,
-   "london_advantage_pts": 0.31
+   "months": 195,
+   "us_final": 435742,
+   "us_mwr": 13.47,
+   "uc_final": 446671,
+   "uc_mwr": 13.73,
+   "paid_in": 132353,
+   "london_advantage_usd": 10929,
+   "london_advantage_pts": 0.26
   },
   {
    "group": "Nasdaq-100",
    "us_line": "QQQ",
    "london_line": "CNDX.L",
    "from": "2010-09",
-   "months": 194,
-   "us_final": 705294,
-   "us_mwr": 18.68,
-   "uc_final": 706025,
-   "uc_mwr": 18.69,
-   "paid_in": 131675,
-   "london_advantage_usd": 731,
-   "london_advantage_pts": 0.01
+   "months": 195,
+   "us_final": 672938,
+   "us_mwr": 18.03,
+   "uc_final": 669674,
+   "uc_mwr": 17.98,
+   "paid_in": 132353,
+   "london_advantage_usd": -3264,
+   "london_advantage_pts": -0.05
   },
   {
    "group": "World",
    "us_line": "VT",
    "london_line": "VWRA.L",
    "from": "2019-07",
-   "months": 88,
-   "us_final": 97309,
-   "us_mwr": 13.32,
-   "uc_final": 99892,
-   "uc_mwr": 14.03,
-   "paid_in": 59729,
-   "london_advantage_usd": 2583,
-   "london_advantage_pts": 0.71
+   "months": 89,
+   "us_final": 95224,
+   "us_mwr": 12.28,
+   "uc_final": 97295,
+   "uc_mwr": 12.85,
+   "paid_in": 60407,
+   "london_advantage_usd": 2071,
+   "london_advantage_pts": 0.57
   }
  ],
  "note": "mix 70/20/10 (crypto excluded, options-income 0): identical to the v2 owner mix, so REC07/REC04 apply to v3 as run"

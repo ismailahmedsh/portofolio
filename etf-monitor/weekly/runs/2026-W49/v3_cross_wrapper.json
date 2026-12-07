@@ -1,0 +1,133 @@
+{
+ "world": {
+  "best_ucits": "VWRA.L",
+  "best_ucits_cst10": 25.1,
+  "ucits_lines": {
+   "VWRA.L": 25.1,
+   "FWRA.L": 26.1,
+   "ACWD.L": 23.4
+  },
+  "best_us": "VT",
+  "best_us_cst10": 60.3,
+  "us_edge_bps": -35.3,
+  "us_lines": [
+   {
+    "ticker": "VT",
+    "CST10": 60.34054532846096,
+    "TER_bps": 6.0,
+    "yield_pct": 1.61,
+    "tax_bps": 48.4,
+    "corr_36m": 0.965,
+    "gap_bps_vs_ucits": 2,
+    "months": 36
+   },
+   {
+    "ticker": "ACWI",
+    "CST10": 82.83437569762705,
+    "TER_bps": 32.0,
+    "yield_pct": 1.5,
+    "tax_bps": 44.9,
+    "corr_36m": 0.969,
+    "gap_bps_vs_ucits": 25,
+    "months": 36
+   }
+  ],
+  "winner": "VWRA.L",
+  "why": "London line VWRA.L is cheaper after tax (25 vs 60 bps a year for VT)"
+ },
+ "sp500": {
+  "best_ucits": "SPXS.L",
+  "best_ucits_cst10": 14.4,
+  "ucits_lines": {
+   "CSPX.L": 24.4,
+   "VUAA.L": 24.2,
+   "SPXS.L": 14.4,
+   "SPY5.L": 25.3,
+   "HSPD.L": 31.4,
+   "XSPU.L": 24.5
+  },
+  "best_us": "SPYM",
+  "best_us_cst10": 40.1,
+  "us_edge_bps": -25.7,
+  "us_lines": [
+   {
+    "ticker": "VOO",
+    "CST10": 42.59612067980092,
+    "TER_bps": 3.0,
+    "yield_pct": 1.12,
+    "tax_bps": 33.6,
+    "corr_36m": 0.964,
+    "gap_bps_vs_ucits": 23,
+    "months": 36
+   },
+   {
+    "ticker": "IVV",
+    "CST10": 43.74712781530904,
+    "TER_bps": 3.0,
+    "yield_pct": 1.16,
+    "tax_bps": 34.8,
+    "corr_36m": 0.963,
+    "gap_bps_vs_ucits": 24,
+    "months": 36
+   },
+   {
+    "ticker": "SPYM",
+    "CST10": 40.1376955469113,
+    "TER_bps": 2.0,
+    "yield_pct": 1.07,
+    "tax_bps": 32.2,
+    "corr_36m": 0.964,
+    "gap_bps_vs_ucits": 25,
+    "months": 36
+   },
+   {
+    "ticker": "SPY",
+    "CST10": 46.97198045613806,
+    "TER_bps": 9.45,
+    "yield_pct": 1.05,
+    "tax_bps": 31.5,
+    "corr_36m": 0.963,
+    "gap_bps_vs_ucits": 16,
+    "months": 36
+   }
+  ],
+  "winner": "SPXS.L",
+  "why": "London line SPXS.L is cheaper after tax (14 vs 40 bps a year for SPYM)"
+ },
+ "ndx100": {
+  "best_ucits": "XNAS.L",
+  "best_ucits_cst10": 34.2,
+  "ucits_lines": {
+   "CNDX.L": 44.2,
+   "EQQU.L": 49.3,
+   "XNAS.L": 34.2
+  },
+  "best_us": "QQQM",
+  "best_us_cst10": 35.9,
+  "us_edge_bps": -1.7,
+  "us_lines": [
+   {
+    "ticker": "QQQM",
+    "CST10": 35.86404604781757,
+    "TER_bps": 15.0,
+    "yield_pct": 0.5,
+    "tax_bps": 14.9,
+    "corr_36m": 0.981,
+    "gap_bps_vs_ucits": 44,
+    "months": 36
+   },
+   {
+    "ticker": "QQQ",
+    "CST10": 38.37547625541782,
+    "TER_bps": 18.0,
+    "yield_pct": 0.48,
+    "tax_bps": 14.4,
+    "corr_36m": 0.982,
+    "gap_bps_vs_ucits": 37,
+    "months": 36
+   }
+  ],
+  "winner": "XNAS.L",
+  "why": "London line XNAS.L is cheaper after tax (34 vs 36 bps a year for QQQM)"
+ }
+}
