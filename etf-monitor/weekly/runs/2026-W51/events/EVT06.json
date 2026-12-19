@@ -1,0 +1,98 @@
+{
+ "pillar_id": "EVT06",
+ "week": "2026-W51",
+ "summary": "EVT06 (UAE-resident tax and legal regime), W51: no in-window tax, legal or regulatory change affecting held lines. All three group scores 0, confidence low (unsaturated). Watch items at severity 1: UBL UAE s.311 NPRM, NVDA US-situs estate exposure above US$60k, unverified Irish Finance (No. 2) Act text, SPXS circular check, UAE CARF ratification (reporting-only). No severity 2+.",
+ "events": [
+  {
+   "target": "UBL UAE (remittance channel)",
+   "severity": 1,
+   "issue": "United Bank Limited UAE branches (banking/remittance channel): FinCEN s.311 NPRM (4 Dec 2026, just before the window) proposes banning US correspondent accounts for UBL UAE; comments due 4 Jan 2027; not final. Relevant only if a custody/remittance leg uses UBL UAE. Only in-window FinCEN 311 action was the MEXC extension. Verified on page.",
+   "url": "https://www.federalregister.gov/api/v1/documents/2026-24633.json",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "NVDA",
+   "severity": 1,
+   "issue": "NVDA (direct US-situs holding): NRA estate tax: Structural watch: US-situs assets above US$60,000 trigger Form 706-NA; no US-UAE estate treaty; 706-NA instructions still show $60k threshold and $13,000 credit.",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+   "date": "2026-11-23"
+  },
+  {
+   "target": "NVDA",
+   "severity": 0,
+   "issue": "NVDA: dividend and corporate action: Routine $0.25 dividend payable 23 Dec 2026, 30% US WHT for UAE holder. EDGAR check: only in-window 8-K is item 5.02 (CEO pay cut to $1); 10-Q shows 24.0bn shares, no split or special dividend.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=40",
+   "date": "2026-12-09"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 1,
+   "issue": "Finance (No. 2) Bill 2026 (Ireland): enactment and s.739D(6)/clearing-system text: Enactment and final text unverified (Oireachtas sites 403). As initiated, new s.739DA targets Irish-resident investors and the rate falls to 35% from 1 Jan 2027 (T3 commentary). No Revenue eBrief in window.",
+   "url": "https://www.oireachtas.ie/en/bills/",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "VWRA.L / SPXS.L / XNAS.L (Irish UCITS wrapper, non-resident holder): Clearing-system exit-tax exemption stands under TDM 27-01A-02 (last updated January 2026). No in-window Revenue change.",
+   "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-27/27-01a-02.pdf",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "SPXS.L",
+   "severity": 1,
+   "issue": "SPXS.L / Invesco Markets plc (swap counterparty circular): Carried thread. Invesco UK product page shows no notice, but it has no notice list; LSE RNS for SPXS not checked.",
+   "url": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-sp-500-ucits-etf-acc.html",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "VWRA.L / Vanguard Funds plc: Investegate RNS feed 7-18 Dec shows only daily NAV notices; no circular.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Irish UCITS holding US equities: US-Ireland treaty 15%: IRS treaty page lists only the 1997 treaty and 1999 amending convention; no termination or protocol.",
+   "url": "https://www.irs.gov/businesses/international-businesses/ireland-tax-treaty-documents",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "US-listed lines: 871(a)/1441, 871(m), 1446(f), W-8BEN: No IRS/Treasury FR item or IRS news release on these topics 5-18 Dec; OMB notices 2026-24888/25264/25265 are routine and do not touch W-8BEN, 1042-S or 706-NA. No Section 899 measure in Ways and Means output.",
+   "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
+   "date": "2026-12-17"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 0,
+   "issue": "XNAS.L / EQQU.L / CNDX.L: Nasdaq-100 reconstitution: Anthropic joins 21 Dec 2026; routine holdings change, no tax or legal effect.",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+   "date": "2026-12-03"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "UAE residence regime: CARF / CRS 2.0: Federal Decree No. 60 of 2026 ratifies the CARF MCAA (verified on MoF page); effective 1 Jan 2027, first exchange 2028; reporting-only. Expect broker self-certification requests.",
+   "url": "https://mof.gov.ae/en/public-finance/international-relations/automatic-exchange-of-information-aeoi-crypto-asset-reporting-framework-carf/",
+   "date": "2026-12-16"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "UAE personal income tax: None found. Tax Procedures amendments (11 Dec) and VAT cash-payment decision (9 Dec) are administrative/business measures.",
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-tax-procedures-law-to-enhance-efficiency-and-tax-certainty/",
+   "date": "2026-12-11"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "US-exposure lines: tariff/court/FOMC: No Supreme Court tariff/IEEPA ruling (only Salazar v. Paramount, verified). 25bp FOMC hike on 9 Dec (verified) is macro, not tax.",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/26",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "pillar_id": "EVT05",
+ "week": "2026-W51",
+ "summary": "Issuer, custodian and counterparty health, 5-18 Dec. The one adverse event is at NVDA (held stock). Its 8-K and 10-Q of 9 Dec confirm CEO Code-of-Conduct violations, material weaknesses and SEC/DOJ/Commerce probes, with export-control fines possible and possibly material, so NVDA is at severity 2 and new buys are blocked. XNAS.L is cleared to 0 (the Xtrackers notices are organisational or cover other funds). SPXS counterparties and the Irish exit tax stay as watch items at 1. VWRA, QQQ, IBKR and the depositaries are at 0. All groups score 0 with low confidence; the pillar is unsaturated.",
+ "events": [
+  {
+   "target": "NVDA",
+   "severity": 2,
+   "issue": "Adverse governance and controls change, with a confirmed T1 quote. The 8-K of 9 Dec says Huang 'resigned on November 11, 2026 due to his violations of the Company's Code of Conduct and Conflict of Interest Policy'. The 10-Q of 9 Dec reports material weaknesses ('tone at the top'), withdrawn reliance on the FY26 ICFR report, SEC/DOJ/Commerce/state investigations, and export-control fines that are 'reasonably possible and could be material'. There is no restatement and buybacks continue. The Washington Post (5 Dec) confirms. Block new NVDA buys; escalate to 3 if enforcement is confirmed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "date": "2026-12-09"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 0,
+   "issue": "Cleared by the verifier (was 1). The 1 Dec Xtrackers notices are EGM convening notices for two thematic funds only. The 11 Dec umbrella notice (effective 18 Dec) is organisational, with no change to objectives, policy, risk or fees. The Deutsche AM rebrand is cosmetic.",
+   "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+   "date": "2026-12-11"
+  },
+  {
+   "target": "SPXS.L",
+   "severity": 1,
+   "issue": "Watch. The swap counterparty list is unconfirmed. S&P acted on French banks on 1 Dec (before the window): SG is at A/A-1 Stable and Moody's outlook is Negative. No in-window downgrade was found.",
+   "url": "https://investors.societegenerale.com/en/financial-and-non-financial-information/ratings/credit-ratings",
+   "date": "2026-12-01"
+  },
+  {
+   "target": "IBKR (broker/custodian)",
+   "severity": 0,
+   "issue": "No adverse change: capital above $24bn (8 Dec), no 8-K since 15 Oct, no SEC release naming IBKR, and the in-window releases are product launches. The UAE client entity and its protection scheme are unverified.",
+   "url": "https://stockanalysis.com/stocks/ibkr/transcripts/821544-goldman-sachs-2026-u-s-financial-services-conference/",
+   "date": "2026-12-08"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Only NAV RNS releases in the window (including the 10 Dec AGM date), and no CBI action.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-12-10"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "Depositaries and trustees (BBH, State Street, Northern Trust, BNY): no CBI, SEC, FCA or CSSF sanction from 5 to 18 Dec, checked at headline level.",
+   "url": "https://www.centralbank.ie/news-media/press-releases",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "QQQ",
+   "severity": 0,
+   "issue": "QQQ/QQQM: no December notice, fee change or index change on the issuer page.",
+   "url": "https://www.invesco.com/qqq-etf/en/home.html",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "Watch, background only. The Irish Finance (No.2) Bill 2026 lowers investment-undertaking exit tax (October). Enactment is unconfirmed; this bears on the domicile gate.",
+   "url": "https://kpmg.com/ie/en/insights/tax/finance-bill-2026.html",
+   "date": "2026-10-20"
+  }
+ ]
+}

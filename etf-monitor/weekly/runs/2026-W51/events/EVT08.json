@@ -1,0 +1,98 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W51",
+  "summary": "No broker, venue, product or funding-channel event impairs any held or shortlisted line in 5-18 Dec 2026. All groups 0/low (unsaturated). Index events are routine reallocations; Xtrackers notices do not change XNAS; CBUAE peg mirroring intact; IBKR weekend US trading launched 17 Dec (improvement, flagged). Watch items: unverified IBKR cost constants, W-8BEN 31 Dec lapse, NVDA controls, Section 891.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "10-Q filed within the 12b-25 extension; disclosure controls not effective (material weaknesses), no restatement; SEC/DOJ/Commerce/state probes ongoing. No listing or index-eligibility risk.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Resolved: 1 Dec Xtrackers notices are EGM circulars for other sub-funds. 11 Dec umbrella notice moves investment manager to DWS Investments UK from 18 Dec with no change to objective, policy, risk profile or fees (verified).",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Routine annual NDX reconstitution effective 21 Dec: Anthropic in via Fast Entry, ALNY/CRWV/DXCM/MCHP/ODFL out. Identical across NDX substitutes.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Invesco Markets plc SPXP RNS feed shows only NAV announcements in window; no swap fee/counterparty notice found. SPXS ticker collides with Direxion 3x bear on ARCA: route by LSEETF conid.",
+      "url": "https://www.investegate.co.uk/company/SPXP",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Routine S&P quarterly rebalance effective 21 Dec (+LNG,+ROIV,-ARE,-MOS); Anthropic not eligible.",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Vanguard Funds plc VWRA RNS feed shows only NAV announcements in window; no LSEG trading outage confirmed.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US overnight session (NYSE Arca/Nasdaq) launched 6 Dec without major glitch; overnight spreads ~36.5bp: trade US lines in core hours.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/23-5-stock-trading-going-114600857.html",
+      "date": "2026-12-08"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Access improvement: IBKR launched weekend trading for ~13,000 US stocks/ETFs on 17 Dec (verified T1). Limit orders only; thin liquidity. Flagged as candidate +1 for US-listed lines.",
+      "url": "https://newshub.medianet.com.au/2026/12/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/187331/",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "IBKR LSE commission minimum (US$1.70), FX minimum (US$2) and LSE UCITS fractional eligibility remain unverified (403 on primary pages; connector returns no fractional flag).",
+      "url": "https://finviz.com/news/430758/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-245-stock-trading",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "W-8BEN forms signed in 2023 lapse 31 Dec 2026; recertify via Client Portal only (phishing circulating). Lapse means 30% withholding on US-domiciled holdings.",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "date": "2024-10-01"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "AED->USD funding channel intact: CBUAE Base Rate 4.15% effective 10 Dec, anchored to Fed IORB (verified).",
+      "url": "https://centralbank.ae/media/nkrfmpuc/cbuae-raises-the-base-rate-by-25-basis-points-en.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "US estate tax threshold for nonresidents unchanged at $60k on US-situs holdings; standing exposure favouring Irish UCITS.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Section 899/891 retaliation watch, easing: CR dropped tax items; Treasury 15 Dec DST talks diplomatic only; zero Section 891 Federal Register documents since 1 Nov.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0714",
+      "date": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W51",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 12,
+  "group_scores": [
+    {
+      "group": "global_equity",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window impairment of access, cost or funding for VWRA.L/LSE UCITS lines. CBUAE mirrored the 9 Dec Fed hike (4.15%, IORB anchor, T1 verified); peg intact. VWRA RNS feed shows only NAVs. No LSEG outage confirmed. No US tax change reached Irish UCITS holders (CR dropped tax items; no Section 891 in Federal Register). Confidence capped low: pillar unsaturated.",
+      "falsifier": "LSEG notice or T2 report of an ETF-segment halt 5-18 Dec; IBKR raising LSE/FX minimums or removing VWRA.L fractional eligibility; CBUAE departing from Fed mirroring; Section 891 proclamation or US-Ireland treaty protocol.",
+      "fact_ids": [
+        "EVT08-MAC05:F1",
+        "EVT08-MAC05:F2",
+        "EVT08-MAC05:F3",
+        "EVT08-MAC05:F5",
+        "EVT08-VENUE:F5",
+        "EVT08-IBKR:F1",
+        "EVT08-TAX:F1",
+        "EVT08-TAX:F2",
+        "EVT08-ISSUER:F7",
+        "EVT08-DST:F3"
+      ],
+      "n_sources": 9
+    },
+    {
+      "group": "us_large_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "SPY outperformance came from the 17 Dec megacap/chip rally (other pillars). S&P rebalance routine; Anthropic ineligible to ~Nov 2027. Overnight session launched 6 Dec without major glitch (wide spreads: execution note only). IBKR weekend trading launch on 17 Dec is confirmed (T1 release + independent T3) and is an access improvement for US-listed lines, but it does not alter access to the held UCITS lines; the lead held 0 and this verifier does not raise scores, so it is flagged for the judge. Confidence capped low.",
+      "falsifier": "Invesco Markets plc notice changing SPXS swap fee/counterparty; confirmed overnight or closing-auction failure on 18 Dec; judge applying the +1 access-improvement rule to the confirmed IBKR weekend launch; withholding surcharge or Section 891 proclamation.",
+      "fact_ids": [
+        "EVT08-SP:F1",
+        "EVT08-SP:F2",
+        "EVT08-SP:F6",
+        "EVT08-VENUE:F1",
+        "EVT08-VENUE:F3",
+        "EVT08-VENUE:F4",
+        "EVT08-IBKR:F1",
+        "EVT08-WKND:F1",
+        "EVT08-WKND:F5",
+        "EVT08-TAX:F6",
+        "EVT08-ISSUER:F6"
+      ],
+      "n_sources": 10
+    },
+    {
+      "group": "tech_ai_semis",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "QQQ move explained by the 17 Dec chip rally (market/policy drivers owned elsewhere). NDX reconstitution (T1 verified) reallocates weight inside trackers only, identical across NDX substitutes. Xtrackers thread resolved: 1 Dec notices concern other sub-funds; 11 Dec investment-manager change covers XNAS but states no change to objective, policy, risk or fees (T1 verified). NVDA 10-Q filed in time; material weaknesses remain a watch item. Confidence capped low.",
+      "falsifier": "A further Xtrackers notice changing XNAS TER, replication or share class; SEC/DOJ charges or restatement at NVDA; IBKR withdrawing XNAS.L fractional eligibility.",
+      "fact_ids": [
+        "EVT08-NDX:F1",
+        "EVT08-NDX:F4",
+        "EVT08-NDX:F6",
+        "EVT08-NDX:F7",
+        "EVT08-NDX:F8",
+        "EVT08-NDX:F10",
+        "EVT08-NDX:F11",
+        "EVT08-ISSUER:F1",
+        "EVT08-ISSUER:F3"
+      ],
+      "n_sources": 10
+    }
+  ],
+  "severities": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "10-Q filed within the 12b-25 extension; disclosure controls not effective (material weaknesses), no restatement; SEC/DOJ/Commerce/state probes ongoing. No listing or index-eligibility risk.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Resolved: 1 Dec Xtrackers notices are EGM circulars for other sub-funds. 11 Dec umbrella notice moves investment manager to DWS Investments UK from 18 Dec with no change to objective, policy, risk profile or fees (verified).",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Routine annual NDX reconstitution effective 21 Dec: Anthropic in via Fast Entry, ALNY/CRWV/DXCM/MCHP/ODFL out. Identical across NDX substitutes.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Invesco Markets plc SPXP RNS feed shows only NAV announcements in window; no swap fee/counterparty notice found. SPXS ticker collides with Direxion 3x bear on ARCA: route by LSEETF conid.",
+      "url": "https://www.investegate.co.uk/company/SPXP",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Routine S&P quarterly rebalance effective 21 Dec (+LNG,+ROIV,-ARE,-MOS); Anthropic not eligible.",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Vanguard Funds plc VWRA RNS feed shows only NAV announcements in window; no LSEG trading outage confirmed.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US overnight session (NYSE Arca/Nasdaq) launched 6 Dec without major glitch; overnight spreads ~36.5bp: trade US lines in core hours.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/23-5-stock-trading-going-114600857.html",
+      "date": "2026-12-08"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Access improvement: IBKR launched weekend trading for ~13,000 US stocks/ETFs on 17 Dec (verified T1). Limit orders only; thin liquidity. Flagged as candidate +1 for US-listed lines.",
+      "url": "https://newshub.medianet.com.au/2026/12/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/187331/",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "IBKR LSE commission minimum (US$1.70), FX minimum (US$2) and LSE UCITS fractional eligibility remain unverified (403 on primary pages; connector returns no fractional flag).",
+      "url": "https://finviz.com/news/430758/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-245-stock-trading",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "W-8BEN forms signed in 2023 lapse 31 Dec 2026; recertify via Client Portal only (phishing circulating). Lapse means 30% withholding on US-domiciled holdings.",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "date": "2024-10-01"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "AED->USD funding channel intact: CBUAE Base Rate 4.15% effective 10 Dec, anchored to Fed IORB (verified).",
+      "url": "https://centralbank.ae/media/nkrfmpuc/cbuae-raises-the-base-rate-by-25-basis-points-en.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "US estate tax threshold for nonresidents unchanged at $60k on US-situs holdings; standing exposure favouring Irish UCITS.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Section 899/891 retaliation watch, easing: CR dropped tax items; Treasury 15 Dec DST talks diplomatic only; zero Section 891 Federal Register documents since 1 Nov.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0714",
+      "date": "2026-12-16"
+    }
+  ],
+  "facts": [
+    {
+      "id": "EVT08-NDX:F1",
+      "claim": "Nasdaq annual NDX reconstitution effective before open Mon 21 Dec 2026: adds Anthropic (Fast Entry), GM, Hilton, Kimberly-Clark, Medline; removes ALNY, CRWV, DXCM, MCHP, ODFL.",
+      "date": "2026-12-11",
+      "source": "Nasdaq press release (Mondo Visione reprint, dated 12 Dec)",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "quote": "will become effective prior to market open on Monday, December 21, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed: page dated 12/12/2026, quote, Fast Entry and CRWV removal present"
+    },
+    {
+      "id": "EVT08-NDX:F4",
+      "claim": "JPM estimates ~$12.7bn index buying of Anthropic, funded by trimming other NDX constituents (reallocation, not net flow).",
+      "date": "2026-12-04",
+      "source": "Benzinga via Longbridge",
+      "url": "https://longbridge.com/news/307784526",
+      "quote": "J.P. Morgan estimated that index-tracking funds could need to purchase approximately $12.7 billion worth of Anthropic shares",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F6",
+      "claim": "NVIDIA filed its delayed 10-Q for the quarter ended 25 Oct 2026; quarterly revenue $115,844m.",
+      "date": "2026-12-09",
+      "source": "SEC EDGAR NVIDIA 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "quote": "115,844",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F7",
+      "claim": "10-Q filed within the Rule 12b-25 extension after the 4 Dec NT 10-Q.",
+      "date": "2026-12-09",
+      "source": "InsiderFinance",
+      "url": "https://www.insiderfinance.io/news/nvidia-files-delayed-10-q-for-quarter-ended-oct-25",
+      "quote": "fully complies with the requirements of Section 13(a) or Section 15(d) of the Exchange Act",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F8",
+      "claim": "NVDA disclosure controls not effective (material weaknesses); SEC, DOJ, Commerce and state probes ongoing.",
+      "date": "2026-12-09",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/",
+      "quote": "the SEC, the Departments of Justice and Commerce, and multiple state authorities are also investigating",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F10",
+      "claim": "17 Dec: Nasdaq ~+4.1%, NVDA ~+12% on revenue-sharing model report, Anthropic hardware talks, Lutnick hearing.",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance live blog",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "quote": "in talks to adopt a new revenue sharing business model with cloud developers to prevent diversion of its hardware",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F11",
+      "claim": "Nasdaq +4.14% on 17 Dec a day after entering correction territory.",
+      "date": "2026-12-17",
+      "source": "HNGN",
+      "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm",
+      "quote": "lifting the Nasdaq more than 4% a day after it slid into correction territory",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-NDX:F13",
+      "claim": "Xtrackers (IE) plc 'Important notice to shareholders' RNS of 1 Dec 2026 (content later resolved: EGM circulars for other sub-funds, not XNAS).",
+      "date": "2026-12-01",
+      "source": "LSE RNS",
+      "url": "https://www.londonstockexchange.com/en/news/article/important-notice-to-shareholders-xtrackers-ie-plc/1633-74-dd-70-b9-43458a",
+      "quote": "Released On 09:55:00 01 December 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-SP:F1",
+      "claim": "S&P DJI quarterly rebalance: +LNG, +ROIV, -ARE, -MOS to S&P 500, effective before open 21 Dec 2026; Anthropic not included.",
+      "date": "2026-12-04",
+      "source": "S&P DJI press release",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "quote": "effective prior to the open of trading on Monday, December 21, 2026, to coincide with the quarterly rebalance.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-SP:F2",
+      "claim": "S&P keeps 12-month seasoning rule; Anthropic (listed 19 Nov 2026) ineligible before ~Nov 2027.",
+      "date": "2026-12-04",
+      "source": "Financial Advisor magazine",
+      "url": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html?section=152",
+      "quote": "retaining its requirement that newly listed companies trade for at least 12 months before becoming eligible for the S&P 500",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-SP:F6",
+      "claim": "17 Dec S&P 500 +3.19% to 7,196.60 on semis surge; RSP +1.73% vs SPY +3.30% (megacap-concentrated).",
+      "date": "2026-12-17",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+      "quote": "second-best session of 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-VENUE:F1",
+      "claim": "NYSE Arca 23x5 trading incl. 9pm-4am ET overnight session effective Sun 6 Dec 2026 (rule memo dated 10 Nov).",
+      "date": "2026-11-10",
+      "source": "NYSE Arca rule interpretation memo",
+      "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf",
+      "quote": "Beginning Sunday, December 6, 2026, NYSE Arca, Inc. (“NYSE Arca” or the “Exchange”) will operate 23 hours a day, five days a week",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-VENUE:F3",
+      "claim": "MarketWatch: first overnight session modest, no incidents reported.",
+      "date": "2026-12-08",
+      "source": "MarketWatch via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/23-5-stock-trading-going-114600857.html",
+      "quote": "added relatively little volume so far",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-VENUE:F4",
+      "claim": "Night one: $9.4bn overnight volume, S&P 500 spreads 36.5bp vs 5.3bp regular; no major glitch.",
+      "date": "2026-12-10",
+      "source": "Wealth Daily (Goldman desk data)",
+      "url": "https://www.wealthdaily.com/the-numbers-are-in-on-23-hour-trading/",
+      "quote": "ran without a major glitch",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-VENUE:F5",
+      "claim": "Nasdaq Market System Status shows no December 2026 incident; only routine GEMX/MRX symbol removal.",
+      "date": "2026-12-18",
+      "source": "Nasdaq Trader",
+      "url": "https://www.nasdaqtrader.com/Trader.aspx?id=MarketSystemStatus",
+      "quote": "Nasdaq GEMX & Nasdaq MRX will remove symbol CENT before the opening on, Monday, December 21, 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-IBKR:F1",
+      "claim": "IBKR added routing to US exchange overnight sessions from Sun 6 Dec 2026; no pricing change.",
+      "date": "2026-12-07",
+      "source": "IBKR press release via Finviz",
+      "url": "https://finviz.com/news/430758/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-245-stock-trading",
+      "quote": "The enhanced overnight routing capability became available on Sunday, December 6, 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-IBKR:F5",
+      "claim": "IRS: W-8BEN valid through last day of third succeeding calendar year; 2023 forms lapse 31 Dec 2026.",
+      "date": "2024-10-01",
+      "source": "IRS Instructions for Form W-8BEN",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "quote": "for a period starting on the date the form is signed and ending on the last day of the third succeeding calendar year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-WKND:F1",
+      "claim": "IBKR launched weekend trading for ~13,000 US stocks and ETFs (24/7), live in Client Portal, beta on TWS/IBKR Desktop.",
+      "date": "2026-12-17",
+      "source": "IBKR press release via Business Wire (Medianet reprint, 18 Dec AEDT)",
+      "url": "https://newshub.medianet.com.au/2026/12/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/187331/",
+      "quote": "today announced the launch of weekend trading for US stocks and ETFs.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed: page exists, dated 18/12/2026 02:06 AEDT (17 Dec US), both quotes present"
+    },
+    {
+      "id": "EVT08-WKND:F5",
+      "claim": "Crypto Briefing independently reported the IBKR weekend launch quoting CEO Galik.",
+      "date": "2026-12-17",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/interactive-brokers-expands-24-7-trading/",
+      "quote": "There is no longer a time when our clients can't trade US stocks.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-WKND:F6",
+      "claim": "IBKR shares +~5.7% on launch; limit orders only outside regular hours.",
+      "date": "2026-12-17",
+      "source": "Blockonomi",
+      "url": "https://blockonomi.com/interactive-brokers-ibkr-stock-jumps-as-24-7-trading-unlocks-access-to-nearly-13000-securities/",
+      "quote": "accepts only limit orders outside regular exchange trading hours.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-MAC05:F1",
+      "claim": "FOMC raised fed funds 25bp to 4.00-4.25% on 9 Dec 2026, 12-0.",
+      "date": "2026-12-09",
+      "source": "Federal Reserve",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "quote": "Inflation remains elevated.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-MAC05:F2",
+      "claim": "CBUAE raised Base Rate 3.9%->4.15% effective 10 Dec, following Fed IORB.",
+      "date": "2026-12-09",
+      "source": "CBUAE press release",
+      "url": "https://centralbank.ae/media/nkrfmpuc/cbuae-raises-the-base-rate-by-25-basis-points-en.pdf",
+      "quote": "by 25 basis points, from 3.9% to 4.15%, effective from Thursday, 10 December",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed via PDF text extraction: dated 9 December 2026, quote present"
+    },
+    {
+      "id": "EVT08-MAC05:F3",
+      "claim": "CBUAE Base Rate anchored to Fed IORB (peg regime unchanged).",
+      "date": "2026-12-09",
+      "source": "CBUAE press release",
+      "url": "https://centralbank.ae/media/nkrfmpuc/cbuae-raises-the-base-rate-by-25-basis-points-en.pdf",
+      "quote": "The Base Rate, which is anchored to the US Federal Reserve’s IORB, signals the",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed via PDF text extraction"
+    },
+    {
+      "id": "EVT08-MAC05:F5",
+      "claim": "Gulf News confirms CBUAE move to 4.15%.",
+      "date": "2026-12-09",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/government/uae-central-bank-raises-base-rate-to-415-after-us-fed-hike-1.500777679",
+      "quote": "raised the Base Rate on its Overnight Deposit Facility by 25 basis points, from 3.9% to 4.15%",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-TAX:F1",
+      "claim": "12 Dec CR (H.R. 1520) signed; year-end tax proposals dropped.",
+      "date": "2026-12-15",
+      "source": "Forvis Mazars From the Hill",
+      "url": "https://www.forvismazars.us/forsights/2026/12/from-the-hill-december-8-2026-a3fa4954eec3cb887f3279b68d2d5ddd",
+      "quote": "As a result, the year-end tax proposals under discussion were not included.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-TAX:F2",
+      "claim": "EY weekly report: no Section 899, treaty-withholding or estate-tax item.",
+      "date": "2026-12-11",
+      "source": "EY Tax News 2026-2636",
+      "url": "https://taxnews.ey.com/news/2026-2636-report-on-recent-us-international-tax-developments-11-december-2026",
+      "quote": "We will write a new tax code.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-TAX:F3",
+      "claim": "Neal to chair Ways and Means from Jan 2027, replacing Smith (Section 899 revival sponsor).",
+      "date": "2026-12-09",
+      "source": "Bloomberg via CPA Practice Advisor",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/09/key-house-democrat-throws-cold-water-on-schumers-tax-overhaul/195590/",
+      "quote": "I think it's a lofty goal. I think it's harder to do",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-TAX:F6",
+      "claim": "IRS 706-NA threshold for nonresident non-citizens unchanged at $60,000 (page updated 23 Nov 2026).",
+      "date": "2026-11-23",
+      "source": "IRS",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "quote": "if the fair market value at death of the decedent's U.S.-situated assets exceeds $60,000.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-ISSUER:F3",
+      "claim": "From 18 Dec 2026 DWS Investments UK Ltd becomes investment manager for all Xtrackers (IE) plc Direct Investment Funds; no change to objective, policy, risk profile or fees.",
+      "date": "2026-12-11",
+      "source": "Xtrackers (IE) plc notice to shareholders (PDF)",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "quote": "change to the investment objectives, investment policies, risk profile or fee structure",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed via PDF text extraction: dated 11 December 2026, effective 18 Dec, quote present"
+    },
+    {
+      "id": "EVT08-ISSUER:F1",
+      "claim": "1 Dec Xtrackers notices are EGM circulars for Genomic Healthcare and MSCI Innovation sub-funds, not XNAS.",
+      "date": "2026-12-01",
+      "source": "Xtrackers (IE) plc EGM notice (PDF)",
+      "url": "https://etf.deutsche-am.com/download/asset/09cb1c92-1ff4-4f5e-906d-fc5c344ecb5e",
+      "quote": "Notice of Extraordinary General Meeting of Xtrackers MSCI Genomic Healthcare Innovation UCITS ETF 1C (ISIN: IE000KD0BZ68)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-ISSUER:F6",
+      "claim": "Invesco Markets plc SPXP RNS feed: only NAV announcements 13 Nov-18 Dec 2026.",
+      "date": "2026-12-18",
+      "source": "Investegate",
+      "url": "https://www.investegate.co.uk/company/SPXP",
+      "quote": "Net Asset Value(s)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-ISSUER:F7",
+      "claim": "Vanguard Funds plc VWRA RNS feed: only NAV announcements 2 Nov-18 Dec 2026.",
+      "date": "2026-12-18",
+      "source": "Investegate",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "quote": "Net Asset Value(s)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-DST:F1",
+      "claim": "Treasury readout 15 Dec: Bessent reiterated opposition to EU DST with Macron; no Section 891/301 step.",
+      "date": "2026-12-16",
+      "source": "US Treasury sb0714",
+      "url": "https://home.treasury.gov/news/press-releases/sb0714",
+      "quote": "reiterated U.S. opposition to the proposed EU-wide digital services tax",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-DST:F3",
+      "claim": "Federal Register: zero 'section 891' documents since 1 Nov 2026 (checked 19 Dec).",
+      "date": "2026-12-19",
+      "source": "Federal Register API",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22section+891%22&conditions[publication_date][gte]=2026-11-01&order=newest",
+      "quote": "\"count\":0",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "not_checked"
+    },
+    {
+      "id": "EVT08-DST:F5",
+      "claim": "USTR December Section 301 releases cover Mexico and Brazil only; none on EU/DST.",
+      "date": "2026-12-16",
+      "source": "USTR press releases",
+      "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+      "quote": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "not_checked"
+    }
+  ],
+  "open_threads": [
+    "IBKR LSE minimum (US$1.70), FX minimum (US$2), fractional eligibility of VWRA.L/SPXS.L/XNAS.L and PRIIPs/KID status for DIFC-branch clients: unverified",
+    "Whether IBKR weekend trading should score +1 for US-listed lines (judge call; held UCITS lines unaffected)",
+    "18 Dec quad-witching close and second-week overnight-session incidents: no post-close confirmation",
+    "LSEG 9 Dec reference-data incident: unverified",
+    "Invesco Markets plc notices filed under other tickers: not checked",
+    "NVDA enforcement path (owned by NWS/NVDA pillar)"
+  ],
+  "verifier_changes": [
+    "No score of +/-2 and no severity of 2+ in the lead result, so no downgrade under the +/-2 or T1-severity rules was required.",
+    "Confidence lowered medium->low for global_equity and us_large_broad (unsaturated-pillar cap); tech_ai_semis already low. All scores already within |1|.",
+    "Verified (fetched): Nasdaq NDX release (Mondo Visione, dated 12 Dec, quote present); CBUAE PDF (9 Dec, 3.9%->4.15% and IORB anchor quotes present); IBKR weekend-trading release (Medianet, 18 Dec AEDT = 17 Dec US, quotes present); Xtrackers 11 Dec umbrella notice (no change to objectives/policy/risk/fees quote present).",
+    "CBUAE F3 quote normalised to the curly apostrophe used in the PDF.",
+    "XNAS.L severity issue updated: the 1 Dec Xtrackers thread is resolved by round-2 issuer documents (no XNAS change); open thread closed.",
+    "Lead group rationale and open threads were stale vs round-2 facts: IBKR weekend trading is now confirmed (T1 + independent T3). Lead score of 0 kept (verifier does not raise), flagged as a candidate +1 for US-listed lines for the judge; added as a severity-0 improvement event.",
+    "Added round-2 issuer and DST/Section 891 primary-source facts to fact_ids so each group cites 2+ dated sources.",
+    "Fact IDs namespaced by topic (lead's raw IDs F1..Fn collided across explorers)."
+  ]
+}

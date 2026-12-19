@@ -1,0 +1,77 @@
+{
+  "pillar_id": "EVT04",
+  "week": "2026-W51",
+  "summary": "Index events in W51 were scheduled and flow-neutral: NDX annual reconstitution (ANT, GM, HLT, KMB, MDLN in; effective 21 Dec), small S&P 500 swap, FTSE/MSCI ANT entries. The one confirmed adverse item is NVDA's 9 Dec 10-Q (T1-verified material weaknesses, non-reliance on prior ICFR, open SEC/DOJ/Commerce probes), severity 2 on the ndx100 sleeve. All group scores 0, low confidence; pillar unsaturated.",
+  "events": [
+    {
+      "target": "ndx100",
+      "severity": 2,
+      "issue": "NVDA (issuer): Confirmed adverse change (verifier found T1 quote in the 10-Q): material weaknesses in ICFR (tone at the top; undisclosed relationships); FY2026 ICFR conclusion and PwC ICFR opinion no longer to be relied upon; disclosure controls not effective at 25 Oct 2026. No restatement.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "NVDA (issuer): investigations and export fine: SEC, DOJ, Commerce and state investigations open; self-reported export-control fine reasonably possible and could be material, no estimate. No enforcement action disclosed.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "NVDA (issuer): CEO governance: Huang resigned 11 Nov over Code of Conduct violations, reinstated 22 Nov on $1 salary; retention RSUs to top executives. Key-person risk.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "NVDA listing (Nasdaq): 10-Q filed 9 Dec within the 12b-25 extension; no delisting or index-eligibility issue.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "XNAS.L / Xtrackers (IE) plc: Keeps HMRC reporting status (7 Dec list); 1 Dec Xtrackers RNS bodies still unread. Watch; to 2 only if the RNS confirms a line or benchmark change.",
+      "url": "https://assets.publishing.service.gov.uk/media/6b168836b04836b2d1123fe5/20261204_Master-Weblist.ods",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "ANT (Anthropic): lockup supply: 303m shares released 15 Dec with no reported disruption; further releases 5 Jan, 19 Jan, 2 Feb and ~1.7bn after FY26 earnings. Float/weight changes and volatility for the new NDX member.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "date": "2026-11-19"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "QQQ, QQQM, CNDX.L, EQQU.L (Nasdaq-100 trackers): Routine annual reconstitution effective 21 Dec: ANT, GM, HLT, KMB, MDLN in; ALNY, CRWV, DXCM, MCHP, ODFL out. No benchmark change.",
+      "url": "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "SPXS.L, CSPX.L, VUAA.L, SPY, VOO (S&P 500 trackers): Routine December rebalance effective 21 Dec; UCITS lines keep HMRC reporting status.",
+      "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600",
+      "date": "2026-12-16"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "VWRA.L, FWRA.L (FTSE All-World): ANT fast entry 21 Dec is routine; both keep HMRC reporting status; no VWRA fee/benchmark/AGM notice found (negative check).",
+      "url": "https://www.gov.uk/government/publications/offshore-funds-list-of-reporting-funds",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "em",
+      "severity": 1,
+      "issue": "MSCI Indonesia (EM trackers): Standalone reclassification consultation pending (decision path toward June 2027); no December update.",
+      "url": "https://www.msci.com/indexes/index-resources/index-consultations",
+      "date": "2026-10-01"
+    }
+  ]
+}

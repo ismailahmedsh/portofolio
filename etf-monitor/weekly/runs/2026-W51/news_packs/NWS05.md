@@ -1,0 +1,35 @@
+# Week pack NWS05: Cyclical sectors and financials (week 2026-W51)
+
+## Scope (pillars v3)
+Explorer rounds on banks and insurers (results, capital rules, stress tests), industrials and defence (orders, procurement budgets), materials and mining equities, transport, and consumer discretionary and housing. Scores financials, industrials_defense_infra, materials_mining_metals and consumer from -2 to +2 against the world.
+
+Sources: Web search. Primary sources: company releases; regulators (Fed stress tests, EBA, Basel Committee); defence budget documents. Tier 2 press. yfinance returns for each sector group.
+
+## Fund groups you score (-2..+2 for the next 1-3 months; NWS: against the world; premium-income groups: against their underlying)
+financials, industrials_defense_infra, materials_mining_metals, consumer, us_small_mid_value
+
+Owner mix: world 70% (VWRA.L), S&P 500 20%, Nasdaq-100 10%. Owner-mix groups: global_equity (world), us_large_broad (S&P 500), tech_ai_semis and us_large_broad (Nasdaq-100). Crypto excluded by the owner.
+
+## Group moves against the world (proxy ETF; z on 52-week volatility; |z| > 2 = unexplained, seed a topic)
+| group | proxy | 1w vs world % | z | 4w vs world % | z | unexplained |
+|---|---|---|---|---|---|---|
+| financials | XLF | -0.3 | -0.16 | -3.59 | -0.96 |  |
+| industrials_defense_infra | XLI | 0.04 | 0.03 | 1.82 | 0.59 |  |
+| materials_mining_metals | XLB | -3.12 | -1.45 | -2.59 | -0.6 |  |
+| consumer | XLY | 0.69 | 0.38 | 0.44 | 0.12 |  |
+| us_small_mid_value | IJR | -0.59 | -0.38 | -2.12 | -0.69 |  |
+
+## Lines
+Held: NVDA, VWRA.L
+Shortlisted (orders, line-choice winners, owner-confirmed): SPXS.L, VWRA.L, XNAS.L
+Same-index substitutes: world: VWRA.L, FWRA.L, ACWD.L, VT, ACWI; sp500: CSPX.L, VUAA.L, SPXS.L, SPY5.L, HSPD.L, XSPU.L, VOO, IVV, SPYM, SPY; ndx100: CNDX.L, EQQU.L, XNAS.L, QQQM, QQQ
+
+## Macro readings mapped to you
+none mapped
+
+All MAC readings: MAC01 10y-3m +0.59 pts; inverted 0 of last 6 months; Sahm -0.03 (ON); MAC02 HY spread 3.71% (3m +1.01); Baa-10y 1.65 (ON); MAC03 VIX 17.8, VIX/VIX3M 0.87 (off); MAC04 10y TIPS 2.81% (3m +0.13); core CPI 3m ann. 3.6% vs 12m 2.9% (off); MAC05 broad dollar 3m +5.9%; AED/USD 3.6728 (peg 3.6725) (ON); MAC06 1-year daily SPY/IEF correlation +0.08 (ON); MAC07 oil 83.3 USD, 3m -36.3% (ON); MAC08 NFCI -0.43 (off); MAC09 world -7.7% from high (-7.7% from 52-week high); below 10-month average; 12-1 return +7.8%; equal-weight vs S&P 500 6m +4.2% (off); MAC10 5 of 9 flags on (policy-uncertainty flag off) (ON)
+
+## Last week
+{"group_scores": [{"group": "materials_mining_metals", "score": 0, "confidence": "low", "rationale": "NBS Nov PMI 49.4 with input prices 56.8->49.5 and output 46.3; NBS Nov 21-30 monitor (verified) shows copper -10.3% and 41/50 products lower. Both negative signals share one issuer. Counter-evidence from T3 copper coverage: firm Yangshan physical premium Dec 3, Dec 4 drop tied to AI risk-off, and post-window premium easing read as a squeeze unwind rather than a demand break; RatingDog PMI still expansionary at 51.6. Li's policy language vague; Politburo easing Dec 7 is post-window. Held at 0, -1 candidate.", "falsifier": "T2 wire attributing the late-Nov copper/chemicals slide to a China demand break plus weak iron ore (-1); CEWC quantified fiscal/property stimulus and December rebound in input prices (0 or +1).", "fact_ids": ["E4-F1", "E4-F2", "E4-F4", "E4-F5", "E4-F6", "E6-F1", "E6-F2", "E6-F3", "E6-F4", "E6-F6"], "n_sources": 3}, {"group": "financials", "score": 0, "confidence": "low", "rationale": "In-window regulatory flow mildly deregulatory (CAMELS overhaul finalized Dec 4, OCC assessment-rate cut, OCC VC interpretive letter); no Basel III/eSLR/CCyB action. United Fidelity ($5.9bn, $1.83bn DIF cost) failed Nov 27, pre-window, cause undisclosed, no contagion evidence; OCC testimony silent on stress. BDC/private-credit checks not run.", "falsifier": "T2 tying United Fidelity to fraud/NDFI losses shared with peers, KRE drawdown with deposit outflows, BDC non-accrual wave or FDIC special assessment (-1); Basel III re-proposal or eSLR final rule easing capital (+1).", "fact_ids": ["E2-F6", "E2-F7", "E2-F8", "E2-F9", "E2-F10", "E7-F4", "E7-F5", "E2-F1", "E2-F2", "E7-F1"], "n_sources": 3}, {"group": "industrials_defense_infra", "score": 0, "confidence": "low", "rationale": "ISM Nov 55.4 (verified), new orders 56.9, employment up, but prices 70.2 and tariff complaints cap margins. Defence: Dec 11 CR unresolved with Democrats seeking Iran-offensive limits (CNBC, Breaking Defense), offset by munitions demand above output (Lockheed) and replenishment pressure. Post-window CR-to-March reports are background only.", "falsifier": "Enacted CR/omnibus with sizeable munitions plus-up and FY27 NDAA (+1); lapse/shutdown after Dec 11 or clean long CR with no plus-up (-1).", "fact_ids": ["E3-F1", "E3-F2", "E3-F3", "E3-F4", "E3-F5", "E3-F6", "E3-F7"], "n_sources": 4}, {"group": "consumer", "score": 0, "confidence": "low", "rationale": "Salesforce Cyber Week US +4.8% nominal with discounts 4pts deeper at 35%; Dollar General (traffic +1.4%) and Ulta (transactions +4.0%) raised guidance, but part of the EPS lift is one-off IEEPA tariff refunds (~$0.25 of DG guide; 210bp of Dollar Tree comp, background). 30y mortgage 7.21% (verified), ~100bp above a year ago. Steady, not accelerating; no T2 or real-terms read. Confidence lowered to low by unsaturated cap.", "falsifier": "T2 plus Adobe price-index data showing real holiday growth well above trend and clean ex-refund raises (+1); sub-inflation real tallies, December guidance cuts or hawkish FOMC (-1).", "fact_ids": ["E1-F1", "E1-F2", "E1-F4", "E1-F5", "E1-F6", "E1-F7", "E1-F8", "E8-F3", "E8-F5"], "n_sources": 4}, {"group": "us_small_mid_value", "score": 0, "confidence": "low", "rationale": "Nov payrolls -6k with 78k downward revisions and unemployment 4.0%; futures price a 25bp hike Dec 9 at 91-94% with no 50bp priced; 7.21% mortgage rate weighs on housing-linked small caps; no regional-bank contagion from United Fidelity so far. Unresolved until FOMC.", "falsifier": "50bp hike or steeper dots, or regional-bank contagion (-1); 25bp hike with dovish SEP signalling pause (+1).", "fact_ids": ["E5-F1", "E5-F3", "E5-F4", "E5-F5", "E5-F12", "E1-F8", "E2-F1"], "n_sources": 4}], "open_threads": ["T2 cause of late-Nov China copper/chemicals slide (materials -1 candidate)", "United Fidelity failure cause and in-window regional-bank/BDC stress", "T2/Adobe real-terms Cyber Week read and ex-refund retailer guidance", "NVDA wire confirmation, Item 5.02 8-Ks, any Commerce/BIS or DOJ action", "Dec 11 CR outcome and munitions plus-up size (post-window)", "Dec 8-9 FOMC hike size and SEP path (post-window)", "CEWC 2027 fiscal deficit and special bond quota after Dec 7 Politburo", "Q3 QBP problem-bank count and NDFI data", "Basel III endgame re-proposal / eSLR final rule timing", "Lululemon Dec 8 results and mid-December retailer guidance", "Bundestag 25-Mio-Vorlagen and NSPA awards (not covered)", "Rio Tinto Dec 14 investor update"]}
+
+## Activity index A = 1 (explorer floor = 1 + A = 2, cap 6 per round)

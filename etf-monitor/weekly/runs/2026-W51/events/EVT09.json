@@ -1,0 +1,77 @@
+{
+ "pillar_id": "EVT09",
+ "week": "2026-W51",
+ "summary": "Deposit-week calendar: no execution conflict for the January VWRA.L order if placed 4-7 Jan in the London afternoon (LSE half days 24/31 Dec, closed 25/28 Dec and 1 Jan; payrolls 8 Jan, CPI 13 Jan, FOMC 26-27 Jan). VIX/VIX3M 0.86 on 18 Dec after a one-day 1.02 inversion on 10 Dec. NDX and S&P reconstitutions effective 21 Dec are mechanical. NVDA (held) stays at severity 2 on its T1-verified 10-Q control failures and federal probes. All group scores 0, low confidence.",
+ "events": [
+  {
+   "target": "NVDA",
+   "severity": 2,
+   "issue": "T1 adverse change confirmed by the verifier. The Q3 FY27 10-Q (EDGAR shows filed 2026-12-09) says disclosure controls were not effective as of 25 Oct 2026 because of material weaknesses; FY26 10-K ICFR conclusion, PwC ICFR opinion and Q1/Q2 Item 4 conclusions should no longer be relied on; SEC, DOJ, Commerce and state authorities are investigating; export-control fines 'reasonably possible and could be material'. No restatement, no 8-K 4.02, no 8-K after 9 Dec (EDGAR, fetched 19 Dec). Not 3: no charge, sanction or loss of market access. Verified quote: 'our disclosure controls and procedures (as defined in Rule 13a-15(e) under the Exchange Act) were not effective'. No Reuters/Bloomberg T2 coverage found; T3 summaries (Unite.AI, Newsquawk) match.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "date": "2026-12-09"
+  },
+  {
+   "target": "NVDA insider Form 144s",
+   "severity": 0,
+   "issue": "Dabiri 439 sh (~$57k) 7 Dec; Kress ~$4.4m 10 Dec; Teter ~$3.9m 14 Dec; vest-related sales under pre-set plans. Immaterial.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/primary_doc.xml",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "XNAS.L / EQQU.L / CNDX.L",
+   "severity": 0,
+   "issue": "Scheduled NDX annual reconstitution effective before the 21 Dec open (verified on the Nasdaq release). Mechanical; check the post-event tracking difference.",
+   "url": "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+   "date": "2026-12-11"
+  },
+  {
+   "target": "Anthropic (ANT) ~2.4% NDX weight",
+   "severity": 1,
+   "issue": "Watch: ~1.3bn shares unlock across 15 Dec, 5 Jan, 19 Jan, 2 Feb as passive funds take the position; concentration and volatility risk for NDX lines. T3 sources only.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-key-dates-watch-100000518.html",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "SPXS.L / CSPX.L",
+   "severity": 0,
+   "issue": "Routine S&P 500 rebalance effective 21 Dec; Notice 2026-61 keeps 871(m) delta-one treatment. Issuer RNS checks not completed.",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "VWRA.L / FWRA.L",
+   "severity": 0,
+   "issue": "Only daily NAV RNS for VWRA 7-18 Dec; FTSE GEIS December review and ANT fast entry effective 21 Dec are scheduled and mechanical. FWRA not checked.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "MAC03 VIX/VIX3M input (engine)",
+   "severity": 0,
+   "issue": "Verifier lowered 1 -> 0. Cboe closes: 1.02 on 10 Dec, 0.97-0.98 on 14-16 Dec, 0.93 on 17 Dec and 0.857 on 18 Dec (17.39/20.29). The pack's 0.87 is near the 18 Dec close, so this is most likely a date-alignment difference, not bad data. The signal is off either way. Engine note only, not news.",
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "Federal Register 871(m) applicability-date amendment",
+   "severity": 1,
+   "issue": "Watch item open: no IRS FR document on 871(m) or dividend equivalents 1 Nov-18 Dec 2026.",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=internal-revenue-service&conditions[publication_date][gte]=2026-11-01&order=newest&per_page=40",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "US withholding / estate tax (non-treaty UAE resident)",
+   "severity": 0,
+   "issue": "No change in the IRS newsroom, IRS drop or Federal Register in the window; US$60k US-situs cap logic unchanged.",
+   "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
+   "date": "2026-12-17"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "January VWRA.L order window: avoid 24/31 Dec (LSE half days) and 25/28 Dec, 1 Jan (closed); prefer 4-7 Jan before payrolls (8 Jan) and CPI (13 Jan). UAE closed 1 Jan: send AED by 30 Dec or after 4 Jan.",
+   "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+   "date": "2026-12-18"
+  }
+ ]
+}

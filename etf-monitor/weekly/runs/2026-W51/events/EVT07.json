@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT07",
+  "week": "2026-W51",
+  "summary": "No sanctions, capital-control or market-access change touched a held line or sleeve in 5-18 Dec. Verified T1: BIS added 47 chip-diversion intermediaries to the Entity List (18 Dec) and set worldwide BSPD/Cryo-ECAD controls (15 Dec); the EU adopted its 22nd Russia package (17 Dec) with no China/HK or index-constituent parent named. OFAC's in-window actions were Russia licence amendments and a Bahamas narcotics network. All group scores 0, low confidence (unsaturated). Gate checks (IBKR SPXS.L/XNAS.L permission, Irish Finance Bill, US withholding/estate situs) remain unverified.",
+  "events": [
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "BIS 18 Dec Entity List rule (47 entities, Megaspeed/Aolani/ZData, footnote-4 FDPR) tightens chip-diversion enforcement; no direct hit on Nasdaq-100 constituents; no H200 halt confirmed. Watch.",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "BIS IFR effective 15 Dec: worldwide licence requirement on BSPD/Cryo-ECAD/quantum items; China not named; comments due 16 Feb 2027.",
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25447.txt",
+      "date": "2026-12-15"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "EU 22nd Russia package adopted: 64 more Russian FIs under transaction ban, 82+81 listings, sanctions extended to 36 months; no China/HK or index-constituent parent named in Commission summary.",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "OFAC GL 131M (Lukoil International sale under licence); watch buyer identity for energy constituents.",
+      "url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "IBKR trading permission for UAE-resident account unverified for a second week (buyable gate).",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "IBKR trading permission for UAE-resident account unverified for a second week (buyable gate).",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Irish Finance Bill 2026 UCITS provisions and US Section 899/NRA withholding/estate situs unverified (sources 403). No adverse provision confirmed.",
+      "url": "https://www.oireachtas.ie/en/bills/",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Holiday schedule: LSE half days 24/31 Dec, closed 25/28 Dec and 1 Jan; NYSE closes 13:00 ET 24 Dec, closed 25 Dec. Avoid late-session orders.",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "UAE AED-to-USD funding path: no in-window FATF/CBUAE/FinCEN/EOCN change; FinCEN UBL-UAE 311 NPRM (4 Dec) is bank-specific; next FATF plenary Feb 2027.",
+      "url": "https://www.uaeiec.gov.ae/en-us/news",
+      "date": "2026-12-18"
+    }
+  ]
+}

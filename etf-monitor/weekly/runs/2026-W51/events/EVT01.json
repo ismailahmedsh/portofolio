@@ -1,0 +1,154 @@
+{
+ "pillar_id": "EVT01",
+ "week": "2026-W51",
+ "summary": "No fund corporate action in the 5-18 Dec window changes a held or chosen line. VWRA, QQQ, QQQM, CNDX and S&P 500 lines are at severity 0; XNAS cleared to 0 (11 Dec notice is organisational only). NVDA (held stock), SPXS and FWRA stay at severity 1 on open questions. All three groups score 0 with low confidence; pillar unsaturated.",
+ "events": [
+  {
+   "target": "NVDA",
+   "severity": 1,
+   "issue": "Watch. 10-Q of 9 Dec: no restatement, no 8-K 3.01/4.02 or Wells notice since; but ineffective controls, withdrawn FY26 ICFR reports, SEC/DOJ/Commerce/state probes, Taiwan fines 'reasonably possible and could be material'. 17 Dec Senate Banking hearing: no penalty or charge against Nvidia; board testimony requested.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "date": "2026-12-09"
+  },
+  {
+   "target": "XNAS.L",
+   "severity": 0,
+   "issue": "Lowered from 1. 1 Dec RNS items match EGM notices for other Xtrackers funds (circumstantial, bodies unread). 11 Dec notice: investment manager moves to DWS Investments UK, organisational only.",
+   "url": "https://etf.deutsche-am.com/en-gb/information/etf-documents/notice-to-shareholders/",
+   "date": "2026-12-11"
+  },
+  {
+   "target": "CNDX.L",
+   "severity": 0,
+   "issue": "No notice; TER 0.30% as of 17 Dec.",
+   "url": "https://www.ishares.com/uk/individual/en/products/253741/CNDX",
+   "date": "2026-12-17"
+  },
+  {
+   "target": "EQQU.L",
+   "severity": 0,
+   "issue": "No in-window notice found; Invesco documents page not fetched.",
+   "url": "https://www.invesco.com/nl/en/financial-products/etfs/invesco-eqqq-nasdaq-100-ucits-etf-acc.html",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "QQQ",
+   "severity": 0,
+   "issue": "Routine 485BPOS/497K 18 Dec; fee 0.18%; no N-14.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312526502971/d187626d497k.htm",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "QQQM",
+   "severity": 0,
+   "issue": "Routine 497K 18 Dec; fee 0.15%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "ndx100",
+   "severity": 0,
+   "issue": "Annual NDX reconstitution effective 21 Dec (adds ANT via Fast Entry, GM, HLT, KMB, MDLN; drops ALNY, CRWV, DXCM, MCHP, ODFL). Index-internal.",
+   "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+   "date": "2026-12-12"
+  },
+  {
+   "target": "SPXS.L",
+   "severity": 1,
+   "issue": "No notice 5-18 Dec; swap counterparty list not confirmed by T1 (justETF T3 vs Invesco 2024). Latest T1 factsheet names none.",
+   "url": "https://www.justetf.com/en-be/etf-profile.html?isin=IE00B3YCGJ38",
+   "date": "2026-10-29"
+  },
+  {
+   "target": "sp500",
+   "severity": 0,
+   "issue": "Routine quarterly rebalance effective 21 Dec: LNG, ROIV in; ARE, MOS out.",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "date": "2026-12-04"
+  },
+  {
+   "target": "IVV",
+   "severity": 0,
+   "issue": "15 Dec iShares Trust 497 concerns IVVW objective wording only.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526497482/d22276d497.htm",
+   "date": "2026-12-15"
+  },
+  {
+   "target": "SPY",
+   "severity": 0,
+   "issue": "No EDGAR filing in window; rebrand complete.",
+   "url": "https://www.businesswire.com/news/home/20260113497313/en/NYSE-and-PDR-Services-LLC-Announce-Name-Change-for-Three-Exchange-Traded-Funds/",
+   "date": "2026-01-13"
+  },
+  {
+   "target": "VOO",
+   "severity": 0,
+   "issue": "No 497, N-14 or 8-K 5-18 Dec.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036405&type=497",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "VUAA.L",
+   "severity": 0,
+   "issue": "Only Investor Choice voting notice (10 Nov).",
+   "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+   "date": "2026-11-10"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Routine dividend declaration 10 Dec; OCF 0.14%; no benchmark, fee or USD-line change.",
+   "url": "https://www.londonstockexchange.com/en/news/article/dividend-declaration/8d0a-84-59-d4-aa-4fda9e",
+   "date": "2026-12-10"
+  },
+  {
+   "target": "FWRA.L",
+   "severity": 1,
+   "issue": "Watch; no December notice text found; nothing adverse confirmed.",
+   "url": "https://www.borsaitaliana.it/CAETF/2026-10617-SUPPLEMENTS-52722c67-e4eb-418b-85c2-9638c6220720.pdf",
+   "date": "2026-12-01"
+  },
+  {
+   "target": "ACWD (IE0003XN6812)",
+   "severity": 0,
+   "issue": "No issuer notice; justETF 9 Dec inception date unverified, likely data artefact; LSE XMAW maps to 2014 ISIN.",
+   "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE0003XN6812",
+   "date": "2026-12-09"
+  },
+  {
+   "target": "VT / ACWI",
+   "severity": 0,
+   "issue": "No relevant 497/485 in window.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526489720/d180004d497.htm",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "FTSE GEIS December quarterly review routine, final 7 Dec, effective 21 Dec.",
+   "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506",
+   "date": "2026-12-07"
+  },
+  {
+   "target": "Irish UCITS (UAE resident)",
+   "severity": 0,
+   "issue": "Finance (No. 2) Bill 2026 awaits signature; measures apply to Irish residents only. Oireachtas page returned 403 to verifier.",
+   "url": "https://www.oireachtas.ie/en/bills/bill/2026/98/",
+   "date": "2026-12-16"
+  },
+  {
+   "target": "US-situs holdings",
+   "severity": 0,
+   "issue": "No in-window US withholding or estate change; IRS December releases silent; US$60k cap unaffected.",
+   "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
+   "date": "2026-12-17"
+  },
+  {
+   "target": "LSE venue / IBKR",
+   "severity": 0,
+   "issue": "2027 LSE price list changes member fees only.",
+   "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/londonstockexchange-backup/live-001-01122026-update-to-london-stock-exchange-trading-services-price-list-effective-1-january-2027.pdf",
+   "date": "2026-12-01"
+  }
+ ]
+}
