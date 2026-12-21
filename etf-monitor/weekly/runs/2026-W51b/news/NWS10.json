@@ -1,0 +1,65 @@
+{
+  "pillar_id": "NWS10",
+  "week": "2026-W51b",
+  "window": {"start": "2026-12-19", "end": "2026-12-21"},
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 7,
+  "group_scores": [
+    {
+      "group": "india",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window flow, rupee or policy evidence moves India against the world. The RBI releases for 19-21 Dec (verified) are routine: liquidity operations, a G-sec auction, the G-sec secondary-market Directions and an SLBC meeting. There is nothing on rates, intervention, the rupee or FPIs. The 21 Dec 28-day VRR was undersubscribed at a 6.01% cut-off, so liquidity is not stressed. The SEBI listing has no FPI circular in December. The 18 Dec background (verified) is mixed and cannot set a score. Reserves rose US$3.45bn to US$702.0bn and an MPC member says FIIs returned, but the 50bp hike to 6.00% under calibrated tightening is a headwind for multiples. The default 0 stands.",
+      "falsifier": "Two in-window sources on any of the following: NSDL December month-to-date data showing heavy FPI equity selling with USD/INR weakening through 19 Dec; a CBDT notification or credible Budget-2027 report raising FPI capital-gains tax; the 24/26 Dec WSS showing a sharp fall in reserves.",
+      "fact_ids": ["R1T2-F1", "R1T1-F6", "R1T2-F4", "R1T1-F1", "R1T1-F3"],
+      "n_sources": 2
+    },
+    {
+      "group": "em_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Nothing in the window from India's regulators or index providers changes the EM outlook against the world. Both in-window sources are India-specific null checks, and their dates were verified. EM flow data (EPFR, IIF) and the MSCI Feb-2027 preview are unchecked. EEM's 1-week move of -0.5% (z -0.25) is noise.",
+      "falsifier": "Any of the following: confirmed broad EM equity outflows in EPFR or IIF data for the week to 19 Dec; a major EM currency break with intervention; an in-window MSCI or FTSE India weight or methodology announcement.",
+      "fact_ids": ["R1T2-F1", "R1T1-F6", "R1T2-F4", "R1T3-F1"],
+      "n_sources": 2
+    }
+  ],
+  "severities": [
+    {"target": "India equity (INDA and other UCITS India funds)", "severity": 1, "issue": "Watch item from background (18 Dec MPC minutes, verified). Repo is at 6.00% after a 50bp hike on a 5-1 vote, under calibrated tightening. This is a headwind for multiples, partly offset by the FII return noted by one MPC member. It is not a structural or access change.", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "date": "2026-12-18"},
+    {"target": "India FPI taxation (UCITS India fund NAV; EVT06/TAX01)", "severity": 0, "issue": "There is no SEBI FPI circular in December (verified; the latest circular is dated 18 Dec). CBDT returned 403, so a CBDT change is unverified rather than ruled out.", "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0", "date": "2026-12-21"},
+    {"target": "RBI Secondary Market Transactions in G-sec Directions 2026", "severity": 0, "issue": "Issued 21 Dec (the title was verified on the release list). The text was captcha-blocked, so any effect on FPI or FAR access is unverified. It is likely housekeeping.", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64230", "date": "2026-12-21"}
+  ],
+  "facts": [
+    {"id": "R1T1-F1", "claim": "India FX reserves were US$702.0bn in the week to 11 Dec 2026, up US$3.45bn on the week.", "date": "2026-12-18", "source": "RBI Weekly Statistical Supplement extract", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64221", "quote": "1 Total Reserves 6490232 702042 -5416 3454 -63630 10934 260848 13092", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "R1T1-F2", "claim": "Foreign currency assets rose US$4.1bn in the week to 11 Dec, to US$583.7bn.", "date": "2026-12-18", "source": "RBI Weekly Statistical Supplement extract", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64221", "quote": "1.1 Foreign Currency Assets # 5396173 583709 7017 4119 158806 31426 352733 25922", "tier": "T1", "kind": "fact", "in_window": false, "verified": false},
+    {"id": "R1T1-F3", "claim": "The 2-4 Dec MPC raised the repo rate by 50bp to 6.00% on a 5-1 vote, under a calibrated tightening stance.", "date": "2026-12-18", "source": "RBI, Minutes of the MPC meeting, December 2-4, 2026", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "quote": "Accordingly, the MPC voted to increase the policy repo rate by 50 basis points to 6.00 per cent.", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "R1T1-F4", "claim": "MPC member Nagesh Kumar said FIIs have returned, lifting indices and the rupee.", "date": "2026-12-18", "source": "RBI, Minutes of the MPC meeting, December 2-4, 2026", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "quote": "The FIIs have returned, boosting the Indian stock market indices and leading to rupee appreciation,", "tier": "T1", "kind": "opinion", "in_window": false, "verified": true},
+    {"id": "R1T1-F5", "claim": "The same member expects capital inflows, including FCNR(B), to give a significant BoP surplus.", "date": "2026-12-18", "source": "RBI, Minutes of the MPC meeting, December 2-4, 2026", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "quote": "The capital inflows, including those under the FCNR(B) scheme of RBI, will lead to a significant balance of payments surplus", "tier": "T1", "kind": "opinion", "in_window": false, "verified": false},
+    {"id": "R1T1-F6", "claim": "The 21 Dec 28-day VRR auction was undersubscribed: INR 81,949 crore bid against INR 1,00,000 crore notified, at a 6.01% cut-off.", "date": "2026-12-21", "source": "RBI press release, Result of 28-day VRR auction", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64227", "quote": "Cut off Rate (%): 6.01", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "R1T2-F1", "claim": "The RBI press releases for 19-21 Dec contain no monetary policy, forex, rupee or FPI action. The 21 Dec items are a G-sec auction notice, the G-sec secondary-market Directions, money market operations and the VRR result. The 19 Dec item is an SLBC meeting.", "date": "2026-12-21", "source": "Reserve Bank of India, press releases", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx", "quote": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "R1T2-F2", "claim": "Background: the MPC minutes were published 18 Dec. They record the 50bp hike to 6.00% on a 5-1 vote, an FY27 CPI projection of 5.3% (Q3 6.3%) and FY27 GDP of 7.5%.", "date": "2026-12-18", "source": "RBI, Minutes of the MPC Meeting", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "quote": "voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.", "tier": "T1", "kind": "fact", "in_window": false, "verified": false},
+    {"id": "R1T2-F3", "claim": "Background: the calibrated tightening stance was retained.", "date": "2026-12-18", "source": "RBI, Minutes of the MPC Meeting", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220", "quote": "The MPC also decided to retain the stance of calibrated tightening.", "tier": "T1", "kind": "fact", "in_window": false, "verified": false},
+    {"id": "R1T2-F4", "claim": "The SEBI circulars listing, checked 21 Dec, has no FPI circular in December 2026. The latest circular is dated 18 Dec and covers an advertisement code.", "date": "2026-12-21", "source": "SEBI, Circulars listing (access-dated null check)", "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0", "quote": "Common Advertisement Code for Specified SEBI Regulated Entities", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "R1T2-F5", "claim": "Background: SEBI circular dated 27 Nov 2026 on FPI participation in exchange-traded commodity derivatives.", "date": "2026-11-27", "source": "SEBI, Circulars listing", "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0", "quote": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)", "tier": "T1", "kind": "fact", "in_window": false, "verified": true},
+    {"id": "R1T3-F1", "claim": "The RBI releases for 19-21 Dec are routine, with nothing on intervention, the rupee or FPIs.", "date": "2026-12-21", "source": "Reserve Bank of India press releases", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx", "quote": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026", "tier": "T1", "kind": "fact", "in_window": true, "verified": true},
+    {"id": "R1T3-F2", "claim": "RBI issued the G-sec secondary-market Directions on 21 Dec. This is housekeeping.", "date": "2026-12-21", "source": "Reserve Bank of India press releases", "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx", "quote": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026", "tier": "T1", "kind": "fact", "in_window": true, "verified": true}
+  ],
+  "open_threads": [
+    "NSDL December FPI flows and USD/INR in the window (NSDL returned 503)",
+    "CBDT / Budget-2027 FPI tax (CBDT returned 403)",
+    "EM fund flows, week to 19 Dec (EPFR/IIF; no search budget)",
+    "MSCI Feb 2027 review preview and India weight",
+    "RBI WSS 24/26 Dec: reserves for the week to 18 Dec (confirmatory)",
+    "Scope of the RBI G-sec secondary-market Directions (captcha-blocked)",
+    "21 Dec 'Auction of Government of India Dated Securities' release (missed by the lead; routine, so no score impact)"
+  ],
+  "verifier_changes": [
+    "No score was +/-2 and no severity was 2 or more, so no downgrades were needed. Both group scores stay 0/low, inside the unsaturated cap of |1|/low.",
+    "Fetched 5 URLs: RBI prid=64227 (VRR, 21 Dec: date, 6.01 cut-off and amounts all confirmed), prid=64220 (MPC minutes, 18 Dec: hike and FII quotes confirmed), prid=64221 (WSS, 18 Dec: 702042/3454 confirmed), the RBI press-release list (19-21 Dec contents confirmed) and the SEBI circular list (no December FPI circular confirmed).",
+    "Renumbered the duplicate fact ids (F1-F6, F1-F5, F1-F2) to R1T1-*, R1T2-* and R1T3-*, which match the ids already cited in group_scores.",
+    "Added R1T1-F6 (the in-window VRR, verified) to both groups. The two valid dated in-window sources are the RBI list and the VRR release. R1T3-F1 duplicates the RBI list URL, and the SEBI list is access-dated only.",
+    "Lead omission: the RBI list also shows a 21 Dec 'Auction of Government of India Dated Securities' release. It is routine and changes nothing.",
+    "Marked the 18 Dec background facts out of window. They are confirmed but cannot set a score."
+  ]
+}

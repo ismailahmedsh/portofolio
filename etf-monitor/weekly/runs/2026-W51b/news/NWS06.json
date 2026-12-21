@@ -1,0 +1,267 @@
+{
+  "pillar_id": "NWS06",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 8,
+  "group_scores": [
+    {
+      "group": "healthcare_biotech",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window (Dec 19-21) development on MFN deals, Section 232 pharma tariffs or IRA negotiation found; White House index through Dec 18 shows no new action (F8). CMS 2028 MFP guidance (F1, verified Dec 17) is procedural. Pre-window background is mixed but mildly constructive: FDA approvals (F2, F3), trial deregulation (F4), 340B tightening (F5), against Medicare GLP-1 cost growth (F6, verified) and Sanders PDUFA pressure (F7, opinion). XLV -3.9% 4w (z -0.73) is within range. No in-window source, so 0.",
+      "falsifier": "Two in-window sources reporting new MFN demands, a Section 232 pharma tariff proclamation, or IRA 2028 cuts hitting large-cap pharma (-1); or a broad tariff exemption / MFN settlement (+1).",
+      "fact_ids": [
+        "NWS06-r1-a1-F1",
+        "NWS06-r1-a1-F2",
+        "NWS06-r1-a1-F3",
+        "NWS06-r1-a1-F4",
+        "NWS06-r1-a1-F5",
+        "NWS06-r1-a1-F6",
+        "NWS06-r1-a1-F8"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "utilities_realestate",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Rate backdrop negative for duration-sensitive sectors: Fed hiked to 4.00-4.25% on Dec 9 with inflation 'elevated' (F1, F2, both verified), 10y back at 4.98-4.99% Dec 17-18 (F3). All pre-window; the only other item is T3 Nareit opinion (F4). XLU +1.3% vs world last week weakens a fresh negative case. No in-window source, so 0.",
+      "falsifier": "Two in-window sources showing the 10y breaking above ~5.05% with Fed guidance for more hikes (-1); or falling yields with large hyperscaler PPAs or favourable rate-case rulings (+1).",
+      "fact_ids": [
+        "NWS06-r1-a2-F1",
+        "NWS06-r1-a2-F2",
+        "NWS06-r1-a2-F3",
+        "NWS06-r1-a2-F4"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "consumer",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Only fact is pre-window: November advance retail sales (Census, Dec 16, verified) flat m/m, +6.2% y/y (F1). No in-window search on staples weakness drivers or holiday data. XLY +0.4% vs world 4w (z 0.1). Fewer than 2 valid dated sources, so 0.",
+      "falsifier": "Two in-window sources showing staples guidance cuts or weak holiday sales (-1); or strong holiday spending data (SpendingPulse/Adobe beats) (+1).",
+      "fact_ids": [
+        "NWS06-r1-a3-F1"
+      ],
+      "n_sources": 1
+    },
+    {
+      "group": "us_factor_dividend",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Higher policy rate and 10y near 5% (F1-F3) are a standing headwind for high-dividend value tilts like SCHD; 30% US withholding is structural, not a weekly signal. No in-window driver sourced. SCHD -2.7% 4w (z -0.65) within range.",
+      "falsifier": "Two in-window sources showing further yield rises or dividend cuts in SCHD top holdings (-1); or rotation into value/defensives on falling yields (+1).",
+      "fact_ids": [
+        "NWS06-r1-a2-F1",
+        "NWS06-r1-a2-F2",
+        "NWS06-r1-a2-F3"
+      ],
+      "n_sources": 2
+    }
+  ],
+  "severities": [
+    {
+      "target": "Rate-sensitive sectors (XLU, REIT funds, SCHD): Fed policy direction",
+      "severity": 1,
+      "issue": "Watch. Fed hiked to 4.00-4.25% on Dec 9, 2026 with inflation 'elevated'; 10y back near 5% (4.98% Dec 18). Discount-rate headwind on utilities, REITs, dividend tilts. Pre-window background.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09",
+      "verified": true
+    },
+    {
+      "target": "Novo Nordisk (NVO) / Eli Lilly (LLY) GLP-1 franchise",
+      "severity": 1,
+      "issue": "Watch. Medicare $50 obesity pilot: 1.1M enrollees, almost $900M cost in five months. Volume tailwind but may invite budget scrutiny or price renegotiation.",
+      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/",
+      "date": "2026-12-15",
+      "verified": true
+    },
+    {
+      "target": "Large-cap pharma with drugs selected for 2028 IRA negotiation/renegotiation",
+      "severity": 0,
+      "issue": "Info. CMS final guidance on effectuating the 2028 maximum fair price. Procedural, no new pricing shock.",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+      "date": "2026-12-17",
+      "verified": true
+    }
+  ],
+  "facts": [
+    {
+      "id": "NWS06-r1-a1-F1",
+      "claim": "CMS final guidance on effectuating the 2028 maximum fair price for drugs selected for negotiation or renegotiation. Procedural; no new drug list.",
+      "date": "2026-12-17",
+      "source": "CMS fact sheet",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+      "quote": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS06-r1-a1-F2",
+      "claim": "FDA approved Novartis's Khondaya (ianalumab), the first treatment for severe Sjogren's disease.",
+      "date": "2026-12-15",
+      "source": "FDA press announcement",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "quote": "The FDA granted approval of Khondaya to Novartis Pharmaceuticals Corporation.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a1-F3",
+      "claim": "FDA approved Novo Nordisk's next-generation weight-loss treatment CagriSema.",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+      "quote": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval on Thursday",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a1-F4",
+      "claim": "FDA proposed a major overhaul of clinical trial regulations (Operation TrialBlazer). Deregulatory for drug development.",
+      "date": "2026-12-18",
+      "source": "FDA press announcement",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "quote": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a1-F5",
+      "claim": "The administration will restrict 340B eligibility for some clinics. Mildly favourable to manufacturers.",
+      "date": "2026-12-17",
+      "source": "STAT Pharmalot",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/",
+      "quote": "Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a1-F6",
+      "claim": "Medicare's $50 obesity drug pilot enrolled 1.1M seniors and cost almost $900M in five months. Volume tailwind for LLY/NVO and a budget-pressure signal.",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/",
+      "quote": "Medicare's obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS06-r1-a1-F7",
+      "claim": "Sen. Sanders plans to use the PDUFA reauthorization bill to push for drug price cuts. Legislative intent, not enacted.",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/",
+      "quote": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a1-F8",
+      "claim": "White House fact sheets index (page 1) shows no MFN, TrumpRx or Section 232 pharma tariff action through Dec 18.",
+      "date": "2026-12-18",
+      "source": "White House fact sheets index",
+      "url": "https://www.whitehouse.gov/fact-sheets/",
+      "quote": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a2-F1",
+      "claim": "FOMC raised the fed funds target range 25bp to 4.00-4.25% at its Dec 8-9, 2026 meeting.",
+      "date": "2026-12-09",
+      "source": "Federal Reserve Board, FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS06-r1-a2-F2",
+      "claim": "The FOMC statement says inflation remains elevated. Hawkish backdrop for rate-sensitive sectors.",
+      "date": "2026-12-09",
+      "source": "Federal Reserve Board, FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "quote": "Inflation remains elevated.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS06-r1-a2-F3",
+      "claim": "US Treasury 10y par yield 4.98% on Dec 18 and 4.99% on Dec 17, up from 4.84% on Dec 15, below early-December 5.01-5.08%.",
+      "date": "2026-12-18",
+      "source": "US Treasury, Daily Par Yield Curve Rates (CSV)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "quote": "12/18/2026 ... 4.98",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a2-F4",
+      "claim": "Nareit Dec 17 piece argues REITs can handle a choppy 2027. Industry opinion; no in-window REIT/rate news on the newsroom.",
+      "date": "2026-12-17",
+      "source": "Nareit (REIT.com) news",
+      "url": "https://www.reit.com/news",
+      "quote": "Economists Say REITs Well-Positioned to Navigate Potential Choppy Market in 2027",
+      "tier": "T3",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS06-r1-a3-F1",
+      "claim": "November 2026 advance retail sales (released Dec 16) virtually unchanged m/m, +6.2% y/y.",
+      "date": "2026-12-16",
+      "source": "US Census Bureau, Advance Monthly Retail Trade",
+      "url": "https://www.census.gov/retail/sales.html",
+      "quote": "virtually unchanged (±0.4 percent)* from the previous month, but up 6.2 percent (±0.7 percent) from November 2025.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    }
+  ],
+  "open_threads": [
+    "MFN / Section 232 pharma tariff status in T2 press (unchecked; search budget ran out, Fierce/HHS returned 403)",
+    "IRA 2028 selected-drug list and renegotiation cut sizes",
+    "PDUFA reauthorization and Sanders drug-price amendments (early 2027, low near-term weight)",
+    "Large-cap pharma company news Dec 19-21",
+    "Utilities/REIT in-window drivers and Fed path after the Dec 9 hike (dot plot not retrieved)",
+    "AI data-center PPAs and utility rate cases (not covered)",
+    "SCHD December distribution and index reconstitution (Schwab page returned 403)",
+    "Staples weakness drivers and holiday retail data (not covered)",
+    "Owner-mix no-material-news check for VWRA.L / S&P 500 / Nasdaq-100 (not completed)"
+  ],
+  "verifier_changes": [
+    "No score was +/-2 and no severity was 2 or more, so no mandatory downgrades applied; all four groups already at 0/low.",
+    "Spot-checked 4 cited URLs (Fed FOMC Dec 9 statement, STAT Medicare GLP-1 pilot Dec 15, Census retail sales Dec 16, CMS 2028 MFP guidance Dec 17): pages exist, dates match, quotes present. Marked verified=true; other facts left verified=false (not fetched).",
+    "Confirmed no fact is inside the 2026-12-19..21 window; all are background.",
+    "Renamed duplicate lead fact ids (F1..F8, F1..F4, F1) to explorer-namespaced ids NWS06-r1-a{1,2,3}-F* to match group fact_ids.",
+    "Unsaturated pillar cap (|score|<=1, confidence low) applied; no change needed.",
+    "consumer has fewer than 2 valid dated sources: stays 0/low."
+  ]
+}

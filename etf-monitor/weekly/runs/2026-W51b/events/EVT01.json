@@ -1,0 +1,98 @@
+{
+  "pillar_id": "EVT01",
+  "week": "2026-W51b",
+  "summary": "No fund corporate action on any held or candidate line in 19-21 Dec. All severities are at most 1. US relative moves come from a semis-led relief rally plus a VT world-proxy artifact (missing 18 Dec dividend). Watch items: NVDA governance and export-control escalation (Senate passed chip bills 20 Dec), XNAS delisting-programme clearance, SPXS T1 counterparties, ACWD ISIN mis-mapping, Irish Finance Act text.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "NVDA (held single stock): On watch. EDGAR (verified 21 Dec) shows no 8-K after 9 Dec; latest is a Form 4 dated 16 Dec. Escalating pressure: Senate Banking summons and subpoena threat (17 Dec), preservation letters (18 Dec), chip bills passed Senate (20 Dec). Raise to 2 on a restatement, Nasdaq notice, BIS or Taiwan penalty, or indictments.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=include&count=40",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "AI-chip export regime (semis issuers incl. NVDA): Senate unanimously passed the AI OVERWATCH Act, Chip Security Act and MATCH Act (verified T1 and T2); they go to the House. Megaspeed is on the BIS Entity List. Enactment and binding effect pending.",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "date": "2026-12-20"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "XNAS (Xtrackers Nasdaq 100 UCITS ETF 1C, IE00BMFKG444): Still no direct confirmation that XNAS is outside the Xtrackers LSE/SIX/HK share-class delisting programme or unaffected by the 1 Dec RNS and 16 Dec EGMs. justETF (T3) still shows the LSE USD line.",
+      "url": "https://etf.deutsche-am.com/en-gb/IE00BMFKG444-nasdaq-100-ucits-etf-1c/",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 1,
+      "issue": "SPXS (Invesco S&P 500 UCITS ETF, synthetic): The Invesco product page names no swap counterparties. justETF (T3) lists five counterparties (BofA ML, GS, JPM, MS, Nomura), so concentration looks diversified, but there is no T1 confirmation.",
+      "url": "https://www.invesco.com/uk/en/financial-products/etfs/invesco-sp-500-ucits-etf-acc.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "FWRA.L",
+      "severity": 1,
+      "issue": "FWRA (Invesco Markets II plc): Carried-over watch. Notice text not retrieved. justETF (T3) shows the LSE USD line still trading at TER 0.15%.",
+      "url": "https://www.investegate.co.uk/company/FWRA",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "ACWD",
+      "severity": 1,
+      "issue": "ACWD (SSGA SPDR ETFs Europe I, IE0003XN6812): ISIN anomaly unresolved. justETF says IE0003XN6812 is the Xtrackers MSCI AC World 1C (launched 9 Dec 2026, XETRA EUR), not SSGA. The line mapping looks wrong; fix the config.",
+      "url": "https://www.investegate.co.uk/company/ACWD",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "VT (Vanguard Total World Stock ETF) / world benchmark data: VT ex-div $1.1642 (~0.79%) on 18 Dec is missing from the pipeline dividend cache, so the world proxy is price-only and the 0.0 weekly reading is an artifact. Recompute on adjusted close before treating US relative moves as unexplained. T3 source only.",
+      "url": "https://stockanalysis.com/etf/vt/dividend/",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "Irish UCITS wrapper (VWRA, SPXS, XNAS) - Finance (No. 2) Act 2026: Signature and final text unconfirmed. There is no Revenue eBrief on investment undertakings or ETFs, and the TCA notes are still the Finance Act 2025 edition.",
+      "url": "https://www.revenue.ie/en/tax-professionals/ebrief/index.aspx",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "VWRA (Vanguard Funds plc): Only the NAV RNS on 19-21 Dec (verified).",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "SPY",
+      "severity": 0,
+      "issue": "SPY: Routine ex-dividend $2.33653 (~0.3%) on 18 Dec.",
+      "url": "https://stockanalysis.com/etf/spy/dividend/",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "SPYM",
+      "severity": 0,
+      "issue": "SPYM (SPDR Portfolio S&P 500 ETF): EDGAR full-text search: no filings naming the fund 19-21 Dec. Registrant CIK not checked.",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22SPDR%20Portfolio%20S%26P%20500%20ETF%22&dateRange=custom&startdt=2026-12-19&enddt=2026-12-21",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "QQQ",
+      "severity": 0,
+      "issue": "QQQ: No ex-date in the week to 18 Dec. The December ex-date is likely 21 Dec (in window, unconfirmed); routine.",
+      "url": "https://stockanalysis.com/etf/qqq/dividend/",
+      "date": "2026-09-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US non-resident estate tax / Section 899: IRS still shows the $60,000 706-NA threshold (reviewed 23 Nov). Section 899 was dropped in 2025; no in-window change.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    }
+  ]
+}

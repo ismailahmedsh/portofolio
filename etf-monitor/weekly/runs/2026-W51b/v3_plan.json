@@ -1,0 +1,63 @@
+{
+ "cash_usd": 678.74,
+ "portfolio_value_usd": 545.94,
+ "sleeve_values": {
+  "world": 545.94,
+  "sp500": 0,
+  "ndx100": 0
+ },
+ "gaps": {
+  "world": 311.33,
+  "sp500": 244.94,
+  "ndx100": 122.47
+ },
+ "orders": [
+  {
+   "sleeve": "world",
+   "ticker": "VWRA.L",
+   "units": 3,
+   "price_usd": 181.98,
+   "cost_usd": 547.64,
+   "gap_before_usd": 311.33
+  }
+ ],
+ "residue_usd": 131.1,
+ "notes": [],
+ "line_choice": {
+  "world": {
+   "winner": "VWRA.L",
+   "why": "London line VWRA.L is cheaper after tax (25 vs 38 bps a year for VT)"
+  },
+  "sp500": {
+   "winner": "SPXS.L",
+   "why": "London line SPXS.L is cheaper after tax (15 vs 42 bps a year for VOO)"
+  },
+  "ndx100": {
+   "winner": "XNAS.L",
+   "why": "London line XNAS.L is cheaper after tax (35 vs 35 bps a year for QQQM)"
+  }
+ },
+ "fit12": {
+  "V_us": 0,
+  "band": "green",
+  "amber": 45000.0,
+  "buy_limit": 54000.0,
+  "cap": 60000.0,
+  "ready_to_buy_us": false
+ },
+ "fit07": {
+  "mix_us_weight": 0.692,
+  "world_us_weight": 0.564,
+  "by_sleeve": {
+   "world": 0.564,
+   "sp500": 1.0,
+   "ndx100": 0.97
+  }
+ },
+ "news_by_sleeve": {
+  "world": 50.0,
+  "sp500": 50.0,
+  "ndx100": 50.0
+ },
+ "macro_state": "watch"
+}

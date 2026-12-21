@@ -1,0 +1,112 @@
+{
+  "pillar_id": "EVT06",
+  "week": "2026-W51b",
+  "summary": "Nothing in 19-21 Dec 2026 changes the tax or legal regime for a UAE-resident holder of VWRA.L, SPXS.L and XNAS.L. The Irish non-resident exemption, the 15% US treaty WHT, the 30% US WHT on direct US holdings (no US-UAE treaty) and the ~US$60k estate cap are all unchanged. The watch items are Finance (No.2) Act enactment, the pending NDAA chip-export package, Section 899 latency, the NVDA investigation, UAE CARF from 1 Jan 2027 and the UBL UAE 311 NPRM. No severity reaches 2.",
+  "events": [
+    {
+      "target": "VWRA.L / SPXS.L / XNAS.L (Irish UCITS: s.739D non-resident exemption, 15% US treaty WHT)",
+      "severity": 1,
+      "issue": "Watch. Enactment of the Finance (No.2) Act 2026 is unconfirmed as of 21 Dec. The s.28/s.29 changes target Irish residents. Revenue has issued no IU eBrief (verified) and there is no new US-Ireland protocol.",
+      "url": "https://www.revenue.ie/en/tax-professionals/ebrief/",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "sp500",
+      "severity": 1,
+      "issue": "Watch only, not an S6 trigger. A Section 899-style NRA dividend surcharge is latent. The stopgap signed 12 Dec carries no tax provisions and the next vehicle is March 2027.",
+      "url": "https://vennstrategies.substack.com/p/venn-tax-weekly-december-11th",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "US estate-tax exposure (IRC 2102, ~US$60k)",
+      "severity": 0,
+      "issue": "Information only. The US$13,000 credit is unchanged (verified). FR 2026-13925 is an administrative QDOT update.",
+      "url": "https://www.law.cornell.edu/uscode/text/26/2102",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "871(m) dividend equivalents",
+      "severity": 0,
+      "issue": "Information only. Notice 2026-61 extends the delta-one-only phase-in.",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "date": "2026-09-23"
+    },
+    {
+      "target": "NVDA (largest semis weight in XNAS.L/QQQ)",
+      "severity": 1,
+      "issue": "Watch. There is a board investigation including possible export-control violations, and the 4 Dec NT 10-Q disclosed material weaknesses. EDGAR shows no 8-K for 17-21 Dec (verified).",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=include&count=40",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "Watch. The NDAA chip export-control package (AI Overwatch, Chip Security, MATCH) is pending after the 10 Dec House vote failed. No BIS rule followed the Trump-Xi meeting.",
+      "url": "https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Information only. The Nasdaq-100 reconstitution took effect before the open on 21 Dec. It is a one-off flow with no regime change.",
+      "url": "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "US tariff regime (IEEPA / Section 122)",
+      "severity": 0,
+      "issue": "Information only. There was no new Supreme Court tariff ruling in December 2026.",
+      "url": "https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs",
+      "date": "2026-02-20"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Information only (lowered by the verifier from 1). The Xtrackers (IE) plc notice of 11 Dec, effective 18 Dec, moves the IM role from DWS Investment GmbH to DWS Investments UK Ltd for Direct Investment Funds. It is organisational, with no change to objectives, policy, risk profile or fees.",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "No swap-counterparty or fee circular was found for 19-21 Dec. The last corporate action was the 100:1 split on 15 Dec 2025.",
+      "url": "https://uk.investing.com/news/company-news/invesco-sp-500-ucits-etf-to-implement-100to1-stock-split-93CH-4336034",
+      "date": "2025-10-30"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "No RNS or notice was found in the window. The investor-choice notice could not be fetched (HTTP 403).",
+      "url": "https://fund-docs.vanguard.com/Vanguard_Funds_plc_Investor_Choice_Notice_EN.pdf",
+      "date": ""
+    },
+    {
+      "target": "UK-listed UCITS ETFs (CCI/PRIIPs)",
+      "severity": 0,
+      "issue": "CCI has been live since 6 Apr 2026 and KIDs are grandfathered to 8 Jun 2027. Nothing changed in the window.",
+      "url": "https://www.ashurstperkinscoie.com/en/insights/consumer-composite-investments-replace-uk-priips-412026-33515-pm/",
+      "date": "2026-04-07"
+    },
+    {
+      "target": "UAE CARF/CRS 2.0 reporting",
+      "severity": 1,
+      "issue": "CARF takes effect 1 Jan 2027 and the Cabinet Decision number is unpublished. This is a reporting change only.",
+      "url": "https://mof.gov.ae/wp-content/uploads/2026/10/CARF-Readiness-Circular.pdf",
+      "date": "2026-10-01"
+    },
+    {
+      "target": "UAE banking access (FinCEN 311, UBL UAE)",
+      "severity": 1,
+      "issue": "Single-institution NPRM with comments closing ~4 Jan 2027. No final rule in the window.",
+      "url": "https://public-inspection.federalregister.gov/2026-24633.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "UAE personal tax / US-UAE treaty",
+      "severity": 0,
+      "issue": "No change. There is no US-UAE treaty, so 30% US dividend withholding applies.",
+      "url": "https://mof.gov.ae/en/news/",
+      "date": "2026-12-11"
+    }
+  ]
+}

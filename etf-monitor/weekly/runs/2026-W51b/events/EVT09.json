@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT09",
+  "week": "2026-W51b",
+  "summary": "Deposit-week calendar is clean for a 4-7 Jan London-afternoon VWRA.L order: LSE shut 25 Dec, 28 Dec and 1 Jan; payrolls 8 Jan, CPI 13 Jan; VIX/VIX3M 0.857. No dislocation, outage or dealing notice. NVDA stays on severity-1 watch for the Megaspeed probes; no T1 adverse event. All group scores 0.",
+  "events": [
+    {
+      "target": "NVDA (held)",
+      "severity": 1,
+      "issue": "Watch. EDGAR shows no 8-K since 9 Dec and no BIS self-report, penalty or charge. Singapore opened a statutory Megaspeed inspection on 20 Dec (T2). NBC reports an 18 Dec Commerce blacklisting of a Megaspeed affiliate, but no such Federal Register rule was found 10-21 Dec. No T1 adverse event, so not severity 2.",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 1,
+      "issue": "January 3-unit order execution window. LSE shut 25 Dec, 28 Dec and 1 Jan; half day 31 Dec; UAE off 1 Jan. AED crediting must land by about 7 Jan to avoid the 8 Jan payrolls release. Daily NAV RNS is normal through 21 Dec and there is no dealing notice.",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "MAC03 VIX/VIX3M data",
+      "severity": 1,
+      "issue": "The pack shows 0.87; the Cboe 18 Dec closes give 17.39/20.29 = 0.857 (verifier-confirmed in the CSV). This is a pipeline timestamp mismatch. Both values are far below the 1.05 trigger.",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "Section 871(m) regime",
+      "severity": 1,
+      "issue": "Notice 2026-61 (21 Sep 2026) extends relief through 2028. The regulation amendment is still unpublished. Favourable; not an S6 trigger.",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "date": "2026-09-21"
+    },
+    {
+      "target": "Micron (MU) in semis/NDX lines",
+      "severity": 1,
+      "issue": "Narrow FQ2 guide plus export-control and China warnings. The shares fell 6.2% on 18 Dec (pre-window). Information only.",
+      "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Synthetic (unfunded swap) accumulating line. Counterparty exposure is information only; no notice found.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Physical full replication. The NDX reconstitution effective 21 Dec is mechanical; no notice found.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BMFKG444",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "CSPX.L",
+      "severity": 0,
+      "issue": "Routine S&P 500 quarterly rebalance effective 21 Dec (LNG, ROIV in; ARE, MOS out).",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "NRA withholding / US estate tax (US$60k cap)",
+      "severity": 0,
+      "issue": "No IRS, Treasury or Federal Register change found through 21 Dec (partial public-inspection read). The cap is unchanged.",
+      "url": "https://www.irs.gov/newsroom",
+      "date": "2026-12-17"
+    }
+  ]
+}

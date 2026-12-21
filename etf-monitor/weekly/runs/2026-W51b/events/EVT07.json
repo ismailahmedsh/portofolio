@@ -1,0 +1,63 @@
+{
+ "pillar_id": "EVT07",
+ "week": "2026-W51b",
+ "summary": "No enacted sanctions, capital-control or market-access change reached the held lines in 19-21 Dec. The Senate agreed S.6088 (AI Overwatch, Chip Security, MATCH) and the House may vote under suspension this week; the 18 Dec BIS Entity List rule targets chip-diversion networks, not licensed China sales. UK licences for third-country Russian oil products expire 1 Jan. Gate checks (IBKR UAE permissions, EU annex, OFAC 19-21 Dec) remain open. All group scores 0, low confidence.",
+ "events": [
+  {
+   "target": "ndx100",
+   "severity": 1,
+   "issue": "S.6088 chip export-control bill passed Senate; House suspension vote possible week of 21 Dec; would cap covered-chip China shipments and push allied SME controls. Not law.",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "date": "2026-12-20"
+  },
+  {
+   "target": "ndx100",
+   "severity": 1,
+   "issue": "BIS Entity List rule (47 entities) targets chip-diversion networks incl. Megaspeed; licensed China sales unchanged; no MOFCOM response found.",
+   "url": "https://www.federalregister.gov/public-inspection/raw_text/202/626/009.txt",
+   "date": "2026-12-18"
+  },
+  {
+   "target": "sp500",
+   "severity": 1,
+   "issue": "Semicap (AMAT, LRCX, KLAC) exposure to MATCH-style SME controls pending in House.",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "date": "2026-12-20"
+  },
+  {
+   "target": "world",
+   "severity": 1,
+   "issue": "UK general licences for third-country-processed Russian oil products and LNG expire 1 Jan 2027; trade-flow watch for India/Turkey/UAE refiners, no issuer named.",
+   "url": "https://www.gov.uk/government/news/expiry-of-general-licences-on-third-country-processed-russian-oil-products-and-lng-to-go-ahead-as-planned",
+   "date": "2026-12-21"
+  },
+  {
+   "target": "VWRA.L",
+   "severity": 0,
+   "issue": "Sanctions owner-mix gate watch-pending: no in-window UK/Treasury designation found; EU annex, OFAC and FTSE Russell checks incomplete. Only NAV RNS filed.",
+   "url": "https://www.investegate.co.uk/company/VWRA",
+   "date": "2026-12-21"
+  },
+  {
+   "target": "XSPU.L",
+   "severity": 1,
+   "issue": "Issuer notices unverified (empty feed); also CSPX, SPXS, SPY5, XNAS, EQQU, FWRA, ACWD.",
+   "url": "https://www.investegate.co.uk/company/XSPU",
+   "date": "2026-12-21"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "LSE half days 24/31 Dec, closed 25/28 Dec; NYSE early close 24 Dec, closed 25 Dec and 1 Jan.",
+   "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+   "date": "2026-12-21"
+  },
+  {
+   "target": "world",
+   "severity": 0,
+   "issue": "IRS US$60k estate threshold and 30% NRA withholding unchanged; Irish UCITS preference holds.",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/nra-withholding",
+   "date": "2026-12-15"
+  }
+ ]
+}

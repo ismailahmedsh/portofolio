@@ -1,0 +1,433 @@
+{
+  "pillar_id": "NWS09",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 9,
+  "group_scores": [
+    {
+      "group": "china",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "In-window signals offset: SCMP 'all-out' stock-support pledge (headline verified on listing, body 403) and Han Wenxiu 'more proactive' fiscal line vs Nomura's tech-hub retail contraction (both SCMP standfirsts). LPR hold 3.0%/3.5% on 21 Dec verified (PBoC T1), as expected. Weak Nov NBS data is pre-window background. No in-window item has two independent sources supporting a direction; unsaturated cap applies.",
+      "falsifier": "-1: Reuters/Bloomberg in-window developer default/failed extension, further 70-city price slide, or MOFCOM countermeasures to US chip bills. +1: confirmed Central Huijin/national-team buying with sizes, or 2027 deficit/special-bond figures above consensus.",
+      "fact_ids": [
+        "NWS09-R1-T1-F1",
+        "NWS09-R1-T2-F7",
+        "NWS09-R1-T2-F8",
+        "NWS09-R1-T2-F9",
+        "NWS09-R1-T2-F1",
+        "NWS09-R1-T2-F2",
+        "NWS09-R1-T3-F2",
+        "NWS09-R1-T3-F10"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "em_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "China weight transmits mixed, unconfirmed signals; LPR hold expected (PBoC, verified); stock-support/fiscal pledges offset by weak consumption. EEM relative moves unremarkable; no non-China in-window driver surfaced.",
+      "falsifier": "+1: surprise China RRR/rate cut with fiscal front-loading. -1: China credit event or broad retaliation hitting EM supply chains, confirmed T1+T2.",
+      "fact_ids": [
+        "NWS09-R1-T1-F1",
+        "NWS09-R1-T1-F2",
+        "NWS09-R1-T2-F7",
+        "NWS09-R1-T2-F8",
+        "NWS09-R1-T2-F9"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "em_asia_other",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Singapore Megaspeed inspection (CNBC, verified, 20 Dec) and entity listings hit SE Asian data-centre intermediaries, not index constituents. MATCH Act ally clauses (CNBC, verified) only passed the Senate. Macau RMB clearing designation (PBoC, verified) immaterial.",
+      "falsifier": "-1: House passes MATCH Act with ally-matching clauses intact and White House backs it, or Chinese rare-earth curbs hitting Korea/Taiwan supply chains.",
+      "fact_ids": [
+        "NWS09-R1-T1-F1",
+        "NWS09-R1-T1-F4",
+        "NWS09-R1-T3-F1",
+        "NWS09-R1-T3-F3",
+        "NWS09-R1-T3-F4"
+      ],
+      "n_sources": 3
+    }
+  ],
+  "severities": [
+    {
+      "target": "China policy rates (LPR)",
+      "severity": 0,
+      "issue": "LPR held 3.0%/3.5% on 21 Dec, as expected (verified).",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026122108221324472/index.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "China monetary stance 2027",
+      "severity": 1,
+      "issue": "Watch: PBoC repeats 'moderately loose', names RRR/rate cuts; timing unknown; 11 Dec background.",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "China property sector",
+      "severity": 1,
+      "issue": "Watch: RE investment -22.1% YTD, new starts -24.8%, sales value -14.7% (NBS, pre-window). No in-window developer event confirmed.",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html",
+      "date": "2026-12-16"
+    },
+    {
+      "target": "GCL Technology (HK solar)",
+      "severity": 1,
+      "issue": "Shares -25% after probe into Zhu Gongshan (headline verified, 16 Dec, pre-window). Single-issuer governance risk; small MCHI weight.",
+      "url": "https://www.scmp.com/business/china-business",
+      "date": "2026-12-16"
+    },
+    {
+      "target": "NVDA (held line)",
+      "severity": 1,
+      "issue": "Senate passed AI Overwatch, Chip Security and MATCH bills 20 Dec (verified); pending in House. Megaspeed diversion headline risk. Route to EVT07.",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "date": "2026-12-20"
+    },
+    {
+      "target": "PDD (Nasdaq-100 constituent)",
+      "severity": 0,
+      "issue": "No in-window SAMR/CAC/HFCAA/entity-list action found; 17 Dec SAMR fine hit Kuaishou. Not press-checked.",
+      "url": "https://www.samr.gov.cn/",
+      "date": "2026-12-17"
+    }
+  ],
+  "facts": [
+    {
+      "id": "NWS09-R1-T1-F1",
+      "claim": "PBoC/NIFC 21 Dec 2026 LPR unchanged: 1Y 3.0%, 5Y+ 3.5%.",
+      "date": "2026-12-21",
+      "source": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026122108221324472/index.html",
+      "quote": "2026年12月21日贷款市场报价利率（LPR）为：1年期LPR为3.0%，5年期以上LPR为3.5%。",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T1-F2",
+      "claim": "PBoC Party Committee relays CEWC: 'moderately loose' stance for 2027, RRR and rate cuts named as tools (background).",
+      "date": "2026-12-11",
+      "source": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
+      "quote": "综合运用降准降息等多种货币政策工具，保持流动性充裕",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T1-F3",
+      "claim": "Same PBoC readout: keep overall social financing costs low; implement moderately loose policy (background).",
+      "date": "2026-12-11",
+      "source": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
+      "quote": "实施好适度宽松的货币政策，加强对实体经济的金融支持。",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T1-F4",
+      "claim": "PBoC Announcement No. 32 (dated 18 Dec, published 19 Dec) authorises BOC Macau Branch as RMB clearing bank for Portuguese-speaking countries; not market-moving.",
+      "date": "2026-12-19",
+      "source": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121819194927060/index.html",
+      "quote": "中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T2-F1",
+      "claim": "NBS: Nov 2026 retail sales +0.5% y/y, IVA +4.6%, unemployment 5.1%.",
+      "date": "2026-12-15",
+      "source": "National Bureau of Statistics",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "quote": "the total retail sales of consumer goods reached 4,409.6 billion yuan, up by 0.5 percent year on year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F2",
+      "claim": "NBS: Jan-Nov FAI -8.9% y/y; real estate development investment -22.1%.",
+      "date": "2026-12-15",
+      "source": "National Bureau of Statistics",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "quote": "that in real estate development declined by 22.1 percent year on year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F3",
+      "claim": "NBS: Jan-Nov new starts -24.8%, new home sales value -14.7%.",
+      "date": "2026-12-16",
+      "source": "National Bureau of Statistics",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html",
+      "quote": "The floor space of buildings newly started was 410.25 million square meters, down 24.8%.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F4",
+      "claim": "NBS: Nov motor vehicle retail sales -20.5% y/y; ex-autos +2.8%.",
+      "date": "2026-12-16",
+      "source": "National Bureau of Statistics",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966110.html",
+      "quote": "the total retail sales of consumer goods reached 46,056.0 billion yuan, up by 1.0% year on year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F5",
+      "claim": "SCMP: Hong Kong stocks near 3-week low on AI-buildout angst and China data; no meaningful fiscal stimulus.",
+      "date": "2026-12-15",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+      "quote": "Shares sag with no 'indication of meaningful fiscal stimulus' from Beijing, economist says, as doubts about AI buildout trouble investors.",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F6",
+      "claim": "SCMP: Beijing signals stronger stock support via 'national team' buyers.",
+      "date": "2026-12-14",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
+      "quote": "The pledge comes amid wider efforts to revive domestic demand, stabilise the property sector and improve oversight of capital markets.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F7",
+      "claim": "SCMP: China vows all-out support for stocks amid calls to refine 'national team' role. Headline confirmed on listing page ('6 hours ago' at 21 Dec fetch); article body 403, unread.",
+      "date": "2026-12-21",
+      "source": "South China Morning Post (listing)",
+      "url": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
+      "quote": "China vows all-out support for stocks amid calls to refine 'national team' role",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T2-F8",
+      "claim": "SCMP: Han Wenxiu says fiscal policy will be 'more proactive and more effective'; reaffirms local-debt risk pledge. Listing-page standfirst only, not re-verified.",
+      "date": "2026-12-21",
+      "source": "South China Morning Post (listing)",
+      "url": "https://www.scmp.com/economy/policy/article/3378850/beijing-reaffirms-pledge-defuse-local-government-debt-risks-despite-challenges",
+      "quote": "Han Wenxiu says country faces 'formidable' economic tasks next year and that fiscal policy will become 'more proactive and more effective'.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F9",
+      "claim": "SCMP/Nomura: retail sales fell across eight major tech hubs on job-security fears. Listing-page standfirst only, not re-verified.",
+      "date": "2026-12-21",
+      "source": "South China Morning Post (listing)",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+      "quote": "Nomura notes retail sales fell across eight major tech hubs, as analysts say job security fears weigh on ordinary workers' spending.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T2-F10",
+      "claim": "SCMP: Bridgewater's China fund may post first annual loss.",
+      "date": "2026-12-18",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+      "quote": "The All Weather Plus No 3 fund fell 1.9 per cent in value in November, taking its annual loss to more than 3 per cent, according to the US firm.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T2-F11",
+      "claim": "SCMP: GCL Technology shares plunge 25% as China probes Zhu Gongshan (headline confirmed, dated 16 Dec).",
+      "date": "2026-12-16",
+      "source": "South China Morning Post (listing)",
+      "url": "https://www.scmp.com/business/china-business",
+      "quote": "GCL Technology shares plunge 25% as China probes solar power tycoon Zhu Gongshan",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T3-F1",
+      "claim": "US Senate passed AI Overwatch, Chip Security and MATCH Acts (plus Blade and ECRA penalty acts) by unanimous consent; House could act as early as next week.",
+      "date": "2026-12-20",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "quote": "Passing these bills is a critical step forward",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T3-F2",
+      "claim": "SCMP: Senate passes bills restricting AI chip exports amid Nvidia/China concerns.",
+      "date": "2026-12-21",
+      "source": "South China Morning Post (tech listing)",
+      "url": "https://www.scmp.com/tech",
+      "quote": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F3",
+      "claim": "Singapore appointed an inspector for Megaspeed and three related firms; announcement could come within days.",
+      "date": "2026-12-20",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "quote": "the announcement could come within days",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "NWS09-R1-T3-F4",
+      "claim": "Commerce/BIS added 47 companies to Entity List incl. Megaspeed International Indonesia and China-based firms.",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "quote": "additional license requirements on, and limits the availability of, most license exceptions for exports",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F5",
+      "claim": "SCMP: Trump administration blacklists Megaspeed unit.",
+      "date": "2026-12-19",
+      "source": "South China Morning Post (tech listing)",
+      "url": "https://www.scmp.com/tech",
+      "quote": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F6",
+      "claim": "Policy shifting toward codifying chip export restrictions into law.",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "quote": "increasingly shifting toward codifying additional restrictions into law",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F7",
+      "claim": "Background: Lutnick testimony on AI-chip export controls after Megaspeed case; H200 sales to China previously allowed.",
+      "date": "2026-12-16",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "quote": "Smuggle America's AI technology to China and you will be found.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F8",
+      "claim": "Background: Treasury outbound investment (COINS Act) still at NPRM stage; comment deadline 7 Dec 2026.",
+      "date": "2026-10-22",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+      "quote": "submission deadline of December 7, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F9",
+      "claim": "Background: BIS news page latest release 16 Nov 2026 on remote access to advanced chips.",
+      "date": "2026-11-16",
+      "source": "Bureau of Industry and Security",
+      "url": "https://www.bis.gov/news-updates",
+      "quote": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F10",
+      "claim": "Background: SAMR fined Kuaishou RMB 417m over 'ghost takeout'; no Dec action naming Alibaba/Tencent/PDD/Meituan seen.",
+      "date": "2026-12-17",
+      "source": "SAMR",
+      "url": "https://www.samr.gov.cn/",
+      "quote": "快手被罚没4.17亿元",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS09-R1-T3-F11",
+      "claim": "Background: China restricts exports of humanoid robots and underlying tech.",
+      "date": "2026-12-01",
+      "source": "CNBC (listing)",
+      "url": "https://www.cnbc.com/china-economy/",
+      "quote": "China restricts exports of humanoid robots — and underlying tech",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "National-team and CSRC support details (SCMP article body 403; no T1 or Reuters confirmation)",
+    "2027 fiscal numbers from CEWC (deficit, special bonds, consumption subsidies)",
+    "MOFCOM retaliation to US Senate chip bills and 18 Dec entity-list additions; House vote timing",
+    "Vanke and developer debt Dec 2026; Nov 70-city home prices",
+    "T2 confirmation of LPR hold and RRR/rate-cut expectations; PBoC MPC Q4 statement",
+    "SAMR/CAC actions on Meituan, Alibaba, PDD, Tencent; HFCAA/PCAOB status",
+    "Nvidia H200 China licence status (route to tech_ai_semis and EVT07)",
+    "Nov 2026 credit data, TSF and M2 (background, 14 Dec)"
+  ],
+  "verifier_changes": [
+    "No +/-2 scores and no severity >=2 in lead output; no downgrades required on those rules.",
+    "Unsaturated cap checked: all group scores already |score|<=1 (all 0) with low confidence; unchanged.",
+    "Spot-checked 6 URLs: PBoC LPR 21 Dec (page exists, date and quote confirmed); PBoC Announcement No.32 (dated 18 Dec, published 19 Dec, quote confirmed); CNBC Senate chip bills (20 Dec, quote confirmed, attributed to Sen. Warren; also includes Blade and ECRA Penalty Increase Acts); CNBC Megaspeed Singapore (published 20 Dec 9:02PM EST despite 12/21 URL; quote confirmed); SCMP china-business listing (F7 headline '6 hours ago' and GCL 16 Dec headline confirmed; Bridgewater 18 Dec confirmed); SCMP F7 article body returned 403 (unconfirmed beyond headline).",
+    "Fact IDs renamed to NWS09-R1-T{1,2,3}-F{n} to remove duplicate F-ids and match group fact_ids.",
+    "F8 and F9 (SCMP economy standfirsts) and SCMP tech listing items not re-verified; marked verified=false.",
+    "Each group retains >=2 valid dated sources (PBoC T1 verified + CNBC/SCMP); no zeroing on source-count rule needed (scores already 0)."
+  ]
+}

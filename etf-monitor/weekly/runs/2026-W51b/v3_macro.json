@@ -1,0 +1,39 @@
+{
+ "MAC03": {
+  "name": "Volatility (execution only)",
+  "reading": "VIX 17.7, VIX/VIX3M 0.87",
+  "flag": false,
+  "execution_only": true
+ },
+ "MAC05": {
+  "name": "Dollar and AED peg",
+  "reading": "broad dollar 3m +5.9%; AED/USD 3.6728 (peg 3.6725)",
+  "flag": true
+ },
+ "MAC06": {
+  "name": "Stock-bond correlation",
+  "reading": "1-year daily SPY/IEF correlation +0.09",
+  "flag": true
+ },
+ "MAC07": {
+  "name": "Oil and growth shock",
+  "reading": "oil 81.0 USD, 3m -15.4%",
+  "flag": false
+ },
+ "MAC08": {
+  "name": "Financial conditions",
+  "reading": "NFCI -0.43",
+  "flag": false
+ },
+ "MAC09": {
+  "name": "Market drawdown, trend and breadth",
+  "reading": "world -7.7% from high (-7.7% from 52-week high); below 10-month average; 12-1 return +7.8%; equal-weight vs S&P 500 6m +3.6%",
+  "flag": false
+ },
+ "MAC10": {
+  "name": "Regime count",
+  "reading": "2 of 9 flags on (policy-uncertainty flag off)",
+  "flag": false,
+  "state": "watch"
+ }
+}

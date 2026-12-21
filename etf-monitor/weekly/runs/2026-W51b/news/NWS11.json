@@ -1,0 +1,498 @@
+{
+  "pillar_id": "NWS11",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "em_asia_other",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Unchanged at 0 (lead had moved it up from -1). Verified in-window T2: Korea Dec 1-20 exports +83.5% with chips +237% (Korea Herald and Korea Times/Yonhap, both confirmed), Taiwan foreign net buying of NT$47.22bn (Focus Taiwan, confirmed). Offsets: Korea foreign net selling of 421bn won on Dec 21, Indonesia's R&I outlook cut (T1, confirmed), and the MSCI Indonesia Standalone consultation (T1 background, confirmed). The USTR Section 301 Korea duty and the VEU expiry are unverified.",
+      "falsifier": "+1 if Korean foreign flows turn net positive for several sessions and the USTR Korea duty is capped at 15% or below or the VEU is replaced by licences. -1 if a Section 301 duty above 15% is confirmed, the VEU lapses with no licence, or MSCI interim feedback confirms the Indonesia reclassification.",
+      "fact_ids": [
+        "KRTW-F1",
+        "KRTW-F2",
+        "KRTW-F3",
+        "KRTW-F4",
+        "KRTW-F6",
+        "KRTW-F7",
+        "KRTW-F9",
+        "KRTW-F11",
+        "KRTW-F12",
+        "KRTW-F14",
+        "DOLLAR-F6",
+        "DOLLAR-F8"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "em_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window dollar, spread or flow data. Background T1 readings (H.10 broad dollar 125.16, EM HY OAS 4.31%) are on the wrong side of the 122 and 4.0% falsifiers. In-window Korea and Taiwan signals are mixed, and there is no coverage of China, India, Turkey or South Africa.",
+      "falsifier": "+1 if the Dec 21 H.10 shows the dollar falling toward 122, EM HY OAS closes below 4.0%, and EPFR shows EM inflows. -1 if OAS goes above 4.5% with EM debt outflows, or a CBRT surprise or lira break is confirmed by T1 and T2 sources.",
+      "fact_ids": [
+        "DOLLAR-F1",
+        "DOLLAR-F2",
+        "DOLLAR-F3",
+        "KRTW-F1",
+        "KRTW-F9",
+        "NWS11-TR-1",
+        "NWS11-TR-2"
+      ],
+      "n_sources": 5
+    },
+    {
+      "group": "latam",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "0: no in-window source. All T1 material (BRL PTAX 5.68, MXN FIX 20.09, Banxico hold at 6.25%, USTR Section 301 Mexico determination) is dated Dec 11-18, which is background and cannot set a score.",
+      "falsifier": "-1 if two in-window T2 reports confirm Brazil fiscal slippage or B3 outflows, or a USTR Mexico tariff action. +1 if BRL trades below 5.50, a US-Mexico deal is signed, or MXN trades below 19.5.",
+      "fact_ids": [
+        "LATAM-F1",
+        "LATAM-F2",
+        "LATAM-F3",
+        "LATAM-F4",
+        "LATAM-F5"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "mena_gulf",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "0: no dated source. The search budget was exhausted and the UKMTO and CBUAE pages returned 403. Background (CBUAE hike, Hormuz and Houthi risk, Brent at $81-83) cannot set a score.",
+      "falsifier": "-1 if two in-window sources confirm Aramco damage, a UKMTO-confirmed Hormuz disruption, or Tadawul foreign outflows. +1 if a Saudi-Houthi or US-Iran ceasefire comes with Gulf foreign inflows.",
+      "fact_ids": [],
+      "n_sources": 0
+    }
+  ],
+  "severities": [
+    {
+      "target": "MSCI Indonesia / Indonesia equity lines (EM and ASEAN funds)",
+      "severity": 3,
+      "issue": "MSCI consultation on reclassifying Indonesia from Emerging to Standalone Market. The freeze continues, an interim update is possible, and a decision is due by Jun 30, 2027. Verifier confirmed the T1 quote in the PDF. This is background (Oct 15) carried to EVT04.",
+      "url": "https://www.msci.com/downloads/documents/press-releases/media-room/Indonesia_PR_Oct_26.pdf",
+      "date": "2026-10-15"
+    },
+    {
+      "target": "Samsung / SK hynix China fabs (Dec 31 VEU expiry) and USTR Section 301 Korea duty",
+      "severity": 1,
+      "issue": "Unverified; on watch. A lapse with no licence, or a duty above 15%, would raise this to 2-3.",
+      "url": "https://www.koreaherald.com/article/10976134",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Taiwan AI-hardware complex",
+      "severity": 1,
+      "issue": "CBC warning on AI-sector risks; a watch item, not a policy change.",
+      "url": "https://focustaiwan.tw/business/202612210013",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Indonesia sovereign (USD and IDR bonds)",
+      "severity": 1,
+      "issue": "R&I affirmed BBB+ and cut the outlook from positive to stable (verified).",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Mexico exports / LatAm funds (USTR Section 301 Mexico)",
+      "severity": 1,
+      "issue": "Determinations published Dec 11; no tariff action or deal found through Dec 16.",
+      "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "Korea equities / EWY",
+      "severity": 0,
+      "issue": "EWY year-end distribution selling of about $2.35bn; technical, and it slowed after Dec 17.",
+      "url": "https://www.koreaherald.com/article/10976149",
+      "date": "2026-12-21"
+    }
+  ],
+  "facts": [
+    {
+      "id": "KRTW-F1",
+      "claim": "Korea exports +83.5% y/y to $78.9bn in Dec 1-20 (KCS data)",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976080",
+      "quote": "South Korea's exports jumped 83.5 percent from a year earlier during the first 20 days of December.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "KRTW-F2",
+      "claim": "Chip exports +237.3% to $39.27bn (49.8% of total); $28.8bn surplus, Dec 1-20",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976080",
+      "quote": "exports of chips soared 237.3 percent to $39.27 billion.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "KRTW-F3",
+      "claim": "Yonhap/Korea Times independently confirms +83.5% Dec 1-20 exports",
+      "date": "2026-12-21",
+      "source": "Korea Times / Yonhap",
+      "url": "https://www.koreatimes.co.kr/economy/20261221/exports-up-835-in-first-20-days-of-december",
+      "quote": "Korea's exports jumped 83.5 percent from a year earlier during the first 20 days of December, data showed Monday.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "KRTW-F4",
+      "claim": "Kospi +2.72% to 5,290.34 Dec 21; foreigners net sold 421bn won",
+      "date": "2026-12-21",
+      "source": "Korea Herald (Yonhap)",
+      "url": "https://www.koreaherald.com/article/10976238",
+      "quote": "foreigners and individuals sold a net 421 billion won and 907.5 billion won, respectively.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F5",
+      "claim": "Won 1,332.4/USD at 3:30pm Dec 21 vs 1,344.4 Dec 15",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976149",
+      "quote": "It was quoted at 1332.4 per dollar as of 3:30 p.m. in Seoul's onshore market Monday.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F6",
+      "claim": "EWY sold Korean shares to fund ~$2.35bn year-end distributions (technical selling)",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976149",
+      "quote": "BlackRock's sales of South Korean shares to fund year-end distributions of about $2.35 billion",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F7",
+      "claim": "Foreign net selling slowed to 360bn won on Dec 17",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976149",
+      "quote": "Foreign investors' net selling also slowed sharply to 360 billion won on Thursday",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F8",
+      "claim": "Dec 18 Kospi 5,150.48; foreigners net sold 292.1bn won (11-session streak)",
+      "date": "2026-12-18",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20261218/kospi-fails-to-ride-wall-street-rally-as-foreign-selling-persists",
+      "quote": "foreign investors, however, were net sellers of 292.1 billion won.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F9",
+      "claim": "Taiex +2.82% to 39,520.69 Dec 21; foreign net buy NT$47.22bn; TSMC +3.29%",
+      "date": "2026-12-21",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612210016",
+      "quote": "According to the Taiwan Stock Exchange, foreign institutional investors bought a net NT$47.22 billion in shares",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "KRTW-F10",
+      "claim": "Taiwan rally followed third straight US gain on Dec 18 led by AI stocks",
+      "date": "2026-12-21",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612210016",
+      "quote": "after markets in the United States rallied for a third consecutive day on Friday, analysts said.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F11",
+      "claim": "USD/TWD closed -0.073 at 33.032 Dec 21",
+      "date": "2026-12-21",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612210014",
+      "quote": "shedding NT$0.073 to close at NT$33.032",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F12",
+      "claim": "CBC warns of growing AI-sector risks; no rate move mentioned",
+      "date": "2026-12-21",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612210013",
+      "quote": "Taiwan's central bank has warned of growing risks to the country's artificial intelligence (AI) sector",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F13",
+      "claim": "CBC raised 2026 GDP forecast at Dec 17 meeting",
+      "date": "2026-12-21",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612210013",
+      "quote": "Citing robust growth in exports and private investment, the central bank raised its forecast for Taiwan's gross domestic",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F14",
+      "claim": "Samsung+SK hynix facility capex >120tn won ($90bn) in 2026, ~+60%",
+      "date": "2026-12-21",
+      "source": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976134",
+      "quote": "more than 120 trillion won ($90 billion)",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "KRTW-F15",
+      "claim": "Nvidia newsroom: no fine/10-Q/Nasdaq press release through Dec 14 (owner-mix thread)",
+      "date": "2026-12-21",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news",
+      "quote": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F1",
+      "claim": "H.10 current page still Dec 14 release; broad dollar 125.1602 on Dec 11; Dec 21 print not posted",
+      "date": "2026-12-14",
+      "source": "Federal Reserve H.10",
+      "url": "https://www.federalreserve.gov/releases/h10/current/",
+      "quote": "Release Date: December 14, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F2",
+      "claim": "FRED DTWEXBGS latest 125.1602 (2026-12-11)",
+      "date": "2026-12-14",
+      "source": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "quote": "Updated: Dec 14, 2026 3:17 PM CST",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F3",
+      "claim": "EM HY OAS 4.07% (Dec 2) -> 4.42% (Dec 15-16) -> 4.31% (Dec 17)",
+      "date": "2026-12-18",
+      "source": "FRED / ICE BofA",
+      "url": "https://fred.stlouisfed.org/series/BAMLEMHBHYCRPIOAS",
+      "quote": "Updated: Dec 18, 2026 10:27 AM CST",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F4",
+      "claim": "BI hiked BI-Rate 25bp to 6.25% at Dec 15-16 meeting",
+      "date": "2026-12-16",
+      "source": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+      "quote": "decided to raise the BI-Rate by 25 bps to 6.25%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F5",
+      "claim": "Rupiah Rp18,415 on Dec 15; Q4 portfolio net inflow $5.09bn despite $1.31bn equity outflow",
+      "date": "2026-12-16",
+      "source": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+      "quote": "The Rupiah was recorded at Rp18,415 per US dollar on 15th December 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F6",
+      "claim": "R&I affirmed Indonesia BBB+, outlook cut positive->stable",
+      "date": "2026-12-21",
+      "source": "Bank Indonesia (R&I action)",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx",
+      "quote": "affirmed the Sovereign Credit Rating (SCR) of the Republic of Indonesia at BBB+ with a stable outlook on 21 December 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "DOLLAR-F7",
+      "claim": "BI-HKMA IDR/CNH bilateral transaction framework now in effect",
+      "date": "2026-12-21",
+      "source": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
+      "quote": "announced the official implementation of the framework to promote bilateral transactions",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "DOLLAR-F8",
+      "claim": "MSCI consultation to reclassify Indonesia EM -> Standalone; freeze continues; decision by Jun 30 2027; interim update possible",
+      "date": "2026-10-15",
+      "source": "MSCI press release",
+      "url": "https://www.msci.com/downloads/documents/press-releases/media-room/Indonesia_PR_Oct_26.pdf",
+      "quote": "MSCI expects to proceed with the proposed reclassification unless the consultation identifies clear evidence of material improvements",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "LATAM-F1",
+      "claim": "BCB PTAX USD/BRL 5.7868 (Dec 15) -> 5.6807 (Dec 18)",
+      "date": "2026-12-18",
+      "source": "Banco Central do Brasil PTAX",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-15-2026'&@dataFinalCotacao='12-21-2026'&$format=json",
+      "quote": "5.68070, dataHoraCotacao: 2026-12-18 13:04:25.465995",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LATAM-F2",
+      "claim": "Banxico FIX USD/MXN 20.0927 on Dec 18",
+      "date": "2026-12-18",
+      "source": "Banxico SIE CF102",
+      "url": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=6&accion=consultarCuadro&idCuadro=CF102&locale=es",
+      "quote": "18/12/2026 | 20.0927",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LATAM-F3",
+      "claim": "Banxico held at 6.25% on Dec 17",
+      "date": "2026-12-17",
+      "source": "Banxico",
+      "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html",
+      "quote": "El objetivo para la Tasa de Interés Interbancaria a 1 día (tasa objetivo) se mantiene sin cambio en 6.25 por ciento.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LATAM-F4",
+      "claim": "USTR Section 301 Mexico determinations Dec 11; no newer Mexico 301 item through Dec 16",
+      "date": "2026-12-11",
+      "source": "USTR",
+      "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+      "quote": "United States Seeks Mexico's Review of Alleged Denial of Workers' Rights at Hansuh Automotive México",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LATAM-F5",
+      "claim": "Latest IPCA-15 is Nov 2026 (0.22% m/m); Dec not yet published",
+      "date": "2026-11-25",
+      "source": "IBGE SIDRA 7062",
+      "url": "https://apisidra.ibge.gov.br/values/t/7062/n1/all/v/355,356/p/last%202/c315/7169",
+      "quote": "novembro 2026: 0.22",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS11-TR-1",
+      "claim": "CBRT indicative USD/TRY 51.2318/51.3241 for Dec 18",
+      "date": "2026-12-18",
+      "source": "TCMB",
+      "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
+      "quote": "US DOLLAR ForexBuying 51.2318 ForexSelling 51.3241",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "NWS11-TR-2",
+      "claim": "CBRT 1-week repo 36.00% since Oct 23; no December change shown (re-check needed)",
+      "date": "2026-10-23",
+      "source": "TCMB",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Core+Functions/Monetary+Policy/Central+Bank+Interest+Rates/1+Week+Repo",
+      "quote": "23.10.2026 - 36.00",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "USTR Section 301 Korea duty and the Dec 31 VEU expiry for the Samsung and SK hynix China fabs (unverified)",
+    "Korea cumulative foreign flows Dec 16-21; Dec 18 KRX figure discrepancy (188bn vs 292.1bn won); stabilization fund purchases",
+    "Taiwan CBC Dec 17 rate decision: no rate move confirmed",
+    "MSCI Indonesia interim feedback, IDX free-float reform, rupiah/BI intervention (EVT04, severity 3)",
+    "H.10 Dec 21 print, EM HY OAS Dec 18-21, EPFR/IIF EM flows, EMBI spread, January FOMC hike pricing",
+    "Brazil fiscal package and B3 outflows (T2 needed); December IPCA-15 (~Dec 23); USTR Section 301 Mexico next steps; Banxico minutes",
+    "CBRT December MPC and reserves (re-check TCMB repo table); rand level, SARB stance, SA ratings",
+    "Gulf: Saudi-Houthi/Aramco, UKMTO Hormuz, Iran's Jan 1 Israeli-port rule, Tadawul/DFM/ADX flows, CBUAE liquidity (sources returned 403)",
+    "Owner-mix (pass to the owner-mix lead): Nvidia fine/10-Q/Nasdaq deficiency, OpenAI Q4 shortfall, ACWI/SPX/NDX weekly moves, S&P 500 December rebalance",
+    "Process: the shared web-search budget was exhausted in round 1"
+  ],
+  "verifier_changes": [
+    "No group score was +/-2, so no score downgrades were needed. All four scores are 0 and low confidence, which already meets the unsaturated cap of |score|<=1 and low confidence.",
+    "Severity 3 (MSCI Indonesia) kept: the T1 quote 'MSCI expects to proceed with the proposed reclassification unless the consultation identifies clear evidence of material improvements' and the date Oct 15, 2026 were confirmed in the PDF text. It is flagged as background (outside the window), not a new in-window event.",
+    "No other severity was 2 or above.",
+    "Spot-checked and confirmed (page exists, dated 2026-12-21, quote present): Korea Herald 10976080 (83.5% and chips 237.3%), Focus Taiwan 202612210016 (NT$47.22bn, Taiex 39,520.69), Bank Indonesia sp_2827526 (R&I BBB+ stable outlook, 21 Dec 2026), Korea Times Dec 21 exports article (date confirmed; the fetch tool paraphrased rather than echoed the quote, but the content matches).",
+    "Renumbered duplicate fact IDs (F1-F15 from three explorers) to the KRTW-, DOLLAR- and LATAM- prefixes so they match the group fact_ids.",
+    "Facts not fetched by the verifier are marked verified=false (unchecked, not refuted)."
+  ]
+}

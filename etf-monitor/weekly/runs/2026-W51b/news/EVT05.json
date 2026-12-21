@@ -1,0 +1,518 @@
+{
+  "pillar_id": "EVT05",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 12,
+  "group_scores": [
+    {
+      "group": "tech_ai_semis",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Synthesis W51b: set from -1 to 0 (de-duplication). Kept at -1 with confidence low (the pillar is unsaturated). The verifier confirmed four in-window sources for the policy and enforcement turn around Nvidia, the group's largest weight and a held line. They are AP/PBS (20 Dec: the Senate passed the export trio without objection), the Senate LIS floor log (S. 6088 passed by UC), the Warren/Banking release (20 Dec) and AFP/France24 (21 Dec: Singapore appointed an inspector into Megaspeed). The adverse issuer background (ICFR material weaknesses, PwC ICFR opinion no longer to be relied upon, DOJ grand-jury subpoena, multi-agency probes) is confirmed verbatim in the 10-Q, but that filing is dated 9 Dec, outside the window. EDGAR shows no new NVDA 8-K in 19-21 Dec. No issuer-health event was found for the Nasdaq-100 trackers. The House vote outcome is unknown.",
+      "falsifier": "Any of these: the House stalls or materially dilutes S. 6088; the probes stay narrow (no indictment, restatement or BIS denial order) and the board settles the Senate Banking request without new disclosure; AI-accelerator export guidance from Nvidia or hyperscalers is unchanged after enactment.",
+      "fact_ids": [
+        "EVT05-NVDA-F11",
+        "EVT05-NVDA-F12",
+        "EVT05-LEG-F1",
+        "EVT05-LEG-F5",
+        "EVT05-NVDA-F7",
+        "EVT05-NVDA-F2",
+        "EVT05-NVDA-F3",
+        "EVT05-NVDA-F4",
+        "EVT05-NDX-F1"
+      ],
+      "n_sources": 8
+    },
+    {
+      "group": "global_equity",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "0 held; confidence lowered from high to low because the pillar is unsaturated. No depositary, custodian, counterparty or tax change was found in the window. The BBH depositary is unchanged per the 15 Oct prospectus. OCC (17 Dec), Fed (to 17 Dec) and CBI (December) enforcement items name no custodian bank. IBKR filed no 8-K in the window (verifier-confirmed). The JFSC check and the Vanguard AGM result are still open.",
+      "falsifier": "Any of these: an in-window RNS or regulator notice of a depositary change or a sanction on BBH or another custodian; an IBKR regulatory or client-asset incident; an Irish change affecting non-resident declarations.",
+      "fact_ids": [
+        "EVT05-VAN-F2",
+        "EVT05-VAN-F6",
+        "EVT05-CUST-F2",
+        "EVT05-CUST-F3",
+        "EVT05-IBKR-F1",
+        "EVT05-IBKR-F6",
+        "EVT05-TAX-F1"
+      ],
+      "n_sources": 7
+    },
+    {
+      "group": "us_large_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "0 held; confidence lowered from medium to low because the pillar is unsaturated. No issuer, custodian or counterparty event was found for SPXS.L, CSPX.L, SPY5.L or VUAA.L. The 21 Dec S&P rebalance is routine. The SPXS swap counterparties are still unnamed, and no 1 Dec French-bank rating action was found. US NRA withholding and the $60k estate threshold are unchanged. IBKR shows no in-window 8-K.",
+      "falsifier": "Any of these: a named SPXS.L counterparty with an adverse rating action; an RNS on an S&P 500 line; a change to NRA dividend withholding or the estate exemption.",
+      "fact_ids": [
+        "EVT05-SPX-F1",
+        "EVT05-SPX-F3",
+        "EVT05-SPX-F4",
+        "EVT05-IBKR-F1",
+        "EVT05-TAX-F5",
+        "EVT05-TAX-F6"
+      ],
+      "n_sources": 6
+    }
+  ],
+  "severities": [
+    {
+      "target": "NVDA (held line)",
+      "severity": 1,
+      "issue": "Lowered from 2 to 1 by the verifier. The T1 10-Q text is confirmed verbatim: ICFR material weaknesses; FY26 ICFR and PwC ICFR opinion 'should no longer be relied upon'; grand-jury subpoena; SEC, DOJ, Commerce and state investigations into Megaspeed. But the filing is dated 9 Dec 2026, outside the 19-21 Dec window, and no in-window T1 issuer disclosure exists (EDGAR shows no 8-K in the window). In-window news is the Senate passage of the export package (20 Dec) and Singapore's Megaspeed inspector (21 Dec). This is a watch. The block on new NVDA buys depends on the standing pack rule, not on this week's severity. Restore 2 or more on an in-window T1 item: an 8-K, indictment, BIS denial order, restatement or subpoena vote.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "Megaspeed (Nvidia distribution channel; not a held line)",
+      "severity": 1,
+      "issue": "Verified 21 Dec: Singapore appointed an inspector into Megaspeed and three other firms over suspected diversion of Nvidia chips to China. Watch only.",
+      "url": "https://www.france24.com/en/live-news/20261221-singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "No in-window event. The body of the 1 Dec Xtrackers (IE) plc notice is unread; this is a data gap.",
+      "url": "https://www.londonstockexchange.com/en/news/article/XNNV/important-notice-to-shareholders-of-xtrackers-ie-plc/a6a6-52-53-af-56-4c338b",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Scheduled Nasdaq-100 reconstitution effective 21 Dec (Anthropic Fast Entry and others). Information only.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "No adverse counterparty event found. The counterparty names are still unverified (data gap). No 1 Dec 2026 SG/French-bank rating action was found.",
+      "url": "https://invesco.com/lu/en/capabilities/etfs/equity-etfs/etf-synthetic-replication-benefits.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Routine quarterly S&P 500 rebalance effective 21 Dec (LNG, ROIV in; ARE, MOS out).",
+      "url": "https://press.spglobal.com/2026-12-04-cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-join-s-p-midcap-400-and-s-p-smallcap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "BBH depositary and administrator unchanged (15 Oct prospectus). No custodian bank is named in the OCC, Fed or CBI December enforcement items.",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "Interactive Brokers (custodian, all lines)",
+      "severity": 0,
+      "issue": "No 8-K in the window (verified). Excess regulatory capital $14.6bn at 30 Sep. No outage was found in the first 24/7 weekend. The account entity is unconfirmed (data gap).",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Tax: Irish exit-tax cut applies to residents only and enactment is unconfirmed. US NRA withholding and the $60k estate threshold are unchanged. Standing exposure is handled by the cap rule.",
+      "url": "https://irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "date": "2026-12-21"
+    }
+  ],
+  "facts": [
+    {
+      "id": "EVT05-NVDA-F1",
+      "claim": "Nvidia's 10-Q for the quarter ended 25 Oct 2026 was signed on 9 Dec 2026, inside the 12b-25 extension.",
+      "date": "2026-12-09",
+      "source": "NVIDIA Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quote": "Date: December 9, 2026 NVIDIA Corporation By: /s/ Colette M. Kress",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F2",
+      "claim": "The 10-Q discloses material weaknesses in ICFR. Management still concludes the Q3 statements fairly present results, and there is no restatement.",
+      "date": "2026-12-09",
+      "source": "NVIDIA Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quote": "management concluded that such Condensed Consolidated Financial Statements fairly present, in all material respects",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F3",
+      "claim": "The FY26 10-K ICFR conclusion, PwC's ICFR opinion and the disclosure-control conclusions for April/July 2026 should no longer be relied upon.",
+      "date": "2026-12-09",
+      "source": "NVIDIA Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quote": "should no longer be relied upon",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F4",
+      "claim": "December 2025 grand jury subpoena (N.D. Cal.) about Megaspeed. The SEC, DOJ, Commerce and state authorities are investigating.",
+      "date": "2026-12-09",
+      "source": "NVIDIA Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quote": "Government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F5",
+      "claim": "Nvidia says it will self-report if Taiwan deliveries of controlled products to one customer violated export rules.",
+      "date": "2026-12-09",
+      "source": "NVIDIA Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quote": "we will self-report and could be subject to fines and penalties.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-NVDA-F7",
+      "claim": "Nvidia's EDGAR filing index shows no 8-K in 19-21 Dec. Latest filings: Form 4 on 16 Dec, Form 144 on 14 Dec; 10-Q and 8-K on 9 Dec.",
+      "date": "2026-12-21",
+      "source": "SEC EDGAR submissions, NVIDIA CIK 1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "quote": "2026-12-16 4 ... 2026-12-14 144",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F8",
+      "claim": "On 17 Dec, Senate Banking leaders said they would compel testimony from Nvidia chair Jones and GC Teter if needed.",
+      "date": "2026-12-17",
+      "source": "Reuters via Virginia Business",
+      "url": "https://virginiabusiness.com/us-senate-panel-to-compel-testimony-from-nvidia-board-on-china-chip-exports/",
+      "quote": "Scott's statement went further, making clear that the committee would vote to compel their testimony",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-NVDA-F11",
+      "claim": "The Senate passed the export-control trio (Chip Security Act, AI OVERWATCH, MATCH) without objection in an overnight session. The House was expected to act on Monday 21 Dec.",
+      "date": "2026-12-20",
+      "source": "AP via PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "quote": "passed without objection early Sunday during an overnight session",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F12",
+      "claim": "Singapore appointed an inspector to probe Megaspeed and three other firms over suspected diversion of Nvidia chips to China.",
+      "date": "2026-12-21",
+      "source": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261221-singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal",
+      "quote": "advanced AI chips made by Nvidia were diverted to China in breach of Washington's export restrictions",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-LEG-F1",
+      "claim": "The Senate floor log for Sunday 20 Dec records S. 6088 (Cotton) passed without amendment by unanimous consent.",
+      "date": "2026-12-20",
+      "source": "U.S. Senate floor activity (LIS)",
+      "url": "https://www.senate.gov/legislative/LIS/floor_activity/floor_activity.htm",
+      "quote": "passed without amendment by Unanimous Consent.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-LEG-F2",
+      "claim": "The House floor schedule for the week of 21 Dec lists S. 6088 under suspension of the rules (added 20 Dec).",
+      "date": "2026-12-20",
+      "source": "House Majority Leader floor schedule",
+      "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-21",
+      "quote": "S. 6088 Export Controls Modernization Act ... Added 12/20/2026 at 03:46 PM",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-LEG-F3",
+      "claim": "Bill text: BIS must deny licences for 'restricted integrated circuits' (TPP of 21,000 or more, or DRAM bandwidth of 6,500 GB/s or more) to countries of concern. Covered-chip China licences are capped at 50% of US shipments and need 15-day notice to Congress.",
+      "date": "2026-12-20",
+      "source": "Bill text ROS26J83 (S. 6088), docs.house.gov",
+      "url": "http://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+      "quote": "shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-LEG-F4",
+      "claim": "As of the 21 Dec check, no House roll call on S. 6088 had been published (latest was No. 380 on 17 Dec).",
+      "date": "2026-12-21",
+      "source": "Clerk of the House",
+      "url": "https://clerk.house.gov/Votes/2026381",
+      "quote": "Roll Call Vote not found.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-LEG-F5",
+      "claim": "Warren (Senate Banking minority) statement: the Senate passed the export-control package early on 20 Dec, and House action is still needed.",
+      "date": "2026-12-20",
+      "source": "US Senate Banking Committee minority release",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "quote": "Early this morning, the Senate passed a package of export control bills.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-NVDA-F13",
+      "claim": "BIS news page as of 21 Dec: no December release and no Megaspeed denial order. The newest item is the 16 Nov remote-access rule.",
+      "date": "2026-12-21",
+      "source": "BIS news page",
+      "url": "https://www.bis.gov/news-updates",
+      "quote": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-NDX-F1",
+      "claim": "Annual Nasdaq-100 reconstitution effective before the open on 21 Dec: Anthropic (Fast Entry), GM, Hilton, Kimberly-Clark and Medline in; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion out.",
+      "date": "2026-12-12",
+      "source": "Nasdaq release via Mondo Visione",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "quote": "which will become effective prior to market open on Monday, December 21, 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-NDX-F5",
+      "claim": "The 1 Dec 2026 Xtrackers (IE) plc notice to shareholders was found but its body is unread. No Xtrackers notice dated 19-21 Dec was found.",
+      "date": "2026-12-01",
+      "source": "LSE RNS, Xtrackers (IE) plc",
+      "url": "https://www.londonstockexchange.com/en/news/article/XNNV/important-notice-to-shareholders-of-xtrackers-ie-plc/a6a6-52-53-af-56-4c338b",
+      "quote": "Important notice to shareholders of Xtrackers (IE) plc",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-SPX-F1",
+      "claim": "Routine S&P 500 rebalance effective 21 Dec: LNG and ROIV in, ARE and MOS out.",
+      "date": "2026-12-04",
+      "source": "S&P DJI press release",
+      "url": "https://press.spglobal.com/2026-12-04-cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-join-s-p-midcap-400-and-s-p-smallcap-600",
+      "quote": "effective prior to the open of trading on Monday, December 21, 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-SPX-F3",
+      "claim": "Invesco uses up to six swap counterparties per synthetic ETF with daily monitoring. The SPXS counterparties are not named.",
+      "date": "2026-12-21",
+      "source": "Invesco swap-based ETFs page",
+      "url": "https://invesco.com/lu/en/capabilities/etfs/equity-etfs/etf-synthetic-replication-benefits.html",
+      "quote": "Using up to six swap counterparties per ETF allows us to diversify risk",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-SPX-F4",
+      "claim": "The last S&P action on Societe Generale found is from 29 Jun 2026 (outlook to positive, A/A-1 affirmed). No 1 Dec 2026 action was found. The PDF returned 403.",
+      "date": "2026-06-29",
+      "source": "SG IR / S&P RatingsDirect",
+      "url": "https://www.societegenerale.com/sites/default/files/documents/2026-06/ratingsdirect-sgoutlookrevisedtopositive-jun-29-2026.pdf",
+      "quote": "ratingsdirect sgoutlookrevisedtopositive jun 29 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-VAN-F2",
+      "claim": "The Vanguard Funds plc prospectus of 15 Oct 2026 names BBH Trustee Services (Ireland) as depositary, unchanged.",
+      "date": "2026-10-15",
+      "source": "Vanguard Funds plc prospectus",
+      "url": "https://www.borsaitaliana.it/etp-listing/2026-00484-PROSPECTUS-MjAyNi0wMDQ4NFBST1NQRUNUVVNudWxsNTk2MDUxODUzODA1MjAxODAxMw==.pdf",
+      "quote": "Brown Brothers Harriman Trustee Services (Ireland) Limited (the “Depositary”) has been engaged to act as depositary of the Company",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-VAN-F6",
+      "claim": "The OCC December enforcement release (17 Dec) names United Fidelity Bank and City National Bank, and no custodian bank.",
+      "date": "2026-12-17",
+      "source": "OCC NR 2026-118",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "quote": "The Office of the Comptroller of the Currency (OCC) today released enforcement actions for December 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-CUST-F3",
+      "claim": "The Fed enforcement feed through 17 Dec names Peoples-Marion Bancorp and a former employee of Heritage State Bank. No BBH, State Street, BNY or Northern Trust.",
+      "date": "2026-12-17",
+      "source": "Federal Reserve enforcement feed",
+      "url": "https://www.federalreserve.gov/feeds/press_enforcement.xml",
+      "quote": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-CUST-F2",
+      "claim": "The only CBI enforcement action in December 2026 is against Cantor Fitzgerald Ireland (remuneration). No depositary is involved.",
+      "date": "2026-12-03",
+      "source": "Central Bank of Ireland press releases",
+      "url": "https://www.centralbank.ie/news-media/press-releases",
+      "quote": "The Central Bank takes Enforcement Action against Cantor Fitzgerald Ireland limited for breaches of remuneration rules",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-IBKR-F1",
+      "claim": "IBKR Group has no 8-K in 19-21 Dec. The latest filings are a Form 4 on 2 Dec, the 10-Q on 5 Nov and an 8-K on 15 Oct.",
+      "date": "2026-12-21",
+      "source": "SEC EDGAR submissions, IBKR CIK 1381197",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "quote": "2026-12-02 4 ... 2026-11-05 10-Q ... 2026-10-15 8-K",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "EVT05-IBKR-F6",
+      "claim": "Aggregate excess regulatory capital was $14.6bn at 30 Sep 2026.",
+      "date": "2026-11-05",
+      "source": "IBKR Q3 2026 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm",
+      "quote": "aggregate excess regulatory capital for all operating subsidiaries was $ 14.6 billion",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-IBKR-F4",
+      "claim": "Assets in an IB UK securities account are held at IB LLC (SIPC plus Lloyd's excess cover).",
+      "date": "2026-12-21",
+      "source": "IBKR FAQ",
+      "url": "https://www.interactivebrokers.com/support/faq/content/ib-uk-account-protected-40353905",
+      "quote": "funds and assets of Interactive Brokers U.K. Limited (\"IB UK\") customers are maintained at Interactive Brokers LLC",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-IBKR-F9",
+      "claim": "IBKR launched 24/7 US stock and ETF trading on 17 Dec. No outage was found for the first weekend (19-20 Dec).",
+      "date": "2026-12-17",
+      "source": "IBKR press release via Finviz",
+      "url": "https://finviz.com/news/434846/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-247",
+      "quote": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT05-TAX-F1",
+      "claim": "Irish Finance (No. 2) Bill 2026 (exit tax 38% to 35%, Irish residents only) is not confirmed as enacted by 21 Dec.",
+      "date": "2026-12-21",
+      "source": "Compound.ie",
+      "url": "https://compound.ie/wealth/etf-tax-ireland-35-percent-deemed-disposal-2027/",
+      "quote": "As of 21 December 2026 we cannot confirm the Bill has been signed into law, so 35% is a proposal.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-TAX-F5",
+      "claim": "IRS Notice 2027-4 gives interim withholding relief on staking rewards only. No change to NRA dividend withholding.",
+      "date": "2026-12-19",
+      "source": "COINOTAG",
+      "url": "https://en.coinotag.com/irs-notice-2027-4-foreign-staking-rewards-withholding-relief",
+      "quote": "staking rewards paid to foreign investors can bypass the standard 30% US withholding tax",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT05-TAX-F6",
+      "claim": "The US NRA estate-tax filing threshold stays at $60,000 of US-situs assets.",
+      "date": "2026-12-21",
+      "source": "IRS",
+      "url": "https://irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "quote": "exceed $60,000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "House vote on S. 6088 on 21 Dec (suspension, voice or roll call) and presidential signature. This could move tech_ai_semis either way.",
+    "Nvidia in-window T1 escalation: an 8-K, Senate Banking subpoena vote (deadline 29 Jan), DOJ action, or a BIS denial order on Megaspeed. Any of these could restore NVDA severity to 2 or more.",
+    "SPXS.L named swap counterparties (Invesco Markets plc report).",
+    "IBKR regulator and incident checks (FINRA BrokerCheck dates, DFSA, FCA) and the account entity.",
+    "Body of the 1 Dec Xtrackers (IE) plc RNS (XNAS.L).",
+    "JFSC December enforcement; Vanguard Funds plc AGM result RNS.",
+    "Irish Finance (No. 2) Act enactment (low priority)."
+  ],
+  "verifier_changes": [
+    "NVDA severity lowered from 2 to 1. The 10-Q (T1) was downloaded from EDGAR and all four quoted passages were confirmed verbatim, including signature date 9 Dec 2026. But that date is outside the 19-21 Dec window, and no in-window T1 issuer disclosure exists (the NVDA EDGAR index shows only Forms 4 and 144, last on 16 Dec). The '2+ needs a confirmed in-window T1' test fails.",
+    "tech_ai_semis -1 kept. No score was at +/-2, so no counter-fact downgrade applies. Verified in-window sources: PBS/AP (dated 20 Dec 4:03 PM EST, quote found), France24/AFP (21 Dec 08:09, quote found), Senate LIS floor log (S. 6088 passed by UC under 'Legislative Business (Sunday, December 20)'), and the Warren/Banking release (20 Dec, quote found). n_sources set to 8 (distinct URLs).",
+    "Confidence capped at low for all groups because the pillar is unsaturated: global_equity high to low, us_large_broad medium to low, tech_ai_semis already low.",
+    "Spot-checks: IBKR EDGAR submissions (latest Form 4 on 2 Dec, 10-Q on 5 Nov, 8-K on 15 Oct: confirmed, no in-window 8-K) and NVDA EDGAR submissions (latest Form 4 on 16 Dec: confirmed). Other facts are marked verified=false where not re-fetched.",
+    "Fact ids made unique with an EVT05- prefix; the lead output reused F1-F13 across explorers. Duplicate facts were trimmed.",
+    "Severity targets normalised to line tickers or sleeves (world, sp500, ndx100) where possible.",
+    "Synthesis W51b de-duplication: tech_ai_semis set from -1 to 0. The in-window drivers (Senate passage of S. 6088 AI Overwatch/Chip Security/MATCH on 20 Dec; Singapore's Megaspeed inspection) are chip export-control events owned by NWS04, which scores them (0, low; House has not acted). EVT05's own remit (issuer, custodian, counterparty health) found no in-window event: no NVDA 8-K 19-21 Dec and no issue at any Nasdaq-100 tracker issuer. The 9 Dec 10-Q stays with EVT05 as the NVDA line severity (1), not as a group score. Counting it here would score the same event twice."
+  ]
+}

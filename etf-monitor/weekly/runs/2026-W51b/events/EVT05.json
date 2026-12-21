@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT05",
+  "week": "2026-W51b",
+  "summary": "Issuer, custodian and counterparty health, 19-21 Dec 2026. No in-window issuer, depositary, custodian or swap-counterparty event affects the held or shortlisted lines (VWRA.L, SPXS.L, XNAS.L, the S&P 500 and Nasdaq-100 trackers, IBKR). The only adverse thread is Nvidia. The Senate passed the S. 6088 export-control package on 20 Dec, with the House vote pending on 21 Dec, and Singapore opened a Megaspeed inspection on 21 Dec. The NVDA ICFR, PwC-reliance and DOJ/SEC probe facts are confirmed in the 9 Dec 10-Q, which predates the window, so the verifier set NVDA severity to 1. tech_ai_semis is -1 (low); global_equity and us_large_broad are 0 (low). No severity reaches 2.",
+  "events": [
+    {
+      "target": "NVDA (held line)",
+      "severity": 1,
+      "issue": "Lowered from 2 to 1 by the verifier. The T1 10-Q text is confirmed verbatim: ICFR material weaknesses; FY26 ICFR and PwC ICFR opinion 'should no longer be relied upon'; grand-jury subpoena; SEC, DOJ, Commerce and state investigations into Megaspeed. But the filing is dated 9 Dec 2026, outside the 19-21 Dec window, and no in-window T1 issuer disclosure exists (EDGAR shows no 8-K in the window). In-window news is the Senate passage of the export package (20 Dec) and Singapore's Megaspeed inspector (21 Dec). This is a watch. The block on new NVDA buys depends on the standing pack rule, not on this week's severity. Restore 2 or more on an in-window T1 item: an 8-K, indictment, BIS denial order, restatement or subpoena vote.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "Megaspeed (Nvidia distribution channel; not a held line)",
+      "severity": 1,
+      "issue": "Verified 21 Dec: Singapore appointed an inspector into Megaspeed and three other firms over suspected diversion of Nvidia chips to China. Watch only.",
+      "url": "https://www.france24.com/en/live-news/20261221-singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "No in-window event. The body of the 1 Dec Xtrackers (IE) plc notice is unread; this is a data gap.",
+      "url": "https://www.londonstockexchange.com/en/news/article/XNNV/important-notice-to-shareholders-of-xtrackers-ie-plc/a6a6-52-53-af-56-4c338b",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Scheduled Nasdaq-100 reconstitution effective 21 Dec (Anthropic Fast Entry and others). Information only.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "No adverse counterparty event found. The counterparty names are still unverified (data gap). No 1 Dec 2026 SG/French-bank rating action was found.",
+      "url": "https://invesco.com/lu/en/capabilities/etfs/equity-etfs/etf-synthetic-replication-benefits.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Routine quarterly S&P 500 rebalance effective 21 Dec (LNG, ROIV in; ARE, MOS out).",
+      "url": "https://press.spglobal.com/2026-12-04-cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-join-s-p-midcap-400-and-s-p-smallcap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "BBH depositary and administrator unchanged (15 Oct prospectus). No custodian bank is named in the OCC, Fed or CBI December enforcement items.",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "Interactive Brokers (custodian, all lines)",
+      "severity": 0,
+      "issue": "No 8-K in the window (verified). Excess regulatory capital $14.6bn at 30 Sep. No outage was found in the first 24/7 weekend. The account entity is unconfirmed (data gap).",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Tax: Irish exit-tax cut applies to residents only and enactment is unconfirmed. US NRA withholding and the $60k estate threshold are unchanged. Standing exposure is handled by the cap rule.",
+      "url": "https://irs.gov/individuals/international-taxpayers/some-nonresidents-with-u-s-assets-must-file-estate-tax-returns",
+      "date": "2026-12-21"
+    }
+  ]
+}

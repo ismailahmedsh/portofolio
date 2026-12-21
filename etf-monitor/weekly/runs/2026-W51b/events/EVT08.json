@@ -1,0 +1,98 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W51b",
+  "summary": "No in-window (19-21 Dec) broker, venue, product-access or funding-channel change moves any line. IBKR 24/7 weekend trading via Bruce ATS covers US-listed lines only. LSE half days on 24/31 Dec (close from 12:30) and closures on 25/28 Dec. Watch items: unverified IBKR LSE/FX minimums and fractional flags, unread 1 Dec Xtrackers notice for XNAS.L, W-8BEN lapse 31 Dec, UAE bank wire fees from Jan 2027. No severity above 1.",
+  "events": [
+    {
+      "target": "Interactive Brokers 24/7 US stock/ETF access (Bruce ATS weekend session)",
+      "severity": 0,
+      "issue": "Launched 17 Dec; first full weekend from 8 pm ET Fri 18 Dec. Limit orders, whole shares, thin liquidity; UAE/DIFC eligibility unconfirmed. No incident reported. Does not affect LSE UCITS lines.",
+      "url": "https://via.tt.se/pressmeddelande/4696597/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-247?publisherId=259167",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "NYSE/Nasdaq closing auctions 18 Dec (quad witching, S&P rebalance)",
+      "severity": 0,
+      "issue": "Record ~$7.6tn notional expiry; no closing-cross delay, halt or busted trades reported. T3 confirmation only (verified).",
+      "url": "https://startupfortune.com/record-quad-witching-expiry-meets-a-55-nasdaq-rebound-that-still-leaves-the-index-in-correction/",
+      "date": "2026-12-19"
+    },
+    {
+      "target": "QQQ / QQQM (Nasdaq-100 reconstitution 21 Dec)",
+      "severity": 0,
+      "issue": "Routine annual reconstitution effective before 21 Dec open. Not an access change. Nasdaq status page normal 07:20 ET 21 Dec.",
+      "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "IBKR LSE commission minimum (US$1.70) and FX minimum (US$2) for VWRA.L, SPXS.L, XNAS.L",
+      "severity": 1,
+      "issue": "Watch. No change notice found; primary pricing pages returned 403, constants rest on snippets.",
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Fractional eligibility of VWRA.L, SPXS.L, XNAS.L at IBKR",
+      "severity": 1,
+      "issue": "Watch. Unverified (FAQ 403; connector returns no fractional flag). Loss would hinder deploying the 2,500 AED monthly deposit.",
+      "url": "https://www.interactivebrokers.com/support/faq/content/products-trade-fractions-83257314",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "PRIIPs/KID access to US ETFs for IBKR DIFC-branch clients",
+      "severity": 1,
+      "issue": "Watch. DIFC branch page says some products may not be available. No change in window.",
+      "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch.php",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "AED funding channel (CBUAE peg, 2,500 AED monthly block)",
+      "severity": 0,
+      "issue": "Routine 25bp hike to 4.15% effective 10 Dec, in step with Fed; peg intact; nothing in window.",
+      "url": "https://www.zawya.com/en/press-release/cbuae-raises-the-base-rate-by-25-basis-points-2901020",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "UAE bank USD wire fees to IBKR",
+      "severity": 1,
+      "issue": "Watch. Unnamed UAE banks revising international card margins from Jan 2027; wire fees unconfirmed. Mashreq zero-fee SWIFT offer to 9 Jan 2027.",
+      "url": "https://www.emirates247.com/uae/uae-banks-to-raise-some-card-fees-and-tighten-rewards-from-january-2027/8820",
+      "date": "2026-12-14"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "LSE half days 24/31 Dec (closing from 12:30 London); no trading 25/28 Dec. Place orders before 12:30.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "LSE holiday calendar as for VWRA.L. No swap/counterparty/TER notice found in window. Route by LSEETF/conid 79000331 (ARCA SPXS is Direxion 3x Bear).",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Watch. Body of 1 Dec 2026 Xtrackers (IE) plc 'Important notice to shareholders' RNS unread; may cover Nasdaq 100 sub-fund TER or replication. Pre-window.",
+      "url": "https://www.londonstockexchange.com/en/news/article/important-notice-to-shareholders-xtrackers-ie-plc/1633-74-dd-70-b9-43458a",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "US-listed lines held directly (VT, VOO, QQQM) and NVDA: US estate tax and 30% withholding",
+      "severity": 1,
+      "issue": "Standing structural exposure: US$60k NRA exemption (no Canada treaty proration for a UAE resident), 30% withholding. W-8BEN signed in 2023 lapses 31 Dec 2026. No legal change.",
+      "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+      "date": "2026-09-29"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "10-Q discloses SEC/DOJ/Commerce probes; export-control fines possibly material. No charges or access restriction. Owned by NWS pillar.",
+      "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+      "date": "2026-12-10"
+    }
+  ]
+}

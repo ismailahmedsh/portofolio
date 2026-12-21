@@ -1,0 +1,18 @@
+{"read_at": "2026-12-21", "source": "IBKR connector, read-only (get_account_positions, get_account_summary, get_account_balances, get_account_orders show_completed=true, search_contracts, get_price_snapshot)",
+ "positions": [
+  {"line": "NVDA", "units": 3, "avg_cost_usd": 161.79, "price_usd": 145.00, "market_value_usd": 435.00, "unrealized_pnl_usd": -50.37},
+  {"line": "VWRA.L (LSEETF)", "units": 3, "avg_cost_usd": 183.5488, "price_usd": 182.02, "market_value_usd": 546.06, "unrealized_pnl_usd": -4.59}],
+ "cash": {"AED": 1239.81, "USD": 0.85, "total_cash_aed": 1242.94},
+ "net_liquidation_aed": 4846.10, "gross_position_value_aed": 3601.25, "dividends_aed": 1.91,
+ "orders_today": [
+  {"id": 1997155459, "status": "FILLED", "side": "BUY", "qty": 2, "line": "VWRA", "type": "LIMIT 181.70", "time": "2026-12-21T08:15:55Z"},
+  {"id": 17978400215, "status": "FILLED", "side": "BUY", "qty": 364, "line": "USD.AED", "type": "MARKET"},
+  {"id": 17978400214, "status": "FILLED", "side": "BUY", "qty": 4, "line": "USD.AED", "type": "MARKET"}],
+ "open_working_orders": [],
+ "line_checks": {
+  "VWRA.L": {"conid": 375855577, "exchange": "LSEETF", "found": true, "last": 181.94, "bid": 181.92, "ask": 181.94, "data": "DELAYED"},
+  "SPXS.L": {"conid": 79000331, "exchange": "LSEETF", "found": true, "description": "INVESCO S&P 500 ACC (not the US 3x bear SPXS on ARCA, conid 812475659)", "last": 14.7825, "bid": 14.782, "ask": 14.784, "data": "DELAYED"},
+  "VUAA.L": {"conid": 366244335, "exchange": "LSEETF", "found": true, "last": 142.26, "bid": 142.24, "ask": 142.26, "data": "DELAYED"},
+  "XNAS.L": {"conid": 555673102, "exchange": "LSEETF", "found": true, "description": "X NASDAQ 100 1C", "last": 65.02, "bid": 64.97, "ask": 64.99, "data": "DELAYED"},
+  "note": "All four resolve on LSEETF with live (delayed) quotes at USD-level prices; the tool does not return currency or order permission, so orderable is unchanged."}
+}

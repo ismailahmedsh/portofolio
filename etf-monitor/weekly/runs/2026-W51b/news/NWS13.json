@@ -1,0 +1,642 @@
+{
+  "pillar_id": "NWS13",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "energy_oil",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Two-sided: in-window escalation (Rubio Dec 21 war unresolved, Houthi strikes on Saudi targets, drones hit tankers off Iraq, Brent ~$90.6) vs physical glut (EIA Q4 builds >1 mb/d, Goldman 2027 surplus 2 mb/d, flows ~75-80%+ of pre-war). Verified in-window T2: CNBC Dec 20 and Dec 21. Net 0. OPEC+/MOMR unverified.",
+      "falsifier": "+1: Hormuz transits fall well below ~100/72h, Saudi refinery damage confirmed, or OPEC+ cut. -1: credible ceasefire/talks, or T2-confirmed OPEC+ quota rise or MOMR demand cut.",
+      "fact_ids": [
+        "iran.F1",
+        "iran.F3",
+        "iran.F4",
+        "iran.F5",
+        "iran.F6",
+        "iran.F7",
+        "iran.F8",
+        "iran.F11",
+        "opec.F2",
+        "opec.F3",
+        "opec.F4",
+        "macro.F3"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "commodities_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Energy-dominated; oil premium vs surplus balanced. Metals soft on China property and DXY ~106, copper rebounding in-window on supply outages (T3 only). No T1/T2 in-window broad demand shock.",
+      "falsifier": "Brent decisively >$95 or <$80 on confirmed flow changes, or T2 in-window evidence of metals weakness outweighing energy.",
+      "fact_ids": [
+        "iran.F1",
+        "iran.F7",
+        "iran.F8",
+        "metals.F1",
+        "metals.F6",
+        "metals.F7"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "materials_mining_metals",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Negative background (NBS: property investment -22.1% YTD, non-ferrous output -2.9% y/y; copper one-year low Dec 15; tariff dropped) but in-window evidence only T3 and two-sided (copper toward $5.42 on Los Bronces/DRC outages, lithium flat). 0 with negative lean.",
+      "falsifier": "-1 on T2 in-window China demand downgrade, LME/SHFE stock builds or dollar-driven metals hit; toward +1 on persistent outages plus CEWC stimulus.",
+      "fact_ids": [
+        "metals.F1",
+        "metals.F3",
+        "metals.F4",
+        "metals.F5",
+        "metals.F6",
+        "metals.F7",
+        "metals.F8"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "gold_precious",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window source; fewer than 2 valid dated in-window sources, so 0/low by rule. WGC background: PBoC +20t Nov (25th month), CB +40t Oct; China ETF outflow -8.5t, LBMA -6.6% in Nov, consistent with dollar/Fed-driven selling.",
+      "falsifier": "-1 on T2 in-window reports of large Western ETF outflows plus PBoC pause; +1 on dollar reversal or dovish Fed repricing.",
+      "fact_ids": [
+        "gold.F1",
+        "gold.F2",
+        "gold.F3",
+        "gold.F4",
+        "gold.F5"
+      ],
+      "n_sources": 1
+    },
+    {
+      "group": "clean_energy_thematic",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Single source (ICLN issuer page, YTD NAV -8.45%, no flows); fewer than 2 valid dated sources, so 0/low by rule.",
+      "falsifier": "In-window evidence of sustained inflows or material renewable subsidy/tariff/policy change.",
+      "fact_ids": [
+        "opec.F6",
+        "opec.F1"
+      ],
+      "n_sources": 1
+    }
+  ],
+  "severities": [
+    {
+      "target": "Strait of Hormuz transit / Gulf crude exporters (Iraq most exposed)",
+      "severity": 1,
+      "issue": "War unresolved per Rubio (Dec 21); ~100 transits/72h vs ~138/day historical; drones hit two tankers off Iraq (Oilprice/Bloomberg, Dec 21). Lowered from 2: cited source is CNBC (T2), no confirmed T1 quote; the drone claim is not on the CNBC page.",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Saudi Arabia downstream (Jazan refinery/port, Jeddah gas)",
+      "severity": 1,
+      "issue": "Houthis claim strikes on two Saudi refineries and a gas plant; Saudi confirmed only Jazan power station.",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+      "date": "2026-12-20"
+    },
+    {
+      "target": "Anglo American (Los Bronces, Chile)",
+      "severity": 1,
+      "issue": "Chile ordered mine suspended after contaminated-water incident; copper supply disruption.",
+      "url": "https://tradingeconomics.com/commodity/copper",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "US refined copper tariff (15%)",
+      "severity": 1,
+      "issue": "Not enacted; removes COMEX premium support. Background, needs T1.",
+      "url": "https://tradingeconomics.com/commodity/copper",
+      "date": "2026-12-15"
+    },
+    {
+      "target": "China property and construction metals demand",
+      "severity": 1,
+      "issue": "Real estate investment -22.1% YTD; non-ferrous output -2.9% y/y Nov (T1 NBS).",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "date": "2026-12-15"
+    },
+    {
+      "target": "gold_precious: China ETF flows",
+      "severity": 1,
+      "issue": "First monthly outflow in five months (-8.5t) in November; CB buying continues.",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "date": "2026-12-14"
+    },
+    {
+      "target": "VWRA.L / SPXS.L / XNAS.L (energy weight, oil-to-Fed pass-through)",
+      "severity": 0,
+      "issue": "No structural change; oil-inflation-Fed channel priced (~83% Jan hike odds).",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "date": "2026-12-21"
+    }
+  ],
+  "facts": [
+    {
+      "id": "iran.F1",
+      "claim": "Rubio: US no closer to resolving Iran war; Hormuz just over 100 transits in 72h vs historical ~138/day; Brent $90.60, WTI $81.86 Monday.",
+      "date": "2026-12-21",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "quote": "the world has adjusted to this in a way that I think is very real",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed (quote, transit figures, prices on page; page does NOT mention drones off Iraq)"
+    },
+    {
+      "id": "iran.F2",
+      "claim": "Brent settled $90.02, WTI $81.25 on Dec 18; oil +5% w/w after Iran hit at least eight tankers in 24h.",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "quote": "International benchmark Brent crude futures rose 36 cents to close at $90.02 per barrel.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F3",
+      "claim": "Gulf crude exports recovered to near pre-war volumes via shuttle shipping and STS transfers.",
+      "date": "2026-12-20",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+      "quote": "near pre-war volumes",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F4",
+      "claim": "Hormuz exports collapsed ~90% after war began; shipments remain below pre-war levels; Gulf bypass pipelines expanding through 2027.",
+      "date": "2026-12-20",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "quote": "But shipments remain below prewar levels as Iran continues to attack ships on a daily basis.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "iran.F5",
+      "claim": "Houthi attacks reported on two Saudi refineries, power stations and a gas plant; Saudi confirmed only Jazan power station; Brent $90.57.",
+      "date": "2026-12-20",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+      "quote": "was trading at $90.57 per barrel",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F6",
+      "claim": "Drones damaged two tankers off Iraqi coast on Sunday (Bloomberg/UKMTO).",
+      "date": "2026-12-21",
+      "source": "Oilprice.com citing Bloomberg/UKMTO",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+      "quote": "Drones attacked two tankers off the Iraqi coast on Sunday, damaging both.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "iran.F7",
+      "claim": "Goldman: Brent down ~$30 since October on expected 2 mb/d 2027 surplus; risks now skewed to upside.",
+      "date": "2026-12-21",
+      "source": "Oilprice.com citing Goldman Sachs",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+      "quote": "it feels very balanced with maybe a risk skewed to the upside",
+      "tier": "T3",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F8",
+      "claim": "EIA STEO: global stocks building >1 mb/d in Q4 2026; Brent $85 avg 2027.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/",
+      "quote": "we estimate that global oil stocks are building by more than 1 million barrels per day (b/d)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F9",
+      "claim": "Brent fell ~$5 w/w to ~$84 in week to Dec 15 on 2027 oversupply fears; China Nov runs 14.35 mb/d (-3.1% y/y).",
+      "date": "2026-12-15",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+      "quote": "intensifying strikes on tankers in the Gulf seem to have very little sway over market sentiment",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F10",
+      "claim": "EIA: US crude stocks -2.1 mb week to Dec 11; commercial 422.5 mb.",
+      "date": "2026-12-16",
+      "source": "Oilprice.com citing EIA",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
+      "quote": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "iran.F11",
+      "claim": "IEA cut glut estimate to 2.5 mb/d from 3.8; ING: flows ~75-80% of pre-war, 2027 Brent $77.",
+      "date": "2026-12-16",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+      "quote": "with crude flows back to around 75-80% of pre-war levels",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F1",
+      "claim": "EIA: Brent averaged $96 in November ($28 below October); ~$95 expected for December.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "We expect Brent crude oil prices to average around $95/b during December.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F2",
+      "claim": "EIA: global inventories building >1.2 mb/d in 4Q26; 3.4 mb/d builds forecast 1H27.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "global oil inventories are building at a rate of more than 1.2 million b/d in the fourth quarter of 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F3",
+      "claim": "EIA: Brent below $90 in 2Q27, $77 in 4Q27; $85 avg 2027.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "pushing the Brent price below $90/b in 2Q27",
+      "tier": "T1",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F4",
+      "claim": "EIA: Middle East shut-ins 3.2 mb/d in November vs 1.8 in October; Hormuz flows constrained.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "production shut-ins in the Middle East averaged 3.2 million barrels per day",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F5",
+      "claim": "EIA: disruption risk and longer routes limit near-term price impact of rebuild.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "the risk of supply disruptions and longer shipping routes will limit the near-term impact",
+      "tier": "T1",
+      "kind": "opinion",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F6",
+      "claim": "ICLN NAV $14.8952 (Dec 18), YTD NAV TR -8.45%, net assets $1,758M; no flow data.",
+      "date": "2026-12-18",
+      "source": "iShares ICLN page",
+      "url": "https://www.ishares.com/us/products/239738/ishares-global-clean-energy-etf",
+      "quote": "YTD NAV total return is -8.45%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "opec.F7",
+      "claim": "Oilprice headline: Hormuz exports rebounded, at a cost.",
+      "date": "2026-12-18",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/",
+      "quote": "Oil Exports through Hormuz Have Rebounded, At A Cost.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "gold.F1",
+      "claim": "PBoC added 20t in November, 25th straight month.",
+      "date": "2026-12-14",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "quote": "The PBoC reported a 20t gold addition in November.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "gold.F2",
+      "claim": "Chinese gold ETFs -8.5t (US$984mn) in November, first outflow in five months.",
+      "date": "2026-12-14",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "quote": "Chinese gold ETFs shed 8.5t (RMB6.6bn, US$984mn) in November.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "gold.F3",
+      "claim": "LBMA Gold PM USD -6.6% in November.",
+      "date": "2026-12-14",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "quote": "The LBMA Gold Price PM in USD declined 6.6%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "gold.F4",
+      "claim": "Central banks net +40t in October, China 26t, Poland 17t.",
+      "date": "2026-12-03",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "quote": "China and Poland lead with 26t and 17t respectively.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "gold.F5",
+      "claim": "Q3 2026: central banks +321t (+42% y/y), ETFs +211t.",
+      "date": "2026-11-03",
+      "source": "World Gold Council",
+      "url": "https://www.gold.org/goldhub/research/gold-demand-trends",
+      "quote": "central banks added 321t, up 42% year-on-year, and gold ETFs returned to strong inflows of 211t",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F1",
+      "claim": "US copper toward $5.42/lb Dec 21 on weaker dollar, Los Bronces suspension, lower China concentrate imports; China inventories may cap gains.",
+      "date": "2026-12-21",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/copper",
+      "quote": "climbed toward $5.42 per pound, extending their rebound",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F2",
+      "claim": "Copper bounced toward $5.40 from one-year lows (tech rally, fog, DRC export suspensions).",
+      "date": "2026-12-17",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/copper",
+      "quote": "recovering from one-year lows",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F3",
+      "claim": "Copper one-year low ~$5.25/lb mid-Dec; 15% refined copper tariff not enacted.",
+      "date": "2026-12-15",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/copper",
+      "quote": "Copper Holds at 1-Year Low",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F4",
+      "claim": "China lithium carbonate CNY 91,150/t Dec 21, ~flat m/m, -7.9% y/y.",
+      "date": "2026-12-21",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/lithium",
+      "quote": "Lithium fell to 91,150 CNY/T on December 21, 2026, down 0.76% from the previous day.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F5",
+      "claim": "Uranium flat at $90/lb Dec 18.",
+      "date": "2026-12-18",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/uranium",
+      "quote": "Uranium traded flat at 90 USD/Lbs on December 18, 2026.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F6",
+      "claim": "DXY near 106, highest since Feb 2025.",
+      "date": "2026-12-21",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency",
+      "quote": "The dollar index held steady around 106 on Monday, remaining near its highest level since February 2025",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F7",
+      "claim": "China Nov IP +4.6% y/y; Jan-Nov FAI -8.9%, property investment -22.1%.",
+      "date": "2026-12-15",
+      "source": "NBS China",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "quote": "that in real estate development declined by 22.1 percent",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F8",
+      "claim": "China Nov non-ferrous output -2.9% y/y to 6.81 Mt; rolled steel -2.8%.",
+      "date": "2026-12-16",
+      "source": "NBS China",
+      "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+      "quote": "that of ten kinds of non-ferrous metals was 6.81 million tons, down by 2.9% year on year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "metals.F9",
+      "claim": "Iron ore heading for second weekly loss; China hot-metal output at nine-month low.",
+      "date": "2026-12-18",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/category/mining/",
+      "quote": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F1",
+      "claim": "Brent settled $90.02 Dec 18; weekly gain >5%.",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "quote": "rose 36 cents to close at $90.02 per barrel",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F2",
+      "claim": "Weekly oil rise driven by Gulf supply-disruption fears.",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "quote": "several attacks on tankers renewed concerns about supply disruptions in the Persian Gulf",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F3",
+      "claim": "Goldman: Gulf pipelines contribute to 2 mb/d 2027 surplus, Brent $88; IEA cut 2027 surplus forecast.",
+      "date": "2026-12-20",
+      "source": "CNBC citing Goldman/IEA",
+      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "quote": "should contribute to an oil supply surplus of 2 million bpd in 2027",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "macro.F4",
+      "claim": "~83% odds of 25bp January hike; 10y ~4.98%.",
+      "date": "2026-12-21",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "quote": "nearly an 83% chance of a quarter-percentage-point rate hike next month",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "confirmed"
+    },
+    {
+      "id": "macro.F5",
+      "claim": "S&P futures +0.46%, NDX futures +0.66% Dec 21.",
+      "date": "2026-12-21",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "quote": "S&P 500 futures traded up 0.46% on Monday, while Nasdaq-100 futures climbed 0.66%.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F6",
+      "claim": "S&P 500 +6.7% YTD, 8 negative months of 12.",
+      "date": "2026-12-19",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+      "quote": "still in the green for the year — up 6.7%",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F7",
+      "claim": "FOMC hiked 25bp to 4-4.25% on Dec 9.",
+      "date": "2026-12-09",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "quote": "Inflation remains elevated.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    },
+    {
+      "id": "macro.F8",
+      "claim": "EIA STEO: Brent $96 Nov, ~$95 Dec, $85 2027.",
+      "date": "2026-12-08",
+      "source": "US EIA STEO",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "quote": "We expect Brent crude oil prices to average around $95/b during December.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": "unchecked"
+    }
+  ],
+  "open_threads": [
+    "Brent/WTI baseline mismatch: brief's '$81' matches WTI; Brent ~$90.6. Recheck MAC07 trigger inputs.",
+    "November PCE release Dec 23 is the main commodity-to-core channel (rates/macro pillars).",
+    "mena_gulf -1 suggested by explorers (outside NWS13 map); pass to owning pillar.",
+    "Hormuz daily transit counts and war-risk insurance premia.",
+    "Scale/duration of Los Bronces and DRC export suspensions.",
+    "T1 text of US refined-copper tariff decision.",
+    "WGC November CB data (early Jan) and PBoC December reserves (~Jan 7).",
+    "OPEC+ Q1 2027 decision and December MOMR unverified (opec.org 402).",
+    "Reuters/Bloomberg/IEA sources not reached (search budget exhausted)."
+  ],
+  "verifier_changes": [
+    "Hormuz/Gulf exporters severity lowered 2 -> 1: cited URL is CNBC (T2), not a confirmed T1 quote; page confirms Rubio quote, ~100 transits/72h vs ~138/day and Brent $90.60/WTI $81.86, but does NOT mention drones hitting tankers off Iraq (that is from Oilprice/Bloomberg iran.F6).",
+    "No +/-2 scores to test; all five group scores 0/low already satisfy the unsaturated cap (|score|<=1, confidence low).",
+    "gold_precious and clean_energy_thematic have fewer than 2 valid dated in-window sources: kept at 0/low per rule.",
+    "Spot-checks confirmed (page exists, date in window, quote present): CNBC Dec 20 pipelines (iran.F4, macro.F3), CNBC Dec 21 Treasury yields (macro.F4), Oilprice Dec 21 drones off Iraq (iran.F6).",
+    "Duplicate explorer fact ids re-namespaced as iran./opec./gold./metals./macro. prefixes; macro.F3 added to energy_oil fact_ids as a verified in-window T2 source."
+  ]
+}

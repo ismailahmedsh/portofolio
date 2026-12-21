@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT02",
+  "week": "2026-W51b",
+  "summary": "No in-window fee cut, closure, merger, cheaper same-index twin or tax change on any held or shortlisted line; all group scores 0 (low). Watch items: LSE/NYSE year-end half days for the December deposit, 23 Dec US fund closures (none held), and the standing US$60k estate-tax cap. SPXS swap-fee conflict and Vanguard post-AGM prospectus remain open.",
+  "events": [
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Information only. TER 0.05% (T3), five swap counterparties; swap fee in current supplement unverified; conflicts with last week's ~0.12% all-in. No adverse change confirmed.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3YCGJ38",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Same-index substitutes SPY5/SPYL 0.03%, CSPX/VUAA 0.07%, HSPD 0.09%, XSPU 0.15%: none 10 bp+ below SPXS after withholding; CST10 does not fire.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B6YX5C33",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Information only. TER 0.20% (T3); KIID dated 7 Dec unverified at primary source. CNDX/EQAC 0.30% not cheaper.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BMFKG444",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "TER unchanged 0.14%. Vanguard AGM results and post-AGM prospectus (UCITS VI liquidity tools) unverified (issuer page 403).",
+      "url": "https://www.justetf.com/uk/etf-profile.html?isin=IE00BK5BQT80",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "All-world substitutes: SSGA T1 (verifier-confirmed) shows ACWD/SPYY unchanged at 0.12%; FWRA 0.15%. Neither cheaper than VWRA.",
+      "url": "https://www.ssga.com/uk/en_gb/intermediary/etfs/spdr-msci-acwi-ucits-etf-spyy-gy",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world/sp500/ndx100 (23 Dec US fund closures)",
+      "severity": 1,
+      "issue": "Watch until 23 Dec. MutualFunds.com list unverified (403), but EDGAR T1 497s (Defiance AMPU/OSSL/VELL verifier-confirmed; GLCR) and full-text search show the 23 Dec closures are niche US leveraged/single-country funds, none held or a substitute.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126027512/defiance-497_121126.htm",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "VWRA.L/SPXS.L/XNAS.L (LSE year-end sessions)",
+      "severity": 1,
+      "issue": "Watch. LSE half days 24 and 31 Dec (close process from 12:30 London); 25 Dec, 28 Dec, 1 Jan non-trading and GBP non-settlement; NYSE closes 13:00 ET 24 Dec. Place December deposit order by 23 Dec or 29-31 Dec mornings. Verifier-confirmed on LSE and NYSE pages.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "US-listed substitutes (VT, VOO, IVV, QQQM, SPY) and NVDA",
+      "severity": 1,
+      "issue": "Standing structural cost, not new: IRS US$60k Form 706-NA threshold unchanged (page updated 23 Nov 2026, verifier-confirmed). Keep in CST10 comparison and US$60k cap.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "IBKR pricing (UAE accounts)",
+      "severity": 0,
+      "issue": "Pricing pages returned 403 second week running; no change notice found.",
+      "url": "https://www.interactivebrokers.com/en/pricing/pricing-currency.php",
+      "date": "2026-12-21"
+    }
+  ]
+}

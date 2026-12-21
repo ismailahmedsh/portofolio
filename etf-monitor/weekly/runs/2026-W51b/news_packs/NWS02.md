@@ -1,0 +1,39 @@
+# Week pack NWS02: Rates, inflation and credit (week 2026-W51b)
+
+## Scope (pillars v3)
+Explorer rounds on Treasury, Bund, gilt and JGB yields and auctions, the term premium, inflation prints and expectations, investment-grade and high-yield spreads, defaults, private-credit and bank-funding stress, and sovereign rating actions. Scores govt_bonds, credit_bonds, financials, utilities_realestate and tech_ai_semis (long-duration growth) from -2 to +2 against the world. Structural facts about bond funds go to EVT01 and EVT02. The planner must cover this pillar when MAC02 or MAC04 turns its flag.
+
+Sources: Web search. Primary sources: US Treasury and debt-office auction results, rating-agency releases, central-bank financial stability reports. Tier 2 press. Context from MAC02 and MAC04.
+
+## Fund groups you score (-2..+2 for the next 1-3 months; NWS: against the world; premium-income groups: against their underlying)
+govt_bonds, credit_bonds, us_large_broad, tech_ai_semis, utilities_realestate, gold_precious
+
+Owner mix: world 70% (VWRA.L), S&P 500 20%, Nasdaq-100 10%. Owner-mix groups: global_equity (world), us_large_broad (S&P 500), tech_ai_semis and us_large_broad (Nasdaq-100). Crypto excluded by the owner.
+
+## Group moves against the world (proxy ETF; z on 52-week volatility; |z| > 2 = unexplained, seed a topic)
+| group | proxy | 1w vs world % | z | 4w vs world % | z | unexplained |
+|---|---|---|---|---|---|---|
+| govt_bonds | IEF | -1.94 | -0.8 | -4.52 | -0.93 |  |
+| credit_bonds | LQD | -1.58 | -0.69 | -4.06 | -0.89 |  |
+| us_large_broad | SPY | 2.01 | 3.52 | 1.43 | 1.25 | YES |
+| tech_ai_semis | QQQ | 4.37 | 2.91 | 6.77 | 2.25 | YES |
+| utilities_realestate | XLU | 1.32 | 0.43 | -3.55 | -0.58 |  |
+| gold_precious | GLD | -3.45 | -1.1 | -0.91 | -0.15 |  |
+
+## Lines
+Held: NVDA, VWRA.L
+Shortlisted (orders, line-choice winners, owner-confirmed): SPXS.L, VWRA.L, XNAS.L
+Same-index substitutes: world: VWRA.L, FWRA.L, ACWD.L, VT, ACWI; sp500: CSPX.L, VUAA.L, SPXS.L, SPY5.L, HSPD.L, XSPU.L, VOO, IVV, SPYM, SPY; ndx100: CNDX.L, EQQU.L, XNAS.L, QQQM, QQQ
+
+## Macro readings mapped to you
+{
+ "MAC02": null,
+ "MAC04": null
+}
+
+All MAC readings: MAC03 VIX 17.7, VIX/VIX3M 0.87 (off); MAC05 broad dollar 3m +5.9%; AED/USD 3.6728 (peg 3.6725) (ON); MAC06 1-year daily SPY/IEF correlation +0.09 (ON); MAC07 oil 81.0 USD, 3m -15.4% (off); MAC09 world -7.7% from high (-7.7% from 52-week high); below 10-month average; 12-1 return +7.8%; equal-weight vs S&P 500 6m +3.6% (off); MAC10 2 of 9 flags on (policy-uncertainty flag off) (off)
+
+## Last week
+{"group_scores": [{"group": "govt_bonds", "score": 0, "confidence": "low", "rationale": "Fed hiked 25bp to 4.00-4.25% with the 2027 median dot up to 4.6 and longer-run to 3.4; core PPI +0.4% m/m for a second month; ECB (DFR 2.75%) and BoJ (1.5%, more guided) hiked in-window. T2 (Reuters) now confirms a hawkish read: 2s10s at a two-year tight of 13bp and FedWatch ~85% for a January hike. Offsets: core CPI 0.2%, breakevens ~2.1%, clean 10y/30y reopenings, 10y real yield 2.8-2.9%. Capped at -1, low (unsaturated). [Synthesis W51: score -1 -> 0; see verifier_changes.]", "falsifier": "Weak December payrolls/CPI price out a January hike and the 10y holds below 4.8%, or a credit-led risk-off drives a decisive duration rally.", "fact_ids": ["NWS02-R1T1-F1", "NWS02-R1T1-F4", "NWS02-R1T1-F10", "NWS02-R1T1-F11", "NWS02-R1T2-F4", "NWS02-R1T2-F6", "NWS02-R2T3-F3", "NWS02-R2T4-F3", "NWS02-R1T1-F9", "NWS02-R1T1-F13", "NWS02-R1T2-F1"], "n_sources": 7}, {"group": "credit_bonds", "score": 0, "confidence": "low", "rationale": "HY OAS 3.55% to 3.91% (15 Dec) then 3.71%, BB-led; CCC flat; IG ~0.99%; STLFSI negative. Verifier note: the lead's 'no BDC news' is stale. HLEND's T1 8-K shows a second quarter of 5% proration (~53% of requests filled, two-thirds resubmissions), while TCAP pays in full with 0.2% non-accruals and OCIC discloses no gate. One large non-traded BDC gating is a negative lean but not systemic; score left at 0 (verifier does not raise magnitude).", "falsifier": "Moody's/Fitch/S&P November default data show a rising default rate, or more BDCs gate, or HY breaks above 3.91% with CCC widening: argues -1.", "fact_ids": ["NWS02-R1T3-F1", "NWS02-R1T3-F2", "NWS02-R1T3-F3", "NWS02-R1T3-F4", "NWS02-R1T3-F5", "NWS02-R1T1-F6", "NWS02-R2T2-F2", "NWS02-R2T2-F4"], "n_sources": 4}, {"group": "us_large_broad", "score": 0, "confidence": "low", "rationale": "SPY outperformance is a 17 Dec relief rally (S&P +3.2%) on Oracle's T1 RPO beat and oversold breadth, while the 10y rose over the week. Hawkish Fed and bank-stock bear market offset. Non-Oracle drivers rest on T3. No SPXS.L-specific news.", "falsifier": "Dovish repricing with real yields below 2.7% and broadening breadth: +1. HY widening spreads into IG or a bank-funding event: -1.", "fact_ids": ["NWS02-R1T4-F8", "NWS02-R1T4-F10", "NWS02-R1T4-F11", "NWS02-R1T4-F12", "NWS02-R1T4-F14", "NWS02-R1T4-F15", "NWS02-R1T1-F4"], "n_sources": 4}, {"group": "tech_ai_semis", "score": 0, "confidence": "low", "rationale": "NVDA 10-Q (T1, quotes re-verified) confirms SEC/DOJ/Commerce probes, ineffective disclosure controls and possibly material export fines; CNBC (T2) now confirms the same. Offsets: revenue +103%, no restatement, Oracle RPO/capex, Nasdaq-100 inclusion flows. No enforcement action or BIS penalty yet. Negative bias; stays 0.", "falsifier": "A concrete enforcement action, BIS penalty or Taiwan revenue reversal, or real yields above 3%: -1. Hyperscaler capex raises with real yields below 2.6%: +1.", "fact_ids": ["NWS02-R1T4-F3", "NWS02-R1T4-F4", "NWS02-R1T4-F5", "NWS02-R1T4-F6", "NWS02-R2T1-F2", "NWS02-R2T1-F3", "NWS02-R1T4-F11", "NWS02-R1T4-F16", "NWS02-R1T1-F6"], "n_sources": 5}, {"group": "utilities_realestate", "score": 0, "confidence": "low", "rationale": "Louisiana (5.3 GW for Meta, T1 Entergy), Georgia and Colorado approved large-load frameworks, constructive for rate base; ERCOT's two-thirds-uncontracted finding flags overstated demand, and a 10y near 5% weighs. FERC final rule and Texas PUC item remain unconfirmed (Texas McCloud approval is 3 Dec, outside window).", "falsifier": "FERC large-load final rule or a sustained fall in long yields: +1. Stranded-cost rulings or 10y above 5.1%: -1.", "fact_ids": ["NWS02-R1T5-F1", "NWS02-R1T5-F2", "NWS02-R1T5-F3", "NWS02-R1T5-F4", "NWS02-R1T5-F5", "NWS02-R1T5-F6"], "n_sources": 4}, {"group": "gold_precious", "score": 0, "confidence": "low", "rationale": "Fed hike with ~50bp more for 2027, 10y/30y real yields 2.86%/3.24%, and WGC (T1, verified) November ETF outflow of US$1.6bn ending a four-month streak. Reuters (T2) now attributes a second weekly fall to hawkish Fed signals and the dollar's longest win streak in 3+ years. PBoC 25th month of buying, SGE 144t and Indian dip-buying are offsets. Capped -1, low. [Synthesis W51: score -1 -> 0; see verifier_changes.]", "falsifier": "December ETF flows return to inflows, the dollar reverses, weak US data prices out 2027 hikes, or central-bank purchases jump.", "fact_ids": ["NWS02-R1T6-F1", "NWS02-R1T6-F3", "NWS02-R1T6-F4", "NWS02-R1T6-F5", "NWS02-R1T6-F6", "NWS02-R1T6-F8", "NWS02-R1T1-F12", "NWS02-R2T4-F2", "NWS02-R2T4-F4"], "n_sources": 5}], "open_threads": ["November default reports (Moody's, Fitch, S&P/LCD) and further BDC gates beyond HLEND (credit_bonds under MAC02)", "NVDA: any concrete DOJ/SEC enforcement step or BIS penalty (tech_ai_semis, NVDA severity)", "Fitch France, S&P UK and Moody's Italy rating outcomes (govt_bonds)", "December gold ETF flows and dollar trend (gold_precious)", "FERC large-load order and in-window Texas PUC Meta item, T1 (utilities_realestate)", "US 20y auction (~22 Dec), auction tails vs when-issued, JGB 30y auction of 8 Dec", "Cause of the 20 Nov HY/CCC gap (background)", "Nasdaq T1 reconstitution release (routine)"]}
+
+## Activity index A = 3 (explorer floor = 1 + A = 4, cap 6 per round)

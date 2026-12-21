@@ -1,0 +1,63 @@
+{
+  "pillar_id": "EVT04",
+  "week": "2026-W51b",
+  "summary": "No in-window index-methodology or mega-cap event moves any score. ANT joined the Nasdaq-100 on 21 Dec, with official weight and capping unverified, and the S&P 500 rebalance was routine. NVDA governance and probe overhang is background from before the window (severity 1 after verification). Watch the XNAS.L RNS, the NDX weights and the ANT lockups from 5 Jan.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Adverse governance and control background: material weaknesses, FY2026 ICFR non-reliance, export-control investigation, and SEC/DOJ/Commerce probes (10-Q 9 Dec). T1 quote confirmed, but dated 4 Dec, outside the window. Verifier lowered severity from 2 to 1. No in-window Item 4.02, 5.02 or 10-Q/A. The BIS Entity List rule of 18 Dec names a Megaspeed unit.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Watch. Body of the 1 Dec Xtrackers RNS on the XNAS.L exclusion is unread; severity 2 needs a T1 quote.",
+      "url": "https://www.londonstockexchange.com/stock/XNAS/xtrackers/analysis",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "Watch. ANT inclusion and annual reconstitution effective 21 Dec; official weights and capping outcome unverified (login). Hold the ELG07/FIT07/FIT08/CON02 recompute.",
+      "url": "https://indexes.nasdaqomx.com/Index/Weighting/NDX",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "ANT lockups (NDX/FTSE/MSCI trackers)",
+      "severity": 1,
+      "issue": "Watch. 424B4 lockups release 303m (5 Jan) and 353m (19 Jan, 2 Feb) shares, then up to 1.7bn after FY26 earnings. Under NDX rules these are reflected only at the quarterly review after completion.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "date": "2026-11-19"
+    },
+    {
+      "target": "S&P US Style indices (not held)",
+      "severity": 1,
+      "issue": "Watch. The style methodology change effective 21 Dec is unread (403).",
+      "url": "https://www.spglobal.com/spdji/en/documents/methodologies/methodology-sp-us-style-indices.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Information. Routine rebalance effective 21 Dec: LNG and ROIV in, ARE and MOS out (verified).",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "No adverse FTSE All-World or Vanguard notice found. The RNS feed shows NAV notices only.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "No December MSCI consultation or ANT lockup treatment found (MSCI ACWI lines).",
+      "url": "https://www.msci.com/index-consultations",
+      "date": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W51b",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "global_equity",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "No in-window change to venue, broker, issuer or funding terms for VWRA.L. LSE half days (24/31 Dec, close from 12:30) and closed days (25/28 Dec) are standing calendar items; CBUAE 9 Dec hike routine with peg intact; no Vanguard notice found; IBKR still lists VWRA on LSEETF. Cost/access matters, not return drivers. Confidence capped low (pillar unsaturated; few in-window dated sources).",
+      "falsifier": "LSEG notice or T1/T2 report of an ETF-segment halt hitting VWRA.L; Vanguard notice changing VWRA TER/share class; CBUAE peg statement or AED forward widening; IBKR raising LSE/FX minimums or removing VWRA.L fractional eligibility.",
+      "fact_ids": [
+        "LSE-F1",
+        "LSE-F2",
+        "LSE-F3",
+        "MAC05-F1",
+        "MAC05-F2",
+        "EVT08-F1",
+        "CON-F1"
+      ],
+      "n_sources": 5
+    },
+    {
+      "group": "us_large_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "18 Dec quad-witching/S&P rebalance close completed with no reported auction or venue problem (T3 only, verified Startup Fortune 19 Dec). IBKR Bruce ATS weekend session widens access to US-listed lines only, thin liquidity, UAE eligibility unconfirmed; SPXS.L unaffected. No Invesco SPXS notice, no Section 891 or NRA withholding/estate change. Structural 30%/US$60k drag is not new. Score 0; confidence capped low.",
+      "falsifier": "T1/T2 report of closing-auction failure, busted trades, or Bruce ATS/Blue Ocean outage affecting SPY/VOO; in-window Invesco notice materially changing SPXS tracking; Section 891 proclamation or Section 871 rate change; W-8BEN lapse causing 30% withholding on the account.",
+      "fact_ids": [
+        "IBK-F1",
+        "IBK-F2",
+        "IBK-F5",
+        "IBK-F6",
+        "IBK-F9",
+        "IBK-F10",
+        "EVT08-F1",
+        "EVT08-F3",
+        "TAX-F1",
+        "TAX-F4"
+      ],
+      "n_sources": 7
+    },
+    {
+      "group": "tech_ai_semis",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "QQQ strength traces to chip policy, Micron and AI flows (owned by other pillars), not access/venue causes. Sunday futures flat (verified, two sources 20 Dec). 21 Dec NDX reconstitution is routine; Nasdaq system status normal on 21 Dec morning. No in-window XNAS/CNDX/EQQU notice found; 1 Dec Xtrackers notice body unread. Score 0; confidence capped low.",
+      "falsifier": "1 Dec Xtrackers notice or later one changing XNAS TER/replication; venue failure at the 21 Dec reconstitution open; weekend-session dislocation in QQQ or megacaps; NVDA charges or export-licence suspension (NWS pillar).",
+      "fact_ids": [
+        "IBK-F5",
+        "IBK-F7",
+        "IBK-F8",
+        "IBK-F9",
+        "IBK-F11",
+        "XTR-F1",
+        "EVT08-F4",
+        "TAX-F5",
+        "EVT08-W51b-R2-F1"
+      ],
+      "n_sources": 6
+    }
+  ],
+  "severities": [
+    {
+      "target": "Interactive Brokers 24/7 US stock/ETF access (Bruce ATS weekend session)",
+      "severity": 0,
+      "issue": "Launched 17 Dec; first full weekend from 8 pm ET Fri 18 Dec. Limit orders, whole shares, thin liquidity; UAE/DIFC eligibility unconfirmed. No incident reported. Does not affect LSE UCITS lines.",
+      "url": "https://via.tt.se/pressmeddelande/4696597/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-247?publisherId=259167",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "NYSE/Nasdaq closing auctions 18 Dec (quad witching, S&P rebalance)",
+      "severity": 0,
+      "issue": "Record ~$7.6tn notional expiry; no closing-cross delay, halt or busted trades reported. T3 confirmation only (verified).",
+      "url": "https://startupfortune.com/record-quad-witching-expiry-meets-a-55-nasdaq-rebound-that-still-leaves-the-index-in-correction/",
+      "date": "2026-12-19"
+    },
+    {
+      "target": "QQQ / QQQM (Nasdaq-100 reconstitution 21 Dec)",
+      "severity": 0,
+      "issue": "Routine annual reconstitution effective before 21 Dec open. Not an access change. Nasdaq status page normal 07:20 ET 21 Dec.",
+      "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "IBKR LSE commission minimum (US$1.70) and FX minimum (US$2) for VWRA.L, SPXS.L, XNAS.L",
+      "severity": 1,
+      "issue": "Watch. No change notice found; primary pricing pages returned 403, constants rest on snippets.",
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Fractional eligibility of VWRA.L, SPXS.L, XNAS.L at IBKR",
+      "severity": 1,
+      "issue": "Watch. Unverified (FAQ 403; connector returns no fractional flag). Loss would hinder deploying the 2,500 AED monthly deposit.",
+      "url": "https://www.interactivebrokers.com/support/faq/content/products-trade-fractions-83257314",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "PRIIPs/KID access to US ETFs for IBKR DIFC-branch clients",
+      "severity": 1,
+      "issue": "Watch. DIFC branch page says some products may not be available. No change in window.",
+      "url": "https://interactivebrokers.co.uk/en/general/about/difc-branch.php",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "AED funding channel (CBUAE peg, 2,500 AED monthly block)",
+      "severity": 0,
+      "issue": "Routine 25bp hike to 4.15% effective 10 Dec, in step with Fed; peg intact; nothing in window.",
+      "url": "https://www.zawya.com/en/press-release/cbuae-raises-the-base-rate-by-25-basis-points-2901020",
+      "date": "2026-12-09"
+    },
+    {
+      "target": "UAE bank USD wire fees to IBKR",
+      "severity": 1,
+      "issue": "Watch. Unnamed UAE banks revising international card margins from Jan 2027; wire fees unconfirmed. Mashreq zero-fee SWIFT offer to 9 Jan 2027.",
+      "url": "https://www.emirates247.com/uae/uae-banks-to-raise-some-card-fees-and-tighten-rewards-from-january-2027/8820",
+      "date": "2026-12-14"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "LSE half days 24/31 Dec (closing from 12:30 London); no trading 25/28 Dec. Place orders before 12:30.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "LSE holiday calendar as for VWRA.L. No swap/counterparty/TER notice found in window. Route by LSEETF/conid 79000331 (ARCA SPXS is Direxion 3x Bear).",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Watch. Body of 1 Dec 2026 Xtrackers (IE) plc 'Important notice to shareholders' RNS unread; may cover Nasdaq 100 sub-fund TER or replication. Pre-window.",
+      "url": "https://www.londonstockexchange.com/en/news/article/important-notice-to-shareholders-xtrackers-ie-plc/1633-74-dd-70-b9-43458a",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "US-listed lines held directly (VT, VOO, QQQM) and NVDA: US estate tax and 30% withholding",
+      "severity": 1,
+      "issue": "Standing structural exposure: US$60k NRA exemption (no Canada treaty proration for a UAE resident), 30% withholding. W-8BEN signed in 2023 lapses 31 Dec 2026. No legal change.",
+      "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+      "date": "2026-09-29"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "10-Q discloses SEC/DOJ/Commerce probes; export-control fines possibly material. No charges or access restriction. Owned by NWS pillar.",
+      "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+      "date": "2026-12-10"
+    },
+    {
+      "target": "Section 891 retaliatory tax",
+      "severity": 0,
+      "issue": "No proclamation; statute unchanged through PL 119-162.",
+      "url": "https://uscode.house.gov/us/usc/t26/s891/",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "Irish UCITS US-equity funds (US-Ireland treaty 15%)",
+      "severity": 0,
+      "issue": "No protocol found; treaty stands. Source undated.",
+      "url": "https://www.revenue.ie/en/tax-professionals/tax-agreements/double-taxation-treaties/index.aspx?page=d",
+      "date": ""
+    }
+  ],
+  "facts": [
+    {
+      "id": "IBK-F1",
+      "claim": "IBKR press release: 24/7 trading in nearly 13,000 US stocks and ETFs; limit orders only outside regular hours; holidays excluded.",
+      "date": "2026-12-17",
+      "source": "Interactive Brokers press release (Business Wire via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/interactive-brokers-launches-weekend-trading-150000621.html",
+      "quote": "Nearly 13,000 US stocks and ETFs are eligible.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F2",
+      "claim": "Weekend orders route to Bruce ATS; full-weekend sessions from 8 pm ET Fri 18 Dec; whole-share limit orders only; inaugural Bruce session had 179 trades across 28 securities.",
+      "date": "2026-12-18",
+      "source": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/brokers/interactive-brokers-offers-weekend-trading-in-nearly-13000-securities-through-a-single-venue/",
+      "quote": "IBKR accepts only limit orders for whole shares during weekend trading.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F3",
+      "claim": "Weekend session runs 49 hours (8 pm ET Fri to 9 pm ET Sun); TWS support in beta.",
+      "date": "2026-12-17",
+      "source": "Trend and Ticker",
+      "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-17/interactive-brokers-ibkr-weekend-trading-49-hours",
+      "quote": "A week ago, we told clients that weekend trading was next. Today we're delivering it,",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F4",
+      "claim": "Trade press confirms launch covering nearly 13,000 US-listed stocks and ETFs.",
+      "date": "2026-12-18",
+      "source": "Structured Retail Products",
+      "url": "https://www.structuredretailproducts.com/insights/85701/interactive-brokers-extends-us-stock-trading-to-weekends",
+      "quote": "nearly 13,000 US-listed stocks and ETFs",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F5",
+      "claim": "18 Dec quad witching: record ~$7.6tn notional expiry (Bloomberg); S&P 500 +1.46% to 7,301.33, Nasdaq Composite +5.5% on week; index funds traded at the 4 pm close; no closing-auction problem mentioned.",
+      "date": "2026-12-19",
+      "source": "Startup Fortune (citing Bloomberg)",
+      "url": "https://startupfortune.com/record-quad-witching-expiry-meets-a-55-nasdaq-rebound-that-still-leaves-the-index-in-correction/",
+      "quote": "Funds that track an index had to trade at the 4 PM close",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "IBK-F6",
+      "claim": "18 Dec wrap: sentiment at 10-month high, Nasdaq out of correction, VIX lowest since 29 Oct; no trading disruption mentioned.",
+      "date": "2026-12-18",
+      "source": "Schaeffer's via Finviz",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
+      "quote": "The Nasdaq moved back out of correction territory with today's gains.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F7",
+      "claim": "Weekly recap ties tech swings to AI optimism, PPI, Lutnick chip-export testimony and Micron; no venue issue.",
+      "date": "2026-12-18",
+      "source": "Schaeffer's via Finviz",
+      "url": "https://finviz.com/news/435304/quadruple-witching-week-marked-by-sharp-tech-swings",
+      "quote": "during Friday's quadruple-witching session",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F8",
+      "claim": "Sunday 20 Dec futures open: ES -0.10%, NQ -0.15% in thin trade; Senate passed AI chip export controls, House vote Monday.",
+      "date": "2026-12-20",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/the-nightcap-december-20-2026",
+      "quote": "The Senate passed a package of AI chip export controls aimed at China early Sunday, and the House is due to vote Monday.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "IBK-F9",
+      "claim": "Another Sunday snapshot: ES +0.10%, NQ +0.17%; no weekend-venue issue mentioned.",
+      "date": "2026-12-20",
+      "source": "Sunday Night Futures",
+      "url": "https://www.sundaynightfutures.com/article/sunday-brief-2026-12-20",
+      "quote": "Sunday evening is constructive but modest.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "IBK-F10",
+      "claim": "Week ahead: S&P +3.33%, Nasdaq +5.51% on week; NYSE/Nasdaq close 1 pm 24 Dec, shut 25 Dec; Bruce ATS does not run on holidays.",
+      "date": "2026-12-20",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026",
+      "quote": "U.S. stock markets are closed for Christmas.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "IBK-F11",
+      "claim": "Annual NDX reconstitution effective before 21 Dec open: Anthropic, GM, Hilton, Kimberly-Clark, Medline in; CoreWeave, Alnylam, DexCom, Microchip, ODFL out.",
+      "date": "2026-12-12",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+      "quote": "can lift demand for a stock",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "IBK-F12",
+      "claim": "Opinion piece on weekend trading risks; excerpt has no first-weekend statistics.",
+      "date": "2026-12-20",
+      "source": "NewsBreak / Business News Ledger",
+      "url": "https://www.newsbreak.com/news/5082299590505-wall-street-now-trades-on-weekends-a-risk-manager-asks-whether-it-should",
+      "quote": "Wall Street Now Trades on Weekends. A Risk Manager Asks Whether It Should",
+      "tier": "T3",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "EVT08-F1",
+      "claim": "IBKR weekend trading for US stocks/ETFs; availability varies by affiliate and country of residence; US-listed lines only, UCITS LSE lines unaffected.",
+      "date": "2026-12-17",
+      "source": "Interactive Brokers press release (Business Wire, TT mirror)",
+      "url": "https://via.tt.se/pressmeddelande/4696597/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-247?publisherId=259167",
+      "quote": "Product availability varies by Interactive Brokers affiliate and client country of residence.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT08-F2",
+      "claim": "Release warns of lower liquidity, wider spreads and higher volatility outside regular hours.",
+      "date": "2026-12-17",
+      "source": "Interactive Brokers press release (Business Wire, TT mirror)",
+      "url": "https://via.tt.se/pressmeddelande/4696597/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-247?publisherId=259167",
+      "quote": "Limit orders only outside of the exchanges' regular trading hours sessions.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT08-F3",
+      "claim": "Weekend trading via Bruce ATS; first full weekend session from 8 pm ET Fri 18 Dec (session 19-20 Dec in window); eligible clients get access automatically.",
+      "date": "2026-12-18",
+      "source": "Finance Magnates",
+      "url": "https://financemagnates.com/forex/brokers/interactive-brokers-offers-weekend-trading-in-nearly-13000-securities-through-a-single-venue",
+      "quote": "eligible clients with US stock trading permissions receive weekend access automatically",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT08-F4",
+      "claim": "Trade press lists regional 24/7 pages (US, CA, UK, EU, HK, SG, AU); no UAE/DIFC page.",
+      "date": "2026-12-17",
+      "source": "Traders Magazine",
+      "url": "https://www.tradersmagazine.com/xtra/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/",
+      "quote": "Nearly 13,000 US stocks and ETFs are eligible.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "MAC05-F1",
+      "claim": "CBUAE raised the ODF Base Rate 25bp from 3.9% to 4.15%, effective 10 Dec 2026, tracking the Fed.",
+      "date": "2026-12-09",
+      "source": "CBUAE press release (via Zawya)",
+      "url": "https://www.zawya.com/en/press-release/cbuae-raises-the-base-rate-by-25-basis-points-2901020",
+      "quote": "The CBUAE has decided to raise the Base Rate applicable to the Overnight Deposit Facility (ODF) by 25 basis points, from 3.9% to 4.15%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "MAC05-F2",
+      "claim": "The National confirms the hike and peg-driven alignment with the Fed.",
+      "date": "2026-12-09",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/2026/12/09/uae-central-bank-raises-interest-rates-by-25-basis-points/",
+      "quote": "provides an effective interest rate floor for overnight money market rates",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "MAC05-F3",
+      "claim": "Markets price 82.7% chance of a further Fed hike 27 Jan 2027; CBUAE expected to follow.",
+      "date": "2026-12-17",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/uae-residents-face-higher-loan-costs-as-fed-rate-hikes-loom-in-january",
+      "quote": "The UAE dirham is pegged to the US dollar",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "MAC05-F4",
+      "claim": "Mashreq zero-fee international SWIFT/Quick Remit offer for retail until 9 Jan 2027; intermediary charges not covered.",
+      "date": "2026-12-18",
+      "source": "Gulf News (partner content)",
+      "url": "https://gulfnews.com/uae/mashreq-offers-zero-transfer-fees-on-international-money-transfers-in-the-uae-1.500755158",
+      "quote": "until January 9, 2027",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "MAC05-F5",
+      "claim": "Unnamed UAE banks to raise international card transaction margins from Jan 2027; wire fees not stated.",
+      "date": "2026-12-14",
+      "source": "Emirates 24|7",
+      "url": "https://www.emirates247.com/uae/uae-banks-to-raise-some-card-fees-and-tighten-rewards-from-january-2027/8820",
+      "quote": "higher international transaction margins",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LSE-F1",
+      "claim": "LSE: Thu 24 Dec 2026 Christmas half day, closing process from 12:30 London.",
+      "date": "2026 calendar (undated page; accessed 2026-12-21)",
+      "source": "London Stock Exchange - Business days",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "quote": "Markets closing process commences from 12:30 London time. Standard settlement day.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LSE-F2",
+      "claim": "LSE: Thu 31 Dec 2026 New Year half day, closing from 12:30.",
+      "date": "2026 calendar (undated page; accessed 2026-12-21)",
+      "source": "London Stock Exchange - Business days",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "quote": "Thursday 31 December 2026 | New Year's Holiday half day",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "LSE-F3",
+      "claim": "LSE: 25 and 28 Dec 2026 non-trading days; next full session Tue 29 Dec.",
+      "date": "2026 calendar (undated page; accessed 2026-12-21)",
+      "source": "London Stock Exchange - Business days",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "quote": "NON-trading day.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "XTR-F1",
+      "claim": "Xtrackers (IE) plc RNS 'Important notice to shareholders' dated 1 Dec 2026; body unread, affected sub-funds unknown.",
+      "date": "2026-12-01",
+      "source": "London Stock Exchange RNS",
+      "url": "https://www.londonstockexchange.com/en/news/article/important-notice-to-shareholders-xtrackers-ie-plc/1633-74-dd-70-b9-43458a",
+      "quote": "Important notice to shareholders Xtrackers (IE) plc",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "TAX-F1",
+      "claim": "26 USC 891 current through PL 119-162 (12 Dec 2026), unchanged; no proclamation found.",
+      "date": "2026-12-12",
+      "source": "uscode.house.gov",
+      "url": "https://uscode.house.gov/us/usc/t26/s891/",
+      "quote": "the President shall so proclaim and the rates of tax imposed by sections 1, 3, 11, 801, 831, 852, 871, and 881 shall",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "TAX-F2",
+      "claim": "IRS extends WP/WT agreements to 31 Dec 2027; no change to 30% NRA rate.",
+      "date": "2026-12-16",
+      "source": "KPMG TaxNewsFlash",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/irs-wp-wt-agreement-renewals.html",
+      "quote": "The IRS will treat the agreement as remaining in effect until Dec. 31, 2027.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "TAX-F3",
+      "claim": "IRS Notice 2027-4 withholding relief for staking rewards; no effect on ETF dividends.",
+      "date": "2026-12-18",
+      "source": "EY Tax News",
+      "url": "https://taxnews.ey.com/news/2026-2718-irs-provides-withholding-tax-relief-for-digital-asset-staking-rewards-earned-by-foreign-investors",
+      "quote": "providing administrative relief from certain US withholding tax obligations",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "TAX-F4",
+      "claim": "NRA US estate exemption stays $60,000, not indexed; no bill found.",
+      "date": "2026-09-29",
+      "source": "Taxes for Expats",
+      "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+      "quote": "a threshold that is not indexed for inflation",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "TAX-F5",
+      "claim": "NVDA 10-Q discloses SEC/DOJ/Commerce probes; export-control fines reasonably possible and could be material; no charges. Owned by NWS pillar.",
+      "date": "2026-12-10",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+      "quote": "reasonably possible and could be material",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "W8-F1",
+      "claim": "W-8BEN valid until last day of third succeeding calendar year; a 2023 form lapses 31 Dec 2026.",
+      "date": "2021-10-01",
+      "source": "IRS Instructions for Form W-8BEN",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "quote": "ending on the last day of the third succeeding calendar year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "W8-F2",
+      "claim": "Beneficial owner must notify withholding agent within 30 days of a change in circumstances.",
+      "date": "2021-10-01",
+      "source": "IRS Instructions for Form W-8BEN",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "quote": "you must notify the withholding agent, payer, or FFI within 30 days of the change in circumstances",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "W8-F3",
+      "claim": "Default 30% US tax on most US-source income of foreign persons.",
+      "date": "2026-12-15",
+      "source": "IRS NRA Withholding page",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/nra-withholding",
+      "quote": "Most types of U.S. source income received by a foreign person are subject to U.S. tax of 30%.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "CAN-F1",
+      "claim": "Canada-US treaty Art XXIX B(2): prorated unified credit only for decedents resident in Canada; a UAE-resident Canadian citizen falls back to the US$60k NRA exemption.",
+      "date": "1995-03-17",
+      "source": "IRS-hosted US-Canada treaty text",
+      "url": "https://www.irs.gov/pub/irs-trty/canada.pdf",
+      "quote": "the estate of an individual (other than a citizen of the United States) who was a resident of Canada at the time of the individual's death shall be allowed a unified credit equal to the greater of",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "CAN-F2",
+      "claim": "Treaty credit requires full worldwide-estate disclosure.",
+      "date": "1995-03-17",
+      "source": "IRS-hosted US-Canada treaty text",
+      "url": "https://www.irs.gov/pub/irs-trty/canada.pdf",
+      "quote": "A credit otherwise allowable under subparagraph (a) shall be allowed only if all information necessary for the verification and computation of the credit is provided.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "CAN-F3",
+      "claim": "Form 706-NA: default maximum unified credit $13,000 (US$60k exemption).",
+      "date": "2025-09-01",
+      "source": "IRS Instructions for Form 706-NA",
+      "url": "https://www.irs.gov/instructions/i706na",
+      "quote": "In general, the maximum unified credit is $13,000.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "CON-F1",
+      "claim": "IBKR contract master lists VWRA on LSEETF, conid 375855577; no fractional flag returned.",
+      "date": "2026-12-21",
+      "source": "IBKR connector search_contracts",
+      "url": "mcp://ibkr/search_contracts?query=VWRA#conid=375855577",
+      "quote": "\"underlying_contract_id\":375855577,\"exchange\":\"LSEETF\",\"symbol\":\"VWRA\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "CON-F2",
+      "claim": "IBKR lists SPXS (Invesco S&P 500 Acc) on LSEETF, conid 79000331; ARCA SPXS is Direxion 3x Bear, so route by conid/LSEETF.",
+      "date": "2026-12-21",
+      "source": "IBKR connector search_contracts",
+      "url": "mcp://ibkr/search_contracts?query=SPXS#conid=79000331",
+      "quote": "\"underlying_contract_id\":79000331,\"exchange\":\"LSEETF\",\"symbol\":\"SPXS\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "CON-F3",
+      "claim": "IBKR lists XNAS (Xtrackers Nasdaq 100 1C) on LSEETF, conid 555673102.",
+      "date": "2026-12-21",
+      "source": "IBKR connector search_contracts",
+      "url": "mcp://ibkr/search_contracts?query=XNAS#conid=555673102",
+      "quote": "\"underlying_contract_id\":555673102,\"exchange\":\"LSEETF\",\"symbol\":\"XNAS\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "CON-F4",
+      "claim": "IBKR connector release notes: no additional fees; changelog to v1.2.1 lists no commission/fractional changes.",
+      "date": "2026-05-26",
+      "source": "IBKR Guides",
+      "url": "https://www.ibkrguides.com/releasenotes/connector-v1.0.0.htm",
+      "quote": "There are no additional fees to use the IBKR connector.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "EVT08-W51b-R2-F1",
+      "claim": "Nasdaq Market System Status read 21 Dec: systems operating normally at 07:20:19 ET (no date shown; likely pre-open, does not confirm a clean reconstitution open).",
+      "date": "2026-12-21",
+      "source": "Nasdaq Trader - Market System Status",
+      "url": "https://www.nasdaqtrader.com/Trader.aspx?id=MarketSystemStatus",
+      "quote": "Systems are operating normally",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    }
+  ],
+  "open_threads": [
+    "W-8BEN three-year expiry at 31 Dec 2026 for the IBKR account (could raise US withholding severity)",
+    "Body of the 1 Dec 2026 Xtrackers (IE) plc shareholder notice and any XNAS TER or replication change",
+    "IBKR LSE US$1.70 and FX US$2 minimums and fractional eligibility of VWRA.L, SPXS.L, XNAS.L (primary pages 403)",
+    "PRIIPs/KID access for IBKR DIFC-branch clients; whether 24/7 trading reaches UAE residents",
+    "T2 confirmation of 18 Dec closing auction and 21 Dec NDX reconstitution open; Bruce ATS first-weekend statistics",
+    "Year-end EIBOR/CBUAE liquidity and AED forward points (pages 403)",
+    "Emirates NBD, FAB, ADCB 2027 USD SWIFT fee schedules",
+    "Invesco Markets plc non-NAV RNS for Dec 2026; Vanguard and iShares CSPX/CNDX notices",
+    "9 Dec LSEG/IG reference-data incident INC1323881 (probably broker-side; low priority)",
+    "IBKR holiday order cut-offs and FX desk hours for 24 and 31 Dec half days",
+    "Possible US-Ireland DTA renegotiation; Section 891/DST retaliation naming Canada or Ireland"
+  ],
+  "verifier_changes": [
+    "No score was +/-2 and no severity was 2+, so no downgrade test was triggered; all three groups stay at 0.",
+    "Confidence lowered to low for all groups (global_equity high->low; us_large_broad and tech_ai_semis medium->low) per the unsaturated-pillar cap.",
+    "Fact ids made unique: lead reused F1-F5 across explorers; renamed to IBK-, MAC05-, LSE-, XTR-, TAX-, W8-, CAN-, CON- prefixes and group fact_ids remapped.",
+    "Spot-checks confirmed (page live, date, quote verbatim): Startup Fortune quad-witching (19 Dec), Company Chronicle Nightcap (20 Dec), Sunday Night Futures brief (20 Dec), Nasdaq Trader system status (07:20:19 ET, undated, read 21 Dec).",
+    "Canada-US treaty thread closed by lead's own T1 facts (CAN-F1..F3): no proration for a UAE-resident Canadian, so the US$60k cap stands; removed from open threads and folded into the US-situs severity issue.",
+    "Combined LSE-venue severity split into per-line events for VWRA.L and SPXS.L; Section 891 and Irish treaty null-check items kept in news severities only.",
+    "tech_ai_semis: added the Nasdaq status fact (EVT08-W51b-R2-F1) to fact_ids. global_equity: added CON-F1.",
+    "global_equity has no in-window dated news source (only standing calendar/T1 background and an in-window connector read); score already 0/low so no change."
+  ]
+}

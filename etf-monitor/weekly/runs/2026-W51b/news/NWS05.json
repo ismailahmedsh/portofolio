@@ -1,0 +1,498 @@
+{
+ "pillar_id": "NWS05",
+ "week": "2026-W51b",
+ "saturated": false,
+ "rounds": 2,
+ "explorers": 7,
+ "group_scores": [
+  {
+   "group": "materials_mining_metals",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "XLB lagged the world by 3.26%. The background headwinds are a hawkish Fed and strong dollar (F02) and weak China metals and construction demand (T1 NBS, F15-F16, 16 Dec, before the window). The only in-window item is T3 (F01, verified) and shows copper recovering on a weaker dollar. There is no in-window T1 or T2 driver, guidance cut or M&A, so the score is 0.",
+   "falsifier": "Two independent in-window T2 reports of a China demand shock or guidance cuts at FCX, NEM, LIN, DOW or NUE would support -1. A dollar reversal plus confirmed China stimulus would support +1.",
+   "fact_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F14",
+    "F15",
+    "F16"
+   ],
+   "n_sources": 1
+  },
+  {
+   "group": "financials",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "Null check: the Fed and FDIC lists show no capital, G-SIB or stress-test release dated 19-21 Dec (F07, F09, F19). The 10 Dec final Basel III and G-SIB rules modestly lower requirements but take effect on 1 Jan 2028 (F06, F18, verified). They are background and likely priced. Bank buybacks were not checked. Verifier cut confidence from medium to low because the pillar is unsaturated.",
+   "falsifier": "An in-window wave of large-bank buybacks confirmed by T1 and T2 sources would support +1. Severe 2027 scenarios or a legal challenge to the rules would support -1.",
+   "fact_ids": [
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "n_sources": 0
+  },
+  {
+   "group": "industrials_defense_infra",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "The FY27 NDAA failed a House vote on 16 Dec (F20, verified T1, before the window). The 20 Dec White House round-up does not mention it (F25, verified, in window). A clean CR funds defence through 19 Mar 2027 (F23, F24), so there is no shutdown risk. An NDAA authorizes rather than appropriates, so the failure is a mild sentiment negative only. XLI was flat against the world (+0.04%).",
+   "falsifier": "A second NDAA vote failing or slipping into 2027 alongside a weaker CR topline, reported by T1 and T2 sources, would support -1. Enactment above the request or a European budget boost would support +1.",
+   "fact_ids": [
+    "F12",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26"
+   ],
+   "n_sources": 1
+  },
+  {
+   "group": "consumer",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "Housing background is weak: November starts were -7.1% m/m and permits -15.8% y/y (F10-F11, 17 Dec), and existing-home sales fell 6.2% (F27, 9 Dec). All of it predates the window. December confidence comes out on 22 Dec, after the window (F29). No in-window consumer data was found. XLY was +0.62% against the world.",
+   "falsifier": "Weak December confidence on 22 Dec or weak November new-home sales, confirmed by two sources, would support -1.",
+   "fact_ids": [
+    "F10",
+    "F11",
+    "F13",
+    "F27",
+    "F28",
+    "F29",
+    "F30"
+   ],
+   "n_sources": 0
+  },
+  {
+   "group": "us_small_mid_value",
+   "score": 0,
+   "confidence": "low",
+   "rationale": "Null check: no in-window news was found for IJR or the Russell 2000. Weak housing (F11) is background before the window. IJR lagged the world by 0.61% (z -0.39), which is not unexplained.",
+   "falsifier": "A material rate move or Fed communication on 21 Dec, or weak holiday-week domestic data confirmed by T1 and T2 sources.",
+   "fact_ids": [
+    "F11"
+   ],
+   "n_sources": 0
+  }
+ ],
+ "severities": [
+  {
+   "target": "US large banks (G-SIBs and Category II-IV)",
+   "severity": 0,
+   "issue": "The final Basel III and G-SIB rules of 10 Dec 2026 modestly lower requirements, effective 1 Jan 2028. Information only.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "date": "2026-12-10"
+  },
+  {
+   "target": "Large banks subject to the 2027 stress test",
+   "severity": 1,
+   "issue": "Watch: 2027 scenarios are not yet published, and a PPNR model change is proposed.",
+   "url": "https://www.federalreserve.gov/supervisionreg/dfa-stress-tests-2027.htm",
+   "date": "2026-12-11"
+  },
+  {
+   "target": "industrials_defense_infra (US defence primes)",
+   "severity": 1,
+   "issue": "The House failed to pass the FY27 NDAA (H.R. 11244) on 16 Dec 2026, and no enactment has been seen in the window. Defence funding continues under the CR to 19 Mar 2027. Watch.",
+   "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6797",
+   "date": "2026-12-16"
+  },
+  {
+   "target": "consumer / homebuilders",
+   "severity": 1,
+   "issue": "Nov 2026 permits -15.8% y/y and starts -7.1% m/m. Watch housing-linked discretionary and small caps.",
+   "url": "https://www.census.gov/construction/nrc/pdf/newresconst.pdf",
+   "date": "2026-12-17"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F01",
+   "claim": "Copper rose toward $5.42/lb on 2026-12-21 on a weaker US dollar and supply disruptions. Rising Chinese inventories and weak downstream demand could cap gains.",
+   "date": "2026-12-21",
+   "source": "Trading Economics (copper)",
+   "url": "https://tradingeconomics.com/commodity/copper",
+   "quote": "a weaker US dollar and mounting supply disruptions boosted market sentiment",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "F02",
+   "claim": "Copper fell to a one-year low of $5.25/lb on 2026-12-15 after a hawkish Fed strengthened the dollar.",
+   "date": "2026-12-15",
+   "source": "Trading Economics (copper)",
+   "url": "https://tradingeconomics.com/commodity/copper",
+   "quote": "The move strengthened the dollar, making copper costlier for foreign buyers.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F03",
+   "claim": "Iron ore was at 89.51 USD/T on 2026-12-18, about 16% lower y/y. It hit its lowest since Nov 2022 on 2026-12-11.",
+   "date": "2026-12-18",
+   "source": "Trading Economics (iron ore)",
+   "url": "https://tradingeconomics.com/commodity/iron-ore",
+   "quote": "Iron Ore fell to 89.51 USD/T on December 18, 2026, down 0.12% from the previous day.",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F04",
+   "claim": "Copper rebounded on 2026-12-17. Fog delayed imports into China and pushed premiums on imported cargoes up.",
+   "date": "2026-12-17",
+   "source": "Trading Economics (copper)",
+   "url": "https://tradingeconomics.com/commodity/copper",
+   "quote": "heavy fog delayed imports, tightening near-term supplies",
+   "tier": "T3",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F05",
+   "claim": "On 10 Dec 2026 the Fed, FDIC and OCC finalized the capital framework rules (final Basel III), and the Fed finalized a G-SIB surcharge rule.",
+   "date": "2026-12-10",
+   "source": "Federal Reserve Board press release",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "quote": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F06",
+   "claim": "The agencies expect the final rules to lower capital requirements modestly for large banks.",
+   "date": "2026-12-10",
+   "source": "Federal Reserve Board press release",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "quote": "capital requirements will modestly decrease for large banks",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": true
+  },
+  {
+   "id": "F07",
+   "claim": "The FDIC press-release list shows the joint final capital rule on 10 Dec and no capital-rule release dated 18-21 Dec.",
+   "date": "2026-12-10",
+   "source": "FDIC press releases",
+   "url": "https://www.fdic.gov/news/press-releases",
+   "quote": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F08",
+   "claim": "The Fed's 2027 stress-test page lists a proposed PPNR (noninterest income) model change and no 2027 scenarios yet. It was last updated 11 Dec.",
+   "date": "2026-12-11",
+   "source": "Federal Reserve Board DFAST 2027 page",
+   "url": "https://www.federalreserve.gov/supervisionreg/dfa-stress-tests-2027.htm",
+   "quote": "2027 Pre-provision Net Revenue (Noninterest Income) Model Proposal",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F09",
+   "claim": "The Fed's 2026 press list (updated 17 Dec) shows a 17 Dec threshold-indexing proposal and no capital, G-SIB or stress-test release after 10 Dec.",
+   "date": "2026-12-17",
+   "source": "Federal Reserve Board 2026 press releases",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+   "quote": "bcreg20261217a",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F10",
+   "claim": "US housing starts fell 7.1% m/m in Nov 2026 to a 1.191m SAAR.",
+   "date": "2026-12-17",
+   "source": "US Census Bureau / HUD",
+   "url": "https://www.census.gov/construction/nrc/pdf/newresconst.pdf",
+   "quote": "Privately-owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000. This is 7.1 percent (±12.6 percent)* below the revised October estimate of 1,282,000",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F11",
+   "claim": "Building permits fell 8.2% m/m in Nov 2026 and are 15.8% lower y/y.",
+   "date": "2026-12-17",
+   "source": "US Census Bureau / HUD",
+   "url": "https://www.census.gov/construction/nrc/pdf/newresconst.pdf",
+   "quote": "This is 8.2 percent below the revised October rate of 1,297,000 and is 15.8 percent below the November 2025 rate of 1,414,000.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F12",
+   "claim": "On 8 Dec 2026 the SASC leaders released the negotiated FY2027 NDAA text.",
+   "date": "2026-12-08",
+   "source": "Senate Armed Services Committee",
+   "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text",
+   "quote": "released text of the negotiated language for the National Defense Authorization Act for Fiscal Year 2027",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F13",
+   "claim": "The next New Residential Construction release is on 20 Jan 2027, so no starts release falls inside the window.",
+   "date": "2026-12-17",
+   "source": "US Census Bureau",
+   "url": "https://www.census.gov/construction/nrc/pdf/newresconst.pdf",
+   "quote": "Next Release: January 20, 2027",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F14",
+   "claim": "China's industrial value added rose 4.6% y/y in Nov 2026.",
+   "date": "2026-12-16",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+   "quote": "the total value added of industrial enterprises above the designated size increased by 4.6% year on year in real terms",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F15",
+   "claim": "China's Nov 2026 output of steel, non-ferrous metals and cement fell y/y (non-ferrous -2.9%, cement -11.9%, crude steel -2.9%).",
+   "date": "2026-12-16",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+   "quote": "that of ten kinds of non-ferrous metals was 6.81 million tons, down by 2.9% year on year",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F16",
+   "claim": "China's real estate development investment fell 22.1% y/y in Jan-Nov 2026.",
+   "date": "2026-12-16",
+   "source": "National Bureau of Statistics of China",
+   "url": "http://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html",
+   "quote": "the investment in real estate development was 6,076.1 billion yuan, a year-on-year decrease of 22.1%",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F17",
+   "claim": "This duplicates F06: the final capital rules imply a modest decrease in requirements for large banks.",
+   "date": "2026-12-10",
+   "source": "Federal Reserve Board press release",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "quote": "the agencies anticipate that capital requirements will modestly decrease for large banks",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F18",
+   "claim": "The final capital rules take effect on 1 Jan 2028, so any relief phases in beyond the 1-3 month horizon.",
+   "date": "2026-12-10",
+   "source": "Federal Reserve Board press release",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "quote": "The rules will take effect on January 1, 2028",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": true
+  },
+  {
+   "id": "F19",
+   "claim": "The Fed's December list shows no capital release after 10 Dec. The only later item is the 17 Dec threshold-indexing proposal.",
+   "date": "2026-12-17",
+   "source": "Federal Reserve Board 2026 press releases",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+   "quote": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F20",
+   "claim": "On 16 Dec 2026 the House failed to pass H.R. 11244, the compromise FY27 NDAA. HASC Chairman Rogers hopes to find a path to enactment.",
+   "date": "2026-12-16",
+   "source": "House Armed Services Committee",
+   "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6797",
+   "quote": "I am incredibly disappointed in our failure to do so tonight.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": true
+  },
+  {
+   "id": "F21",
+   "claim": "The FY27 NDAA text was presented as delivering on the $1.15tn discretionary budget request.",
+   "date": "2026-12-08",
+   "source": "House Armed Services Committee",
+   "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792",
+   "quote": "The FY27 NDAA is historic legislation that delivers on President Trump's historic $1.15 trillion discretionary budget request",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F22",
+   "claim": "The SASC press list shows the 8 Dec NDAA text release.",
+   "date": "2026-12-08",
+   "source": "Senate Armed Services Committee",
+   "url": "https://www.armed-services.senate.gov/press-releases",
+   "quote": "Senate Armed Services Committee Releases NDAA Text",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F23",
+   "claim": "A clean CR funds FY2027 operations, defence included, through 19 Mar 2027.",
+   "date": "2026-12-08",
+   "source": "House Appropriations Committee",
+   "url": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+   "quote": "A clean, straightforward continuing resolution extends funding through March 19 2027, averting a year-end shutdown and keeping federal services running.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F24",
+   "claim": "The House passed the CR 344-74 on 9 Dec 2026, and a Senate passage statement followed on 11 Dec.",
+   "date": "2026-12-09",
+   "source": "House Appropriations Committee",
+   "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
+   "quote": "House Passes Bill to Keep Government Open, Enact MilCon-VA and Leg Branch Appropriations",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F25",
+   "claim": "The White House year-end round-up of 20 Dec 2026 does not mention the NDAA or defence funding. White House releases from 16-20 Dec show no NDAA signing.",
+   "date": "2026-12-20",
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+   "quote": "funded the border wall, enacted the largest mandatory spending cuts in reconciliation history",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": true,
+   "verified": true
+  },
+  {
+   "id": "F26",
+   "claim": "The latest SAFE item on the EU Commission page is a 12 Aug 2026 disbursement, with no December update.",
+   "date": "2026-08-12",
+   "source": "European Commission DG DEFIS",
+   "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/safe-security-action-europe_en",
+   "quote": "Estonia receives first €351.6 million payment under SAFE defence instrument",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F27",
+   "claim": "NAR existing-home sales fell 6.2% m/m in Nov 2026 to 3.49m, down 14.7% y/y.",
+   "date": "2026-12-09",
+   "source": "National Association of Realtors",
+   "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
+   "quote": "Existing-home sales decreased by 6.2% in November 2026.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F28",
+   "claim": "The NAR median existing-home price fell 0.1% to $409,400.",
+   "date": "2026-12-09",
+   "source": "National Association of Realtors",
+   "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
+   "quote": "the median sales price fell 0.1% to $409,400.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F29",
+   "claim": "Conference Board consumer confidence was 103.3 in November. The December release is on 22 Dec, after the window.",
+   "date": "2026-11-24",
+   "source": "The Conference Board",
+   "url": "https://www.conference-board.org/topics/consumer-confidence",
+   "quote": "The next release is Tuesday, December 22nd at 10 AM ET.",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  },
+  {
+   "id": "F30",
+   "claim": "Census new home sales for Oct 2026 were 701k SAAR, +14.2% m/m. November data were not yet posted.",
+   "date": "2026-11-25",
+   "source": "US Census Bureau",
+   "url": "https://www.census.gov/construction/nrs/current/index.html",
+   "quote": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+   "tier": "T1",
+   "kind": "fact",
+   "in_window": false,
+   "verified": "not_checked"
+  }
+ ],
+ "open_threads": [
+  "Materials: in-window T2 confirmation of the China and dollar driver behind the XLB -3.26% move; guidance or M&A at FCX, NEM, LIN, DOW, NUE",
+  "Financials: year-end bank buybacks and dividends; timing of the 2027 stress scenarios; OCC releases (404)",
+  "Industrials: path to NDAA enactment after the failed 16 Dec House vote; European defence budgets",
+  "Consumer and small caps: 21 Dec market wrap; Conference Board December confidence (22 Dec); November new-home sales",
+  "Process: web-search budget was exhausted; round 3 needs T2 (Reuters, Bloomberg) access"
+ ],
+ "verifier_changes": [
+  "Spot-checked 4 URLs (no +/-2 scores or severity 2+ were present): Fed bcreg20261210a (10 Dec; both quotes confirmed), HASC DocumentID=6797 (16 Dec; quote confirmed, NDAA H.R. 11244 failed), White House 20 Dec round-up (in window; quote confirmed; no NDAA or defence mention), Trading Economics copper (21 Dec commentary; quote confirmed).",
+  "No +/-2 scores to test. All five groups stay at 0.",
+  "financials: confidence cut from medium to low (cap because the pillar is unsaturated, and there are no in-window dated sources).",
+  "industrials_defense_infra: rationale now reflects the failed House NDAA vote on 16 Dec (F20) and the CR through 19 Mar 2027. The lead result omitted these. Score stays 0 because the vote predates the window and the NDAA is not an appropriation.",
+  "Added severity 1 (watch) for the failed NDAA vote. The old severity-0 NDAA text item is superseded.",
+  "Renumbered duplicate fact IDs from 7 explorers to F01-F30. F17 duplicates F06.",
+  "n_sources recounted as in-window valid sources only. Every group has fewer than 2, so all stay at 0 with low confidence."
+ ]
+}

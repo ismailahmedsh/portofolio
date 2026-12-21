@@ -1,0 +1,34 @@
+# Week pack NWS03: US equities and earnings (week 2026-W51b)
+
+## Scope (pillars v3)
+Explorer rounds on the US earnings season (beat rate, guidance and estimate revisions), margins, buybacks, breadth, small and mid caps, value against growth, and US regulation affecting profits. Trade and fiscal policy belongs to NWS17. Scores us_large_broad (the S&P 500 group), us_small_mid_value, us_factor_dividend and consumer from -2 to +2 against the world. It also scores the S&P 500 options-income group against its underlying. Each earnings fact must cite the company release, an SEC 10-Q or 8-K, or a tier-2 report of it.
+
+Sources: Web search. Primary sources: SEC EDGAR filings and company releases, S&P DJI. Tier 2: Reuters, Bloomberg, WSJ.
+
+## Fund groups you score (-2..+2 for the next 1-3 months; NWS: against the world; premium-income groups: against their underlying)
+us_large_broad, us_small_mid_value, us_factor_dividend, global_equity
+
+Owner mix: world 70% (VWRA.L), S&P 500 20%, Nasdaq-100 10%. Owner-mix groups: global_equity (world), us_large_broad (S&P 500), tech_ai_semis and us_large_broad (Nasdaq-100). Crypto excluded by the owner.
+
+## Group moves against the world (proxy ETF; z on 52-week volatility; |z| > 2 = unexplained, seed a topic)
+| group | proxy | 1w vs world % | z | 4w vs world % | z | unexplained |
+|---|---|---|---|---|---|---|
+| us_large_broad | SPY | 2.01 | 3.52 | 1.43 | 1.25 | YES |
+| us_small_mid_value | IJR | -0.61 | -0.39 | -2.14 | -0.69 |  |
+| us_factor_dividend | SCHD | -0.96 | -0.45 | -2.73 | -0.65 |  |
+| global_equity | VT | 0.0 | 0.0 | 0.0 | 0.0 |  |
+
+## Lines
+Held: NVDA, VWRA.L
+Shortlisted (orders, line-choice winners, owner-confirmed): SPXS.L, VWRA.L, XNAS.L
+Same-index substitutes: world: VWRA.L, FWRA.L, ACWD.L, VT, ACWI; sp500: CSPX.L, VUAA.L, SPXS.L, SPY5.L, HSPD.L, XSPU.L, VOO, IVV, SPYM, SPY; ndx100: CNDX.L, EQQU.L, XNAS.L, QQQM, QQQ
+
+## Macro readings mapped to you
+none mapped
+
+All MAC readings: MAC03 VIX 17.7, VIX/VIX3M 0.87 (off); MAC05 broad dollar 3m +5.9%; AED/USD 3.6728 (peg 3.6725) (ON); MAC06 1-year daily SPY/IEF correlation +0.09 (ON); MAC07 oil 81.0 USD, 3m -15.4% (off); MAC09 world -7.7% from high (-7.7% from 52-week high); below 10-month average; 12-1 return +7.8%; equal-weight vs S&P 500 6m +3.6% (off); MAC10 2 of 9 flags on (policy-uncertainty flag off) (off)
+
+## Last week
+{"group_scores": [{"group": "us_large_broad", "score": 0, "confidence": "low", "rationale": "Q4 S&P 500 EPS revised +1.1% since Sept 30 vs a typical -2.3%; forward P/E 16.9 below 5/10-yr averages (C.F1-C.F3, verified). In-window T1 AI earnings from Micron, Broadcom and Oracle (C.F7, C.F9, C.F10). Offsets: hawkish Fed and 85% January hike odds (D.F2, D.F7), 10-yr near 5% (A.F7), fading revisions, CY27 growth 9.5% ex NVDA/MU (C.F4), NVDA legal overhang confirmed in T1 filings (B.F7, B.F8), KRE bear market (A.F12). [Synthesis W51: score 1 -> 0; see verifier_changes.]", "falsifier": "Back to 0 if LSEG or next FactSet shows Q4/CY27 revisions turning negative vs Sept 30; a T2-reported DOJ/SEC/BIS enforcement step or material export-fine accrual at NVIDIA; 10-yr above 5.25% with a third 2027 hike priced.", "fact_ids": ["C.F1", "C.F2", "C.F3", "C.F4", "C.F7", "C.F9", "C.F10", "D.F2", "D.F7", "A.F7", "A.F12", "B.F4", "B.F7", "B.F8", "B.F12"], "n_sources": 7}, {"group": "us_small_mid_value", "score": -1, "confidence": "low", "rationale": "Fed hiked 25bp to 4.00-4.25% (D.F1, verified) and the median dot implies about two more 2027 hikes (D.F2, D.F5, D.F6); 85% January hike odds (D.F7). Chair Warsh confirmed wider low-rated spreads and tighter credit for the least-capitalized firms (D.F3, D.F4); NFIB at a two-year low (D.F8). Verifier lowered confidence from medium to low: round-2 FRED data show HY OAS back to 3.71 and CCC OAS 13.54 below its late-November peak (R2D.F2, R2D.F3), and IWM held up better than SPY over the past month (R2D.F5). No measured small-cap EPS revisions or flows.", "falsifier": "Back to 0 or higher if January pricing fades or the Fed signals a pause; HY OAS tightens toward 3%; S&P 600 / Russell 2000 forward EPS revisions turn up; sustained IWM/IJR inflows with equal-weight beating cap-weight.", "fact_ids": ["D.F1", "D.F2", "D.F3", "D.F4", "D.F5", "D.F6", "D.F7", "D.F8", "R2D.F2", "R2D.F3", "R2D.F5"], "n_sources": 4}, {"group": "us_factor_dividend", "score": 0, "confidence": "low", "rationale": "No SCHD top-holding dividend cut or raise in the window (E.F4, E.F5, E.F6); ConocoPhillips' raise predates the oil fall (E.F1) and its next decision is Feb 4 (E.F5). No Nov/Dec S&P DJI dividend note found (R2E.F4). Two-source bar for a nonzero score not met.", "falsifier": "-1 if an S&P DJI note shows rising net dividend decreases, or Chevron/ConocoPhillips cut capex, buybacks or the ordinary dividend (T2-reported). +1 on T2-reported, flow-backed value rotation with above-trend raises.", "fact_ids": ["E.F1", "E.F2", "E.F3", "E.F4", "E.F5", "E.F6", "R2E.F4"], "n_sources": 3}, {"group": "global_equity", "score": 0, "confidence": "low", "rationale": "Yardstick, neutral by construction. The week's VT lag vs SPY came from the late-week US tech squeeze after ex-US closes (A.F1, A.F4); ex-US still leads YTD (A.F10). Round-2 T3 data: S&P 500 +2.9% on the week vs STOXX 600 flat to -1.1%, Nikkei +5.1% in yen offset by a weak yen, DXY +0.8% (R2A.F1-R2A.F5). Verifier capped confidence at low (pillar unsaturated).", "falsifier": "-1 if MSCI ex-US or EM show a large local-currency weekly fall, a sharp DXY spike reveals USD-translation losses, or T2-confirmed NVIDIA enforcement de-rates the global AI complex.", "fact_ids": ["A.F1", "A.F4", "A.F10", "A.F13", "B.F1", "B.F4", "R2A.F1", "R2A.F2", "R2A.F3", "R2A.F4"], "n_sources": 3}], "open_threads": ["LSEG I/B/E/S Q4/CY27 revisions as a cross-check on FactSet (gate for us_large_broad +1)", "T2 (Reuters/Bloomberg) confirmation of NVDA 10-Q and any DOJ/SEC/BIS enforcement or Taiwan export fine; DOJ release for the reported Dec 8 Megaspeed-linked indictments (R2B.F9, T3 only)", "PwC auditor status and FY27 10-K ICFR opinion (~March 2027)", "S&P 600 / Russell 2000 EPS revisions, IWM/IJR flows, RSP vs SPY (us_small_mid_value -1)", "S&P DJI Nov/Q4 dividend note; Chevron capex and dividend; US E&P payout cuts; value vs growth flows", "MSCI ex-US / EM weekly performance in USD to explain the SPY z 2.62 move (only T3 index data so far; STOXX 600 weekly figure conflicting)", "KRE regional-bank credit or deposit spill-over", "Nasdaq-100 reconstitution effective Dec 21; ANT weight; Jan 5 ANT lockup tranche", "Engine MAC03 VIX 17.8 stale vs Cboe in-window closes 20.38-26.23; engine should re-pull", "Premium-income distributions (JEPI, XYLD, SPYI, JEPQ, QYLD) need a second source (information only)", "NVDA direct holding counts toward the US$60k US estate-tax cap; no change this round"]}
+
+## Activity index A = 3 (explorer floor = 1 + A = 4, cap 6 per round)
