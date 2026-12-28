@@ -1,0 +1,91 @@
+{
+  "pillar_id": "EVT09",
+  "week": "2026-W52",
+  "summary": "Deposit-week calendar is clean for the 4-7 Jan VWRA.L order: LSE normal sessions, UAE closed only 1 Jan, MAC03 off (VIX/VIX3M 0.79). The only severity 3 is the T1 Federal Register Entity List rule on Megaspeed (not held). NVDA, ECMA, AED crediting, LSE holiday sessions and the rate path are watch items at severity 1. All group scores are 0, confidence low because the pillar is unsaturated.",
+  "events": [
+    {
+      "target": "Megaspeed group (not held; NVDA governance)",
+      "severity": 3,
+      "issue": "Megaspeed group (Pt Megaspeed International Indonesia, Megaspeed International Sdn Bhd): Entity List with a licence requirement for all EAR items and a presumption of denial (FR 2026-26009, effective 18 Dec, published 22 Dec). The verifier confirmed the T1 quote verbatim on govinfo: 'These entities are added with a license requirement for all items subject to the EAR and licenses will be reviewed under a presumption of denial.' Not a held line; relevant to NVDA governance only.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "NVDA (held line): Watch item. A Megaspeed affiliate is listed and Singapore AGC action is pending. EDGAR shows no 8-K or DOJ/SEC action against NVIDIA from 17 to 25 Dec (verifier-checked).",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "US-China chip export regime (Export Controls Modernization Act): Passed 331-0; Trump says he will sign it. The truce extension excludes export controls. Held at 1: no T1 enactment text yet.",
+      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "world",
+      "severity": 1,
+      "issue": "IBKR AED deposit route (UK-held AED account): Crediting time not verifiable at T1 (IBKR pages return 403). UK holidays on 28 Dec and 1 Jan and the UAE holiday on 1 Jan cut processing days; Emirates NBD guide is up to 4 working days. Send the wire by 30 Dec.",
+      "url": "https://www.emiratesnbd.com/ar/help-and-support/receiving-a-transfer-or-payment",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 1,
+      "issue": "LSE (venue for VWRA.L, SPXS.L, XNAS.L): Half days on 24 and 31 Dec (close from 12:30); closed 25 Dec, 28 Dec and 1 Jan (verifier-confirmed). No confirmed outage. 4-7 Jan are normal sessions.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "sp500",
+      "severity": 1,
+      "issue": "US policy-rate path (all US equity lines): Core PCE 3.4% y/y (BEA T1, verifier-confirmed). Markets price an 85% chance of a 25bp hike on 26-27 Jan (Reuters T2).",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "IBKR (broker): Third-party tracker logged a 20-minute minor incident on 24 Dec; official status page not verified (403).",
+      "url": "https://statusgator.com/services/interactive-brokers",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "XNAS.L / CNDX.L: Routine Nasdaq-100 reconstitution effective 21 Dec. The 1 Dec Xtrackers notices cover other funds; the 11 Dec investment-manager change is organisational only.",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "SPXS.L / CSPX.L: No swap-counterparty or shareholder notice found; Notice 2026-61 extends the 871(m) relief through 2029.",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-61.pdf",
+      "date": "2026-09-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "S&P 500 trackers: Routine quarterly rebalance effective 21 Dec: +LNG, +ROIV, -ARE, -MOS.",
+      "url": "https://press.spglobal.com/2026-12-04-cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-join-s-p-midcap-400-and-s-p-smallcap-600",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "VWRA.L (Irish UCITS): Irish exit-tax and ETF self-assessment changes apply to Irish residents only; non-resident position unchanged.",
+      "url": "https://kpmg.com/ie/en/insights/tax/finance-bill-2026/investment-funds-life-assurance.html",
+      "date": "2026-10-20"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Owner US-situs estate exposure: Non-resident estate exemption still US$60k; Irish UCITS keeps holdings non-US-situs.",
+      "url": "https://www.taxesforexpats.com/articles/non-us-citizens/nonresident-alien-estate-tax-exemption-us-situs-assets.html",
+      "date": "2026-09-29"
+    }
+  ]
+}

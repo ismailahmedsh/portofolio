@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT05",
+  "week": "2026-W52",
+  "summary": "No issuer, custodian or counterparty event at severity 2 or more. Watch item NVDA at severity 1: S&P downgraded Nvidia from AA to AA- with a negative outlook on 23 Dec, alongside the S. 6088 export-control law and Chinese countermeasure threats. All fund-issuer, depositary, swap-counterparty, broker and tax-venue checks came back null. Pillar unsaturated; tech_ai_semis -1 (low confidence), other groups 0.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Watch item, raised in weight but held at 1. On 23 Dec S&P downgraded Nvidia's issuer rating from AA to AA- with a negative outlook, citing management oversight, control weaknesses and export-control probes (Nikkei/Reuters T2, verified; S&P T1 release not fetched). S. 6088 passed Congress unanimously and Trump said on 24 Dec he would sign it; MOFCOM (T1) pledged countermeasures. Megaspeed faces Singapore charges and Senate Banking requested testimony. No 8-K in the window. Severity 2 is not supported: there is no confirmed T1 quote of the rating action, and the pillar cap applies.",
+      "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Vanguard Funds plc: only NAV RNS in the window; no depositary or administrator change; AGM result text still unread.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "No FCA, CBI or JFSC sanction in the window on Vanguard, Invesco, SSGA, BlackRock or BBH.",
+      "url": "https://www.fca.org.uk/publication/final-notices/c-c-sport-classics-cars-ltd-2026.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Six-bank swap panel unchanged; net mark -0.05% NAV; no in-window counterparty rating action (SocGen S&P A/A-1 stable).",
+      "url": "https://investors.societegenerale.com/en/financial-non-financial-information/ratings/credit-ratings",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Bodies of the 1 Dec Xtrackers (IE) plc shareholder-notice RNS items are still unread (gated). Open thread, no adverse finding.",
+      "url": "https://www.londonstockexchange.com/en/news/article/XNNV/important-notice-to-shareholders-of-xtrackers-ie-plc/a6a6-52-53-af-56-4c338b",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Nasdaq-100 reconstitution on 21 Dec was routine; no notice to shareholders on CNDX.L or EQQU.L found.",
+      "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "IBKR (broker/custodian)",
+      "severity": 0,
+      "issue": "No 8-K, FINRA or CBI action, and no client-asset incident, in the window. Firm-filtered register searches not run.",
+      "url": "https://www.finra.org/rules-guidance/oversight-enforcement/finra-disciplinary-actions",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "Irish-domiciled lines (tax venue)",
+      "severity": 0,
+      "issue": "Finance (No. 2) Act 2026 reported signed 22 Dec (unconfirmed, HTTP 403). It changes taxation for Irish residents only; no Revenue eBrief on non-resident declarations in the window.",
+      "url": "https://www.revenue.ie/en/tax-professionals/ebrief/index.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "US NRA estate exemption and dividend withholding unchanged in the window.",
+      "url": "https://taxnews.ey.com/news/2026-2752-report-on-recent-us-international-tax-developments-23-december-2026",
+      "date": "2026-12-23"
+    }
+  ]
+}

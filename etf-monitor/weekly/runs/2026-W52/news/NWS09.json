@@ -1,0 +1,570 @@
+{
+  "pillar_id": "NWS09",
+  "week": "2026-W52",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "china",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Two-sided week. Negative: S. 6088 passed both chambers (House 331-0, verified) and MOFCOM vowed countermeasures on 22 and 25 Dec without naming tools (25 Dec verified). Positive: MOFCOM confirmed the Kuala Lumpur arrangement extended from 10 Jan to 10 Jul 2027 (verified), removing the January cliff. Domestic policy is continuity: LPR held 3.0%/3.5% and the MPC kept 'moderately loose' with no RRR or rate cut (both verified); MOF promised a 'more proactive' 2027 fiscal stance with no numbers. No confirmed property or platform-regulation event in window. Confidence capped at low because the pillar stopped unsaturated.",
+      "falsifier": "-1 if the bill is signed and China announces concrete retaliation (rare-earth ban, published trade-barrier findings with tariffs, unreliable-entity additions) or Vanke fails an extension. +1 if sized Central Huijin buying plus an early RRR/LPR cut, or a US source confirms broad tariff and rare-earth relief under the extension.",
+      "fact_ids": [
+        "F01",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F14",
+        "F17",
+        "F18",
+        "F19",
+        "F23"
+      ],
+      "n_sources": 7
+    },
+    {
+      "group": "em_broad",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "China, the largest EM weight, nets to neutral: truce extension versus chip-bill escalation. No PBoC surprise easing; RMB-stability wording removes a tail risk only. Korea/Taiwan friction is limited, and the enrolled text appears to exclude existing foreign-owned China fabs from 'covered facility'. Confidence capped at low (unsaturated).",
+      "falsifier": "Negative if Chinese retaliation becomes broad rare-earth or gallium supply cuts or US tariffs snap back; positive on a sized China stimulus or surprise PBoC cut in early January.",
+      "fact_ids": [
+        "F01",
+        "F10",
+        "F17",
+        "F18",
+        "F20",
+        "F06"
+      ],
+      "n_sources": 4
+    },
+    {
+      "group": "em_asia_other",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Ally-harmonization clauses survived, adding friction for allied toolmakers. But the verifier confirmed in the enrolled text (govinfo) that the covered-facility definition excludes fabs existing at enactment that remain owned by companies headquartered outside any country of concern, which weakens the -1 case for Samsung Xi'an and SK Hynix Wuxi. No White House signing listed through 25 Dec; signature intent is reported only via MOFCOM. Truce extension lowers regional tariff risk.",
+      "falsifier": "-1 if the bill is signed and the chokepoint list or implementing rules capture servicing of Korean/Taiwanese China fabs, or China's retaliation targets allied chip supply chains (gallium/rare-earth cuts to Korea or Taiwan).",
+      "fact_ids": [
+        "F03",
+        "F06",
+        "F07",
+        "F09",
+        "F10",
+        "F14"
+      ],
+      "n_sources": 4
+    }
+  ],
+  "severities": [
+    {
+      "target": "US semiconductor equipment makers (AMAT, LRCX, KLAC): China covered-facility sales and servicing",
+      "severity": 1,
+      "issue": "S. 6088 passed both chambers (House 331-0 on 21 Dec, verified) and was enrolled 22 Dec. Countrywide controls on chokepoint tools incl. DUV immersion; chokepoint list due 90 days after enactment. Not signed in window. Raise to 2 on confirmed signature.",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Allied toolmakers (ASML, Tokyo Electron) and Korea/Taiwan fabs with China sites",
+      "severity": 1,
+      "issue": "Ally-harmonization and US-jurisdiction clauses survived; waiver delays 90 days only. Enrolled text excludes pre-existing foreign-owned fabs from 'covered facility', limiting direct fab impact.",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "NVDA (held): China data-centre GPU sales, H200 licence",
+      "severity": 1,
+      "issue": "Bill bars general licences, adds 15-day notice, 50% China shipment cap, presumption of denial for China-HQ buyers, chip security mechanism. No in-window BIS/Nvidia statement on H200 licences.",
+      "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088es.htm",
+      "date": "2026-12-20"
+    },
+    {
+      "target": "US firms exposed to China retaliation (trade-barrier findings, unreliable entity list, rare earths)",
+      "severity": 1,
+      "issue": "MOFCOM vowed resolute countermeasures on 22 and 25 Dec without naming tools (25 Dec verified). On 27 Dec (after window) it said trade-barrier probe conclusions are reached, to be published later.",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "date": "2026-12-25"
+    },
+    {
+      "target": "Shin-Etsu Chemical (China subsidiary Shin-Etsu (Changting))",
+      "severity": 2,
+      "issue": "MOFCOM fined the subsidiary ~RMB 445m (and Ganzhou Sande ~RMB 73.55m) plus confiscation for unlicensed gallium exports. Verifier confirmed the T1 page dated 23 Dec 2026 and the quote.",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "China policy rates and PBoC stance",
+      "severity": 0,
+      "issue": "LPR held 3.0%/3.5% on 21 Dec; MPC kept 'moderately loose' with no RRR or rate cut (both verified).",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "date": "2026-12-25"
+    },
+    {
+      "target": "China property sector / Vanke",
+      "severity": 1,
+      "issue": "Watch. Pre-window Nov data show broad contraction (investment -22.1% Jan-Nov). Vanke December extension votes unverified.",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html",
+      "date": "2026-12-16"
+    },
+    {
+      "target": "Chinese ADRs (BABA, PDD, BIDU): HFCAA/PCAOB delisting risk",
+      "severity": 0,
+      "issue": "No PCAOB determinations in effect for mainland China/HK; no change in window.",
+      "url": "https://pcaobus.org/oversight/international/board-determinations-holding-foreign-companies-accountable-act-hfcaa",
+      "date": "2022-12-15"
+    },
+    {
+      "target": "US outbound investment (COINS Act) for China AI and semis",
+      "severity": 1,
+      "issue": "NPRM of 22 Oct pending, comments closed 7 Dec; no final rule in window. EVT07 watch.",
+      "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+      "date": "2026-10-22"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "House passed S. 6088 (Export Controls Modernization Act) 331-0, 101 not voting, roll call 382, on 21 Dec 2026; bill goes to the President",
+      "date": "2026-12-21",
+      "source": "Clerk of the US House",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "quote": "On Motion to Suspend the Rules and Pass ... Passed ... Yeas: 331 Nays: 0",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F02",
+      "claim": "Senate passed S. 6088 on 20 Dec 2026",
+      "date": "2026-12-20",
+      "source": "Congress.gov engrossed text",
+      "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088es.htm",
+      "quote": "Passed the Senate December 20 (legislative day, December 19), 2026.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F03",
+      "claim": "Ally-harmonization clauses survived: US must seek matching countrywide chokepoint-tool controls from allies; if not harmonized, US asserts jurisdiction over that ally's key equipment; waiver delays 90 days only",
+      "date": "2026-12-20",
+      "source": "Congress.gov engrossed text, Sec. 3",
+      "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088es.htm",
+      "quote": "shall jointly seek to secure agreements with the governments of allied supplier countries to adopt",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F04",
+      "claim": "AI-chip provisions: licence required, no general licences, 15-day congressional notice, China/Macau shipments capped at 50% of US-customer shipments, presumption of denial for China-HQ entities, chip security mechanism",
+      "date": "2026-12-20",
+      "source": "Congress.gov engrossed text, Sec. 2/4",
+      "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088es.htm",
+      "quote": "will be not more than 50 percent of the total covered integrated circuits shipped to customers",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F05",
+      "claim": "S. 6088 enrolled 22 Dec 2026; govinfo shows no presentment or public-law number",
+      "date": "2026-12-22",
+      "source": "GovInfo",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr/related",
+      "quote": "12/22/2026: Enrolled Bill (enr)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F06",
+      "claim": "Enrolled text Sec. 3(k)(8)(B) excludes fabs that existed at enactment and remain owned/operated by companies headquartered outside any country of concern; Korean-owned China fabs (Samsung Xi'an, SK Hynix Wuxi) appear outside the 'covered facility' definition. Verifier note: the exclusion sits in part (B) only; part (A) targets fabs owned by China-HQ entities, so Korean-owned fabs are not captured by (A) either",
+      "date": "2026-12-22",
+      "source": "GovInfo enrolled text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "quote": "and is not a manufacturing facility that existed as of the date of the enactment of this Act",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F07",
+      "claim": "No S. 6088 signing listed on White House Briefings & Statements through 25 Dec; only H.R. 11270 (farm bill) signed 23 Dec",
+      "date": "2026-12-23",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+      "quote": "Farm, Food, and National Security Act of 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F08",
+      "claim": "MOFCOM 22 Dec condemned congressional passage; vows countermeasures if US persists, no tool named",
+      "date": "2026-12-22",
+      "source": "MOFCOM spokesperson",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+      "quote": "必将坚决采取措施予以反制",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F09",
+      "claim": "MOFCOM 25 Dec: reports Trump said 24 Dec (ET) he will sign the Act; China will resolutely counter; no specific measure named. Trump quote is secondhand",
+      "date": "2026-12-25",
+      "source": "MOFCOM spokesperson",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "quote": "中方必将坚决反制",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F10",
+      "claim": "China and US extend Kuala Lumpur joint arrangement from 10 Jan 2027 to 10 Jul 2027; scope of covered measures not listed",
+      "date": "2026-12-24",
+      "source": "MOFCOM spokesperson statement",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html",
+      "quote": "由2027年1月10日延长至2027年7月10日",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F11",
+      "claim": "MOFCOM fined Shin-Etsu (Changting) Technology ~RMB 445m and Ganzhou Sande Rare Earth ~RMB 73.55m for unlicensed gallium exports, with confiscation of illegal gains",
+      "date": "2026-12-23",
+      "source": "MOFCOM spokesperson",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html",
+      "quote": "规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F12",
+      "claim": "MOFCOM WTO department 2026 US compliance report criticises US unilateral tariffs incl. Section 301; no retaliation announced",
+      "date": "2026-12-24",
+      "source": "MOFCOM WTO Department",
+      "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_ad5c70b2ffa84e3a828c453895e1ddfb.html",
+      "quote": "严重破坏了正常的国际贸易秩序",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F13",
+      "claim": "After window: MOFCOM says two trade-barrier probes into US concluded on 27 Dec; findings to be published 'at an appropriate time'",
+      "date": "2026-12-27",
+      "source": "MOFCOM spokesperson",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+      "quote": "商务部已依法得出最终调查结论，将适时公布",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F14",
+      "claim": "CNBC: House passed chip bill 331-0; Reuters-reported China weighing broader rare-earth curbs up to a ban; Trump warned of 'large-scale trade war'",
+      "date": "2026-12-23",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "quote": "If the US persists in its unilateral actions, China will resolutely take countermeasures.",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F15",
+      "claim": "CNBC analysis: Act sets BIS deadlines to May 2027; rare earths and pharma named as possible Chinese levers",
+      "date": "2026-12-22",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "quote": "China has already warned of counter-measures",
+      "tier": "T2",
+      "kind": "opinion",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F16",
+      "claim": "SCMP headline: China's semiconductor industry calls for 'forceful' countermeasures (body blocked)",
+      "date": "2026-12-23",
+      "source": "SCMP (listing page)",
+      "url": "https://www.scmp.com/tech/tech-war",
+      "quote": "China's semiconductor industry calls for 'forceful' countermeasures against US",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F17",
+      "claim": "LPR held: 1-year 3.0%, over-5-year 3.5%",
+      "date": "2026-12-21",
+      "source": "PBoC",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026122108221324472/index.html",
+      "quote": "1年期LPR为3.0%，5年期以上LPR为3.5%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F18",
+      "claim": "PBoC MPC Q4 meeting (19 Dec, published 25 Dec) keeps 'moderately loose' stance; RRR listed only among tools; no cut announced",
+      "date": "2026-12-25",
+      "source": "PBoC MPC",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "quote": "要继续实施适度宽松的货币政策",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F19",
+      "claim": "MPC stresses judging strength, pace and timing of policy (discretionary)",
+      "date": "2026-12-25",
+      "source": "PBoC MPC",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "quote": "把握好政策实施的力度、节奏和时机",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "F20",
+      "claim": "MPC repeats RMB to stay basically stable at a reasonable, balanced level",
+      "date": "2026-12-25",
+      "source": "PBoC MPC",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "quote": "在合理均衡水平上保持基本稳定",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F21",
+      "claim": "PBoC Nov report: government bond net financing CNY 1,297.68bn; 10y CGB 1.58% end-Nov",
+      "date": "2026-12-23",
+      "source": "PBoC",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
+      "quote": "政府债券净融资12976.8亿元",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F22",
+      "claim": "CNBC: China 10y yield at record low ~1.5%",
+      "date": "2026-12-21",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "quote": "The yield on China's benchmark 10-year government bond has fallen to record lows of around 1.5%",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F23",
+      "claim": "National Fiscal Work Conference (24-25 Dec): 2027 fiscal policy 'more proactive and effective'; no deficit or bond quotas given",
+      "date": "2026-12-25",
+      "source": "MOF",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+      "quote": "2027年财政政策更加积极有效",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F24",
+      "claim": "State Council English: China to expand fiscal spending in 2027; no figures",
+      "date": "2026-12-25",
+      "source": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2e18eac6d00ca5f9a0f189.html",
+      "quote": "China will implement a more proactive and effective fiscal policy in 2027 and expand fiscal spending",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F25",
+      "claim": "Trade-in programme to be optimised in 2027; RMB 250bn ULT bond funds used in 2026; no 2027 amount",
+      "date": "2026-12-24",
+      "source": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/news/202612/24/content_WS6b2d2000c6d00ca5f9a0f183.html",
+      "quote": "China has allocated 250 billion yuan in ultra-long special treasury bond funds this year",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F26",
+      "claim": "SCMP headline: China vows all-out support for stocks; no Central Huijin sizes verifiable (403)",
+      "date": "2026-12-21",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
+      "quote": "China vows all-out support for stocks amid calls to refine 'national team' role",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F27",
+      "claim": "SCMP headline: Tencent leads Hong Kong's US$19bn buy-backs in 2026",
+      "date": "2026-12-24",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
+      "quote": "Tencent leads Hong Kong's US$19b buy-backs in 2026 as share prices slump",
+      "tier": "T2",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F28",
+      "claim": "Background: Jan-Nov real estate investment -22.1% y/y; new building sales -14.7%",
+      "date": "2026-12-16",
+      "source": "NBS",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html",
+      "quote": "a year-on-year decrease of 22.1%",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F29",
+      "claim": "Background: Nov 70-city prices; 49/70 cities new-home m/m declines (lead's count)",
+      "date": "2026-12-15",
+      "source": "NBS",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261222_1966135.html",
+      "quote": "Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in November 2026",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F30",
+      "claim": "CAC 'Qinglang' campaign on fake short-video personas; routine content governance, no listed parent named",
+      "date": "2026-12-22",
+      "source": "CAC",
+      "url": "https://www.cac.gov.cn/2026-12/22/c_1799610864709197.htm",
+      "quote": "清朗·整治短视频虚假人设乱象",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F31",
+      "claim": "SAMR typical cases (23 and 25 Dec) penalise merchants only; platforms not penalised; no platform antitrust in window",
+      "date": "2026-12-23",
+      "source": "SAMR",
+      "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_bf7aed8e5ab848ada48ac193cf94df9e.html",
+      "quote": "深化“守护消费”铁拳行动",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "F32",
+      "claim": "Treasury press releases 19-25 Dec contain no outbound-investment or China action; COINS NPRM (22 Oct) pending, comments closed 7 Dec",
+      "date": "2026-12-21",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+      "quote": "On October 22, 2026, the Treasury Department issued a Notice of Proposed Rulemaking (NPRM)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F33",
+      "claim": "Background: PCAOB has no HFCAA determinations in effect for mainland China/HK (vacated 15 Dec 2022)",
+      "date": "2022-12-15",
+      "source": "PCAOB",
+      "url": "https://pcaobus.org/oversight/international/board-determinations-holding-foreign-companies-accountable-act-hfcaa",
+      "quote": "Board Report Vacating Determinations as to Mainland China and Hong Kong",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F34",
+      "claim": "Background: BIS Jan 2026 case-by-case review for H200/MI325X; no newer H200 item",
+      "date": "2026-01-13",
+      "source": "BIS",
+      "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "quote": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "F35",
+      "claim": "Background: Aug 2025 BIS ended VEU status for foreign-owned fabs in China (Samsung, SK Hynix)",
+      "date": "2025-08-29",
+      "source": "BIS",
+      "url": "https://www.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china",
+      "quote": "Department of Commerce Closes Export Controls Loophole for Foreign-Owned Semiconductor Fabs in China",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "Presidential signature of S. 6088 (none listed on whitehouse.gov through 25 Dec) and implementing scope of chokepoint list for allied/Korean fab servicing",
+    "Concrete MOFCOM countermeasures and publication of the trade-barrier findings (concluded 27 Dec, after window); CSIA statement text",
+    "US-side scope of the Kuala Lumpur arrangement extension (tariffs, rare-earth relief, affiliates rule, port fees)",
+    "Central Huijin purchase sizes and cause of the 23 Dec A-share slide",
+    "Vanke December onshore extension votes",
+    "PBoC 2027 work conference and early-2027 RRR/LPR guidance",
+    "Nvidia H200 China licence status (tech_ai_semis, other lead)",
+    "COINS outbound-investment final rule (EVT07)",
+    "Nov 70-city y/y figure (-2.2%, 41st decline) unconfirmed; background only"
+  ],
+  "verifier_changes": [
+    "No +/-2 scores were submitted, so no +/-2 downgrade test applied; counter-fact search not triggered.",
+    "Severity 2 (Shin-Etsu gallium fine) fetched and confirmed: MOFCOM T1 page dated 2026-12-23 contains the quoted text and the RMB ~445m / ~73.55m fines. Severity kept at 2.",
+    "Spot-checked 6 other URLs, all confirmed in window with quotes present: clerk.house.gov roll call 382 (S. 6088, 21 Dec, 331-0); MOFCOM 24 Dec KL extension; MOFCOM 25 Dec countermeasure/Trump-sign Q&A; PBoC LPR 21 Dec; PBoC MPC release 25 Dec; govinfo enrolled S. 6088 covered-facility definition.",
+    "Correction to lead fact: the existing-fab exclusion sits in Sec. 3(k)(8)(B) only; part (A) covers fabs owned by China-HQ entities, so Korean-owned fabs are outside (A) as well. Conclusion that Samsung Xi'an/SK Hynix Wuxi appear not covered stands, and it reinforces em_asia_other = 0.",
+    "Unsaturated cap applied: confidence for china and em_broad lowered from medium to low; em_asia_other already low. All scores already within |1| (all 0).",
+    "Every group retains at least 2 valid dated in-window sources (verified T1), so no zero-out was needed.",
+    "Fact IDs renumbered F01-F35 because the lead's round-prefixed IDs were duplicated and ambiguous; group fact_ids remapped to the new IDs. Duplicate facts (MOFCOM 22/25 Dec, gallium, KL extension appearing in two rounds) merged.",
+    "Severity URL for toolmakers changed to the verified House roll call; MOFCOM retaliation severity re-anchored to the in-window 25 Dec page instead of the post-window 27 Dec page.",
+    "CNBC and SCMP items were not fetched by the verifier and are marked verified=false; they serve only as T2 support, not as score anchors."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pillar_id": "EVT04",
+  "week": "2026-W52",
+  "summary": "Index events were routine: the Nasdaq-100, S&P 500 and FTSE GEIS changes took effect on 21 Dec as pre-announced, with no special rebalance and no S&P fast entry for Anthropic. The adverse item is the chip export-control bill (S. 6088), which passed Congress 20-21 Dec and which Trump pledged to sign, plus a BIS Entity List rule on Megaspeed Indonesia. Both are severity 1 for NVDA. The Xtrackers December notices do not touch XNAS.L. No severity of 2 or more.",
+  "events": [
+    {
+      "target": "NVDA (issuer, held line)",
+      "severity": 1,
+      "issue": "Adverse in-window policy and governance changes. The export-control bill passed Congress (T1 House roll call, confirmed), and Trump pledged on 24 Dec to sign it. It requires licences, with a presumption of denial, for advanced chips to China and mandates tracking. S&P cut Nvidia to AA- with a negative outlook (single T3 source). No DOJ, SEC or Commerce charge was found, and there is no Nvidia EDGAR filing for 19-25 Dec. It stays at 1 because no T1 text names Nvidia or quantifies the impact.",
+      "url": "https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "NVDA / SE Asia compute (BIS Entity List, Megaspeed Indonesia)",
+      "severity": 1,
+      "issue": "T1 Federal Register rule (published 22 Dec, effective 18 Dec, confirmed) lists PT Megaspeed International Indonesia with a presumption of denial and renames the Malaysia entry. Nvidia is not named. Watch item.",
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/22/2026-26009.txt",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Resolved in round 2. The 11 Dec umbrella manager change is organisational, with no change to objective, policy, risk or fees (T1 PDF). The replication, EGM and HK-delisting notices name other sub-funds only. XNAS remains an HMRC reporting fund. No S1 trigger.",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "ndx100 (QQQ / QQQM / CNDX.L / EQQU.L / XNAS.L)",
+      "severity": 0,
+      "issue": "Routine annual reconstitution effective 21 Dec: five names in (Anthropic among them), five out. No special rebalance (about 29% against the 48% trigger, T3).",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500 (CSPX.L / VUAA.L / SPXS.L / SPY5.L / VOO / IVV / SPY)",
+      "severity": 0,
+      "issue": "Routine 21 Dec quarterly rebalance (LNG and ROIV in, ARE and MOS out). MegaCap fast entry is still rejected.",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "S&P 500 Growth / Value style funds (not held)",
+      "severity": 1,
+      "issue": "Reported S&P US Style methodology change effective 21 Dec: momentum dropped from the growth factors. Primary documents returned 403. Core cap-weighted lines are unaffected.",
+      "url": "https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261023-1485643/1485643_sp-us-style-results-20261023.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "world (VWRA.L / FWRA / FTSE All-World)",
+      "severity": 0,
+      "issue": "Anthropic fast entry implemented as notified on 21 Dec. No TER, benchmark or reporting-status change.",
+      "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622566",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "Indonesia (MSCI EM / FTSE Secondary Emerging)",
+      "severity": 1,
+      "issue": "Watch: MSCI Standalone consultation, decision by 30 Jun 2027. FTSE deferred additions to March 2027. Small world weight.",
+      "url": "https://www.msci.com/downloads/documents/press-releases/media-room/Indonesia_PR_Oct_26.pdf",
+      "date": "2026-10-15"
+    },
+    {
+      "target": "GICS 2028 revisions",
+      "severity": 0,
+      "issue": "Effective March 2028. The company list is due January 2027.",
+      "url": "https://press.spglobal.com/2026-11-30-S-P-DOW-JONES-INDICES-AND-MSCI-ANNOUNCE-REVISIONS-TO-THE-GLOBAL-INDUSTRY-CLASSIFICATION-STANDARD-GICS-R-STRUCTURE-IN-2028",
+      "date": "2026-11-30"
+    },
+    {
+      "target": "LSE venue (holiday calendar)",
+      "severity": 0,
+      "issue": "24 Dec half day. 25 and 28 Dec closed. 31 Dec half day and 1 Jan closed. Routine.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "US estate tax / NRA withholding (US$60k cap)",
+      "severity": 0,
+      "issue": "IRS still shows the US$60,000 Form 706-NA threshold and 30% dividend withholding (updated 18 Dec). The cap is unchanged.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/federal-income-tax-withholding-and-reporting-on-other-kinds-of-us-source-income-paid-to-nonresident-aliens",
+      "date": "2026-12-18"
+    }
+  ]
+}

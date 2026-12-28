@@ -1,0 +1,513 @@
+{
+  "pillar_id": "NWS16",
+  "week": "2026-W52",
+  "saturated": false,
+  "rounds": 2,
+  "explorers": 11,
+  "group_scores": [
+    {
+      "group": "sp500_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Verifier-confirmed T1: JEPI feed (AUM $46.38bn 12-24, 15 SPX ELNs, 30-day SEC yield 9.54% on 12-23) and Cboe VIX (25.40 on 12-15, 17.00 on the 12-21 roll, 14.82 on 12-24). Overlay unchanged; January premium struck low, a possible headwind vs the S&P 500 in a low-vol rally, but supported by Cboe data alone with no T2 report. Rising SEC yield is trailing and includes the mid-December spike. No 19a-1 or capital-gain shock (JPM October list, EDGAR null). Confidence capped at low (pillar unsaturated).",
+      "falsifier": "A dated T2 report or issuer commentary showing covered-call premium compression or JEPI lagging the S&P 500 with VIX near 15 (toward -1); or VIX back above 20; or a 12-31 JEPI distribution with a sharp cut or large ROC/excise component.",
+      "fact_ids": [
+        "R1T4-F5",
+        "R1T4-F6",
+        "R1T5-F1",
+        "R1T5-F2",
+        "R1T5-F3",
+        "R1T1-F1",
+        "R1T1-F5",
+        "R1T3-F3"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "ndx100_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Verifier-confirmed T1: JEPQ feed (AUM $42.08bn 12-24 vs $44.32bn at 9/30 N-PORT, 15 NDX ELNs, 30-day SEC yield 15.77%) and Cboe VXN (32.04 on 12-15, 22.70 on 12-21, 20.14 on 12-24, about 5 points over VIX). Sleeve structurally unchanged; no dated in-window flow figure. QYLD $0.1714 (ex 12-21) and UCITS JEPQ coupon cut are routine T3. NDX reconstitution list is unverified T3. Confidence capped at low (pillar unsaturated).",
+      "falsifier": "A dated T2 flow report showing large December JEPQ flows; a QYLD 19a-1 showing mostly ROC with a cut; VXN toward 17 while NDX rallies, confirmed by a second source (toward -1); JPM commentary showing lower overwrite or higher upside capture (toward +1).",
+      "fact_ids": [
+        "R1T4-F1",
+        "R1T4-F2",
+        "R1T4-F3",
+        "R1T4-F7",
+        "R1T5-F4",
+        "R1T5-F5",
+        "R1T2-F1",
+        "R1T3-F2",
+        "R1T5-F6"
+      ],
+      "n_sources": 3
+    },
+    {
+      "group": "global_premium_income",
+      "score": 0,
+      "confidence": "low",
+      "rationale": "Fewer than 2 valid dated in-window sources: only T3 JEPG.L data (ex 10 Dec, outside window, 0.1594, about 7% below November; justETF trailing 8.02%) plus US-only Cboe vol. No non-US implied vol, no issuer notice, no launch/fee/closure found (search incomplete). Score 0, low confidence by rule.",
+      "falsifier": "A JPM UCITS notice of a fee, strategy or closure change; two dated sources showing JEPG lagging MSCI World beyond lower premia; non-US implied vol showing a material premium shift.",
+      "fact_ids": [
+        "R1T3-F1",
+        "R1T3-F6",
+        "R1T5-F1"
+      ],
+      "n_sources": 1
+    }
+  ],
+  "severities": [
+    {
+      "target": "JEPQ/JEPI distribution tax character for a non-US holder",
+      "severity": 1,
+      "issue": "Watch, information only (0% allocation). Payout mostly ELN coupon ordinary income; no 2026 871(k) QII/STCG designations yet; expect 30% withholding on most of it unless January tax letter designates QII.",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q203&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "S&P 500 and Nasdaq-100 covered-call overlays (December roll)",
+      "severity": 1,
+      "issue": "12-21 roll struck into IV collapse: VIX 17.00 then 14.82 on 12-24; VXN 22.70 then 20.14 (verifier-confirmed on Cboe CSV). Lower January premium is a watch item for distributions and upside capture.",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "Nasdaq-100 annual reconstitution (underlying for JEPQ/QYLD and owner-mix XNAS.L)",
+      "severity": 1,
+      "issue": "Changes effective 12-21 sourced only from T3 (Wikipedia); primary Nasdaq release 403. Needs T1/T2 verification.",
+      "url": "https://en.wikipedia.org/wiki/Historical_components_of_the_Nasdaq-100",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "JEPI/JEPQ year-end distributions",
+      "severity": 0,
+      "issue": "JPM October list does not expect material capital gains; EDGAR shows no 19a-1 12-01 to 12-28. 12-31 amounts unverified.",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/supplemental/news-and-fund-announcements/2026-etf-capital-gains-estimate.pdf",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "QYLD December 2026 distribution",
+      "severity": 0,
+      "issue": "$0.1714, ex 12-21, paid 12-24 (T3), up from November; 19a-1 ROC share unverified (Global X HTTP 429).",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "JPM UCITS premium-income ETFs (JEPG/JEPI/JEPQ .L)",
+      "severity": 0,
+      "issue": "Routine December distributions (ex 12-10, pay 12-30) at lower amounts than November; no fee, strategy or closure change found. JUSE is not premium income.",
+      "url": "https://stockanalysis.com/quote/lon/JEPG/dividend/",
+      "date": "2026-12-10"
+    }
+  ],
+  "facts": [
+    {
+      "id": "R1T1-F1",
+      "claim": "JPM October 2026 capital-gain estimate list (14 US ETFs, ex 12/15, pay 12/17) excludes JEPI/JEPQ, implying nominal or no capital-gain distributions.",
+      "date": "2026-10",
+      "source": "J.P. Morgan AM, 2026 ETFs Estimated Capital Gain Distributions (PDF)",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/supplemental/news-and-fund-announcements/2026-etf-capital-gains-estimate.pdf",
+      "quote": "This list does not include funds expected to pay nominal or no capital gain distributions.",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T1-F2",
+      "claim": "JPM US news page shows no December 2026 JEPI/JEPQ distribution or capital-gain notice.",
+      "date": "2026-12-28",
+      "source": "J.P. Morgan AM, News & Fund Announcements",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/resources/news-and-announcements/",
+      "quote": "2026 ETFs Estimated Capital Gain Distributions",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T1-F3",
+      "claim": "JEPI latest distribution $0.40906 (ex 2026-12-01, paid 12-03), up from $0.34683 in November; no 12-31 row yet.",
+      "date": "2026-12-01",
+      "source": "StockAnalysis JEPI dividends",
+      "url": "https://stockanalysis.com/etf/jepi/dividend/",
+      "quote": "| Dec 1, 2026 | $0.40906 | Dec 1, 2026 | Dec 3, 2026 |",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T1-F4",
+      "claim": "JEPQ latest distribution $0.64041 (ex 2026-12-01, paid 12-03), up from $0.53922 in November; no 12-31 row yet.",
+      "date": "2026-12-01",
+      "source": "StockAnalysis JEPQ dividends",
+      "url": "https://stockanalysis.com/etf/jepq/dividend/",
+      "quote": "| Dec 1, 2026 | $0.64041 | Dec 1, 2026 | Dec 3, 2026 |",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T1-F5",
+      "claim": "EDGAR full-text search (12-01 to 12-28) finds no J.P. Morgan 19(a) notice for Equity Premium Income ETFs; only a Strategy Shares hit.",
+      "date": "2026-12-28",
+      "source": "SEC EDGAR full-text search",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Equity%20Premium%20Income%20ETF%22%20%2219(a)%22&dateRange=custom&startdt=2026-12-01&enddt=2026-12-28",
+      "quote": "\"display_names\":[\"Strategy Shares  (CIK 0001506213)\"]",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "R1T2-F1",
+      "claim": "QYLD December 2026 distribution $0.1714, ex/record 2026-12-21, paid 12-24.",
+      "date": "2026-12-21",
+      "source": "StockAnalysis QYLD dividends",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "quote": "Dec 21, 2026 | $0.1714 | Dec 21, 2026 | Dec 24, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "R1T2-F2",
+      "claim": "QYLD November 2026 distribution $0.1587 (ex 11-23); December about 8% higher.",
+      "date": "2026-11-23",
+      "source": "StockAnalysis QYLD dividends",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "quote": "Nov 23, 2026 | $0.1587 | Nov 23, 2026 | Nov 27, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T2-F3",
+      "claim": "QYLD May-Oct 2026 distributions ranged $0.1767-$0.1854; December still below.",
+      "date": "2026-10-19",
+      "source": "StockAnalysis QYLD dividends",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "quote": "Oct 19, 2026 | $0.1826 | Oct 19, 2026 | Oct 22, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T2-F4",
+      "claim": "QYLD trailing dividend $2.12, yield 12.41%.",
+      "date": "2026-12-28",
+      "source": "StockAnalysis QYLD dividends",
+      "url": "https://stockanalysis.com/etf/qyld/dividend/",
+      "quote": "Dividend Yield / 12.41%",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T2-F5",
+      "claim": "UCITS QYLD (IE00BM8R0J59) paid EUR 1.70 last 12 months (11.94%); no December 2026 payment listed.",
+      "date": "2026-12-28",
+      "source": "justETF",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BM8R0J59",
+      "quote": "Dividends, last 12 months: EUR 1.70 (11.94% yield)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F1",
+      "claim": "JEPG.L ex 10 Dec 2026 for 0.1594 (pay 30 Dec), about 7% below November's 0.1721; ex-date in W50.",
+      "date": "2026-12-10",
+      "source": "StockAnalysis LON:JEPG dividends",
+      "url": "https://stockanalysis.com/quote/lon/JEPG/dividend/",
+      "quote": "Dec 10, 2026 | $0.1594 | Dec 11, 2026 | Dec 30, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F2",
+      "claim": "JEPQ.L ex 10 Dec 2026 for 0.2249 (pay 30 Dec), down from 0.2751 in November.",
+      "date": "2026-12-10",
+      "source": "StockAnalysis LON:JEPQ dividends",
+      "url": "https://stockanalysis.com/quote/lon/JEPQ/dividend/",
+      "quote": "Dec 10, 2026 | $0.2249 | Dec 30, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F3",
+      "claim": "JEPI.L ex 10 Dec 2026 for 0.1378 (pay 30 Dec), down from 0.1561 in November.",
+      "date": "2026-12-10",
+      "source": "StockAnalysis LON:JEPI dividends",
+      "url": "https://stockanalysis.com/quote/lon/JEPI/dividend/",
+      "quote": "Dec 10, 2026 | $0.1378 | Dec 11, 2026 | Dec 30, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F4",
+      "claim": "JUSE (JPMorgan U.S. Analyst ETF, launched 16 Dec 2026) is active large-cap equity, not premium income.",
+      "date": "2026-12-16",
+      "source": "StockAnalysis JUSE",
+      "url": "https://stockanalysis.com/etf/juse/",
+      "quote": "Inception date: Dec 16, 2026",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F5",
+      "claim": "JEPQ UCITS (IE000U9J8HX9) TER 0.35%, about EUR 4.38bn, monthly distribution; no fee change shown.",
+      "date": "2026-12-28",
+      "source": "justETF",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000U9J8HX9",
+      "quote": "The dividends in the ETF are distributed to the investors (Monthly).",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T3-F6",
+      "claim": "JEPG UCITS (IE0003UVYC20) trailing 1y distribution EUR 1.83, 8.02% yield, monthly.",
+      "date": "2026-12-28",
+      "source": "justETF",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE0003UVYC20",
+      "quote": "Usually, the dividend payments take place monthly for JPMorgan Global Equity Premium Income Active UCITS ETF USD (dist)",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T4-F1",
+      "claim": "JEPQ net assets about $42.08bn as of 2026-12-24 (757.4m shares, NAV $55.55).",
+      "date": "2026-12-24",
+      "source": "J.P. Morgan AM fund data feed (JEPQ)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q203&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"aum\":{\"date\":\"2026-12-24\",\"netAsset\":4.20751005012E10",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F2",
+      "claim": "JEPQ held 15 Nasdaq-100 ELNs (about 15.6% of NAV) as of 2026-12-24; no counterparties or strikes in the feed.",
+      "date": "2026-12-24",
+      "source": "J.P. Morgan AM fund data feed (JEPQ holdings)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q203&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"securityDescription\": \"NDX_4\", \"securityId\": \"JPNDX0496\", \"securityType\": \"Equity Linked Notes\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F3",
+      "claim": "JEPQ 30-day SEC yield 15.77% on 2026-12-23, up from 14.17% at 11-30 (trailing measure).",
+      "date": "2026-12-23",
+      "source": "J.P. Morgan AM fund data feed (JEPQ yields)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q203&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"thirtyDaySecYield\":0.1577,\"effectiveDate\":\"2026-12-23\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F4",
+      "claim": "JEPQ December distribution $0.64041, ex 2026-12-01, paid 12-03 (before window).",
+      "date": "2026-12-01",
+      "source": "J.P. Morgan AM fund data feed (JEPQ dividend)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q203&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"exDate\":\"2026-12-01\",\"dividendAmount\":0.64041",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F5",
+      "claim": "JEPI net assets about $46.38bn as of 2026-12-24 (813m shares, NAV $57.05); 15 SPX ELNs about 13.0% of NAV.",
+      "date": "2026-12-24",
+      "source": "J.P. Morgan AM fund data feed (JEPI)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46641Q332&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"aum\":{\"date\":\"2026-12-24\",\"netAsset\":4.638028387353E10",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F6",
+      "claim": "JEPI 30-day SEC yield 9.54% on 2026-12-23, up from 8.21% at 11-30; December distribution $0.40906 (ex 12-01).",
+      "date": "2026-12-23",
+      "source": "J.P. Morgan AM fund data feed (JEPI yields)",
+      "url": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46641Q332&country=us&role=adv&language=en&userLoggedIn=false&version=7.9.0",
+      "quote": "\"thirtyDaySecYield\":0.0954,\"effectiveDate\":\"2026-12-23\"",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T4-F7",
+      "claim": "JEPQ N-PORT for period 2026-09-30 (filed 11-30): net assets $44.32bn; ELN counterparties incl. SocGen, NBC, GS, Citi, Barclays, RBC, BNP, TD; coupons 60.30%-72.62%.",
+      "date": "2026-11-30",
+      "source": "SEC EDGAR NPORT-P acc. 0002071691-26-029202",
+      "url": "https://www.sec.gov/Archives/edgar/data/1485894/000207169126029202/primary_doc.xml",
+      "quote": "Royal Bank of Canada, ELN, 72.62%, 10/16/2026, (linked to Nasdaq 100 Index)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T4-F8",
+      "claim": "N-PORT batch filed 2026-12-23 covers 10-31 period for other series, not JEPQ/JEPI.",
+      "date": "2026-12-23",
+      "source": "SEC EDGAR filing index, J.P. Morgan ETF Trust",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001485894&type=NPORT-P&dateb=&owner=include&count=40",
+      "quote": "Monthly Portfolio Investments Report on Form N-PORT (Public)",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "R1T5-F1",
+      "claim": "VIX closed 14.82 on 2026-12-24, down from 17.00 on 12-21.",
+      "date": "2026-12-24",
+      "source": "Cboe VIX_History.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/24/2026,15.680000,15.690000,14.690000,14.820000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T5-F2",
+      "claim": "VIX closed 25.40 on 12-15 and 26.23 on 12-10; 17.39 at the 12-18 close.",
+      "date": "2026-12-15",
+      "source": "Cboe VIX_History.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/15/2026,23.740000,25.570000,22.820000,25.400000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": false,
+      "verified": true
+    },
+    {
+      "id": "R1T5-F3",
+      "claim": "VIX closed 17.00 on 2026-12-21, the overlay roll / index rebalance date.",
+      "date": "2026-12-21",
+      "source": "Cboe VIX_History.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "quote": "12/21/2026,17.740000,17.940000,16.850000,17.000000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T5-F4",
+      "claim": "VXN closed 20.14 on 2026-12-24, about 5.3 points above VIX.",
+      "date": "2026-12-24",
+      "source": "Cboe VXN_History.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+      "quote": "12/24/2026,20.280000,20.530000,19.570000,20.140000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T5-F5",
+      "claim": "VXN closed 22.70 on 12-21, down from 32.04 on 12-15.",
+      "date": "2026-12-21",
+      "source": "Cboe VXN_History.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv",
+      "quote": "12/21/2026,23.930000,24.200000,22.090000,22.700000",
+      "tier": "T1",
+      "kind": "fact",
+      "in_window": true,
+      "verified": true
+    },
+    {
+      "id": "R1T5-F6",
+      "claim": "Wikipedia lists five Nasdaq-100 changes effective 2026-12-21 (Anthropic via Fast Entry, GM, Hilton, Kimberly-Clark, Medline added); primary Nasdaq release 403, unverified.",
+      "date": "2026-12-21",
+      "source": "Wikipedia, Historical components of the Nasdaq-100",
+      "url": "https://en.wikipedia.org/wiki/Historical_components_of_the_Nasdaq-100",
+      "quote": "Anthropic entered the index through Fast Entry provisions first applied to SpaceX.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    },
+    {
+      "id": "R1T5-F7",
+      "claim": "Nasdaq-100 reconstituted annually after third Friday of December (2026-12-18), effective 12-21.",
+      "date": "2026-12-18",
+      "source": "Wikipedia, Nasdaq-100",
+      "url": "https://en.wikipedia.org/wiki/Nasdaq-100",
+      "quote": "The index components are recalculated annually after the close of trading on the third Friday in December.",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": false,
+      "verified": false
+    },
+    {
+      "id": "R1T5-F8",
+      "claim": "S&P 500 table shows LNG and ROIV added 2026-12-21; press release not retrieved.",
+      "date": "2026-12-21",
+      "source": "Wikipedia, List of S&P 500 companies",
+      "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+      "quote": "2026-12-21",
+      "tier": "T3",
+      "kind": "fact",
+      "in_window": true,
+      "verified": false
+    }
+  ],
+  "open_threads": [
+    "Covered-call premium compression after the VIX collapse: needs a T2 report to pair with Cboe data (possible -1, S&P/NDX premium income)",
+    "JEPQ/JEPI December flows: no dated in-window figure yet",
+    "JEPI/JEPQ 12-31 distribution amounts and content of the 12-22 JPM release",
+    "QYLD December 19a-1 ROC share (Global X HTTP 429 two weeks); QYLD.L/QYLU.L per-payment data",
+    "Nasdaq-100 reconstitution list unverified (T3 only)",
+    "S&P 500 December rebalance adds (LNG, ROIV) T3 only: routine, low priority",
+    "JEGA.L/JEQA.L share-class status; JEPG UCITS issuer confirmation; non-US implied vol (VSTOXX, Nikkei VI)",
+    "2026 871(k) QII/STCG designations for JEPI/JEPQ: expected January 2027",
+    "JEPQ/JEPI N-PORT for period 2026-12-31: due about late February 2027",
+    "Search budget exhausted in round 1; Nasdaq.com, GlobeNewswire, Nasdaq IR returned 403/503"
+  ],
+  "verifier_changes": [
+    "No score of +/-2 and no severity of 2+ in the lead result, so no mandatory fetch/counter-fact downgrade applied.",
+    "Spot-checked Cboe VIX_History.csv: 12-10 26.23, 12-15 25.40, 12-18 17.39, 12-21 17.00, 12-24 14.82 all confirmed (R1T5-F1/F2/F3 verified).",
+    "Spot-checked Cboe VXN_History.csv: 12-15 32.04, 12-21 22.70, 12-24 20.14 confirmed (R1T5-F4/F5 verified).",
+    "Spot-checked JPM JEPQ feed: AUM 4.2075e10 dated 2026-12-24, 30-day SEC yield 0.1577 effective 2026-12-23, 15 NDX ELNs, Dec dividend 0.64041 ex 12-01 confirmed (R1T4-F1..F4 verified).",
+    "Spot-checked JPM JEPI feed: AUM 4.6380e10 dated 2026-12-24, 30-day SEC yield 0.0954 effective 2026-12-23, 15 SPX ELNs, Dec dividend 0.40906 confirmed (R1T4-F5/F6 verified).",
+    "Lead facts had duplicate ids (F1..F8 reused per thread); re-keyed to R1Tn-Fm to match group_scores fact_ids.",
+    "sp500_premium_income confidence lowered medium -> low (unsaturated cap).",
+    "ndx100_premium_income confidence lowered medium -> low (unsaturated cap).",
+    "global_premium_income kept at 0/low: fewer than 2 valid dated sources.",
+    "All scores already within |1|; severities unchanged (max 1)."
+  ]
+}

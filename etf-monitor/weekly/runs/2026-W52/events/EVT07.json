@@ -1,0 +1,119 @@
+{
+  "pillar_id": "EVT07",
+  "week": "2026-W52",
+  "summary": "No sanctions, capital-control or market-access event at severity 2 or more. US S.6088 chip export-control bill passed Congress (T1 verified) but was not law inside the window; NVDA watch at 1. BIS added 47 compute-diversion entities (T1). MOFCOM threatened unnamed countermeasures; only gallium enforcement on Japanese firms. AED peg intact at 3.6725; UAE not on EU/FATF lists. Venue closures scheduled. IBKR permission for SPXS.L/XNAS.L unverified, not failed. Pillar unsaturated: tech_ai_semis -1 (low), others 0 (low).",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Watch. T1 now confirmed (GovInfo): S.6088 passed 331-0 on 21 Dec and was presented to the President; enrolled text denies restricted-tier (Blackwell-class) licences to China/HK/Macau and puts covered tier (H200-class) under presumption of denial. Trump pledged on 24 Dec to sign; not law inside the window (no became-law action by 23 Dec; only H.R. 11270 signed 23 Dec). Kept at 1; move to 2 on confirmed enactment.",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "tech_ai_semis (SE Asia cloud/compute resellers, Megaspeed Indonesia et al.)",
+      "severity": 1,
+      "issue": "BIS Entity List additions, 47 entities, effective 18 Dec, FR 22 Dec, presumption of denial (T1, quote verified). Unlisted firms, not held lines or index constituents; indirect-demand watch.",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "China retaliation (MOFCOM) - tech_ai_semis / materials",
+      "severity": 1,
+      "issue": "MOFCOM promised countermeasures on 22 Dec without naming any. Only in-window action is gallium enforcement fines on two Japanese-invested firms (23 Dec, T1), not a new control. Suspension of UEL measures on 11 US entities lapses around 10 Jan 2027.",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34760218",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "world (VWRA.L look-through: Alibaba / Apex Enterprise Solutions)",
+      "severity": 1,
+      "issue": "Apex Entity-Listed 25 Nov 2026 (background); no in-window change.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "date": "2026-11-25"
+    },
+    {
+      "target": "world (VWRA.L look-through: EU 22nd-package third-country entities)",
+      "severity": 1,
+      "issue": "Commission (T1) lists 17 third-country entities under export restrictions (8 Turkiye, 3 Serbia, 3 UAE, 2 Thailand, 1 India) and 4 third-country transaction bans; no China/HK. Names not yet checked against FTSE All-World; raise to 3 if any is a constituent.",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "Lukoil International GmbH (GL 131M)",
+      "severity": 0,
+      "issue": "Negotiation licence to 23 Jan 2027, maintenance to 20 Mar 2027; no buyer named; no index constituent implicated.",
+      "url": "https://ofac.treasury.gov/faqs/updated/2026-12-18",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "Opet / Turkis (Turkey)",
+      "severity": 0,
+      "issue": "Named in EU 22nd package; Opet designation suspended six months; unlisted.",
+      "url": "https://al-monitor.com/originals/2026/12/factbox-whats-eus-22nd-package-sanctions-against-russia",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "world (Indonesian HSC names BRIS, TKIM et al.)",
+      "severity": 0,
+      "issue": "Removed by FTSE Russell / S&P DJI at 21 Dec open for shareholding concentration; not a sanctions event; negligible VWRA weight.",
+      "url": "https://investortrust.id/market/126260/ftse-russell-and-sp-dji-drop-14-indonesian-stocks-over-concentrated-ownership-as-bris-and-tkim-rally",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "AED/USD peg (MAC05 flag)",
+      "severity": 0,
+      "issue": "CBUAE 23 Dec USD 3.6725 (verified). 3.6728 is vendor noise (0.008%); recalibrate flag to ignore deviations under 0.05%.",
+      "url": "https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-23",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "UAE on EU high-risk list / FATF grey list",
+      "severity": 0,
+      "issue": "C(2026) 8860 adds Iraq, Kuwait, PNG; UAE absent. FATF Oct 2026 added no jurisdictions (secondary; primary page 403).",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16928-2026-INIT/en/pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "target": "FinCEN 311 proposal on United Bank Limited UAE branches",
+      "severity": 1,
+      "issue": "Watch. Single-institution, Iran nexus; no effect on IBKR or LSE UCITS lines unless funded via UBL UAE. Comments close ~early Jan 2027.",
+      "url": "https://public-inspection.federalregister.gov/2026-24633.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "target": "SPXS.L / XNAS.L (IBKR buyability gate)",
+      "severity": 0,
+      "issue": "Unverified, not failed. Pin SPXS.L to conid 79000331 (LSEETF); ARCA:SPXS is Direxion 3x inverse. Owner to confirm via IBKR preview order. VWRA.L exempt.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "ndx100 (XNAS.L / EQQU.L reconstitution)",
+      "severity": 0,
+      "issue": "Routine annual reconstitution effective 21 Dec; Anthropic added via Fast Entry. No action.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "LSE and NYSE/Nasdaq venues",
+      "severity": 0,
+      "issue": "Scheduled half days 24 and 31 Dec, closures 25, 28 Dec and 1 Jan; NYSE 1pm close 24 Dec. No outage found 19-25 Dec.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "VWRA.L (issuer RNS)",
+      "severity": 0,
+      "issue": "Only routine daily NAV RNS 21-24 Dec; no closure, merger, fee or domicile notice.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "US withholding/estate and Section 899; Irish Finance (No.2) Bill",
+      "severity": 0,
+      "issue": "No in-window change found; Irish exit-tax cut applies to Irish residents only; signing unconfirmed.",
+      "url": "https://kpmg.com/ie/en/insights/tax/finance-bill-2026/investment-funds-life-assurance.html",
+      "date": "2026-10-20"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "pillar_id": "EVT08",
+  "week": "2026-W52",
+  "summary": "No adverse or improving change to broker access, venues, issuers, funding or US tax treatment confirmed in 19-25 Dec 2026. All sleeve scores 0 (low confidence, unsaturated). Only open item: owner W-8BEN renewal before 31 Dec 2026 (severity 1). Venue holiday schedules and the 21 Dec NDX reconstitution ran as scheduled.",
+  "events": [
+    {
+      "target": "IBKR account W-8BEN (owner account; all US-source income, including NVDA)",
+      "severity": 1,
+      "issue": "Owner action item: a 2023-signed form lapses 31 Dec 2026 (IBKR rule, T1 via search index; Treas. Reg. 1.1441-1). UAE has no US treaty, so dividend withholding is 30% either way; the risk is undocumented-account presumption rules (possible 24% backup withholding on gross proceeds or restrictions), unverified at IBKR level. Renew only inside Client Portal (phishing circulating). Severity kept at 1 (below verification threshold of 2).",
+      "url": "https://www.interactivebrokers.com/en/support/tax-nonus-initial.php",
+      "date": "2026-12-31"
+    },
+    {
+      "target": "IBKR 24/7 weekend session for US-listed lines via Bruce ATS",
+      "severity": 0,
+      "issue": "Information only; launched 17-18 Dec before window; UAE/DIFC eligibility and PRIIPs treatment unconfirmed; thin liquidity; no outage reported. Use limit orders.",
+      "url": "https://financemagnates.com/forex/brokers/interactive-brokers-offers-weekend-trading-in-nearly-13000-securities-through-a-single-venue",
+      "date": "2026-12-18"
+    },
+    {
+      "target": "IBKR LSE commission minimum (US$1.70), FX minimum (US$2), fractional eligibility",
+      "severity": 0,
+      "issue": "No pricing or eligibility notice in window; keep existing allocator constants; SPXS.L/XNAS.L fractional eligibility needs owner check.",
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+      "date": "2026-12-17"
+    },
+    {
+      "target": "LSE venue: reported 17 Dec 2026 trading delay",
+      "severity": 0,
+      "issue": "Not a 2026 event: BM Magazine story of 16 Aug 2019 with current-date header.",
+      "url": "https://bmmagazine.co.uk/news/share-trading-in-london-delayed-by-technical-issue/",
+      "date": "2019-08-16"
+    },
+    {
+      "target": "LSE 24/31 Dec half days, 25/28 Dec closed; NYSE/Nasdaq 24 Dec 1pm ET close",
+      "severity": 0,
+      "issue": "Scheduled (T1 LSE calendar, verifier-confirmed). Wider spreads on SPXS.L/XNAS.L on 24 Dec while US shut; avoid market orders near 12:30 London.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "Nasdaq-100 reconstitution effective 21 Dec open (XNAS.L, CNDX.L, QQQ)",
+      "severity": 0,
+      "issue": "Implemented as announced (verifier-confirmed); no venue disruption.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "Investment manager change effective 18 Dec, organisational, fees unchanged (T1).",
+      "url": "https://etf.deutsche-am.com/download/asset/36327515-ae58-4222-b1f4-a6ee21442133",
+      "date": "2026-12-11"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "No non-NAV Invesco Markets plc RNS for December found; LSE issuer feed not checked directly.",
+      "url": "https://www.londonstockexchange.com/en/news/article/net-asset-value-s/096d-0a-50-0d-20-43299f",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Investegate feed shows only NAV RNS 1-24 Dec (verifier-confirmed). 1 Oct and Investor Choice notices unread (403). July fee cut to 0.14% background/favourable.",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "CSPX.L",
+      "severity": 0,
+      "issue": "CSPX TER 0.07% (verifier-confirmed, NAV 24 Dec). ACWD rename under State Street IM rebrand; TER and replication unchanged.",
+      "url": "https://www.ishares.com/uk/individual/en/products/253743/ishares-core-sp-500-ucits-etf-usd-acc-fund",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "AED/USD peg funding channel; UAE bank 2027 wire fees",
+      "severity": 0,
+      "issue": "Peg held 3.6726-3.6731; no 2027 SWIFT fee change found; monthly 2,500 AED funding cost unchanged.",
+      "url": "https://www.investing.com/currencies/usd-aed-historical-data",
+      "date": "2026-12-25"
+    },
+    {
+      "target": "world/sp500/ndx100 Irish UCITS lines: 15% US-Ireland treaty WHT; Section 891",
+      "severity": 0,
+      "issue": "No in-window development: White House list (verifier-confirmed) and Federal Register 'section 891' query show nothing. Standing watch item.",
+      "url": "https://www.whitehouse.gov/presidential-actions/proclamations",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "US estate tax US$60k NRA exemption / Sections 871/1441",
+      "severity": 0,
+      "issue": "Unchanged; Notice 2027-4 covers staking rewards only. US$60k cap rule (US$54k ceiling) stays.",
+      "url": "https://taxnews.ey.com/news/2026-2743-irs-grants-interim-withholding-and-tax-relief-for-certain-digital-asset-staking-rewards",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "INC1323881 reference-data incident (9 Dec)",
+      "severity": 0,
+      "issue": "No public trace; likely internal ticket; no visible venue effect.",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/londonstockexchange-backup/cds-001-16112026-london-stock-exchange-customer-development-service-(cds)-and-tradecho-customer-development-service-(cds)-early-closure-day-thursday-10-december-2026.pdf",
+      "date": "2026-12-09"
+    }
+  ]
+}

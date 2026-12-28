@@ -1,0 +1,77 @@
+{
+  "pillar_id": "EVT01",
+  "week": "2026-W52",
+  "summary": "No fund corporate action of severity 2+ in 19-25 Dec. Watches (severity 1): NVDA governance/controls (S&P AA- negative outlook 22 Dec; EDGAR null for 4.02/3.01) and XNAS.L pending the unread 1 Dec Xtrackers (IE) plc shareholder RNS. ACWD.L ISIN mapping fix. VWRA, SPXS, US S&P 500 lines, QQQ/QQQM and CNDX clean. Scores: global_equity 0, us_large_broad 0, tech_ai_semis -1, all low confidence (unsaturated).",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "Watch on governance/controls: NT 10-Q (4 Dec), late 10-Q with material weaknesses and 8-K Item 5.02 (9 Dec, T1); S&P cut to AA- negative outlook 22 Dec (T3); Senate Banking responses due 31 Dec. No Item 4.02/3.01, Nasdaq notice or BIS/Taiwan penalty in window. Chip export package is policy, not a corporate action.",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 1,
+      "issue": "Watch, unconfirmed: Xtrackers (IE) plc 'Important notice to shareholders' RNS of 1 Dec 2026, body not read; no 16 Dec EGM result or Nasdaq 100 delisting found. Hold new deposits to XNAS until the RNS body is read. Severity 2 needs quoted RNS text.",
+      "url": "https://www.londonstockexchange.com/en/news/article/XNNV/important-notice-to-shareholders-of-xtrackers-ie-plc/a6a6-52-53-af-56-4c338b",
+      "date": "2026-12-01"
+    },
+    {
+      "target": "ACWD.L",
+      "severity": 1,
+      "issue": "Data mapping error, not a corporate action: ACWD.L is IE00B44Z5B48 (USD Acc, LSE); remove IE0003XN6812 from its mapping before the fallback line can pass gates.",
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B44Z5B48",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "No in-window corporate action; FTSE GEIS quarterly review effective 21 Dec is routine.",
+      "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "VT",
+      "severity": 0,
+      "issue": "21 Dec 497 is governance only. Data note: add back $1.1642 distribution (ex 18 Dec, paid 22 Dec; T3) in world-relative calculations.",
+      "url": "https://www.sec.gov/Archives/edgar/data/34066/000119312526504822/d568929d497.htm",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "Only NAV RNS 21-24 Dec; swap-counterparty list not checked.",
+      "url": "https://www.investegate.co.uk/company/SPXP",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "VOO/IVV/SPY/SPYM",
+      "severity": 0,
+      "issue": "In-window EDGAR filings (governance 497, 24F-2NT, buffer-ETF 497, Kensho 497) do not change these funds.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526506081/d192121d497.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "QQQ/QQQM",
+      "severity": 0,
+      "issue": "Routine Dec distribution, ex 21 Dec; no capital-gain estimate; scheduled Nasdaq-100 reconstitution 21 Dec.",
+      "url": "https://investingnews.com/invesco-provides-estimated-capital-gain-distribution-information-for-2026/",
+      "date": "2026-11-19"
+    },
+    {
+      "target": "CNDX.L",
+      "severity": 0,
+      "issue": "Substitute check: only NAV RNS 21-24 Dec; resolves on IBKR LSEETF.",
+      "url": "https://www.investegate.co.uk/company/CNDX",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "world/sp500/ndx100 (Irish UCITS: VWRA, SPXS, XNAS)",
+      "severity": 0,
+      "issue": "Irish Finance (No. 2) Act 2026 signed 22 Dec (T3); exit tax cut and ETF self-assessment apply to Irish residents; enacted text not yet checked for non-resident changes.",
+      "url": "https://affpapa.com/ireland-sets-25-pool-betting-duty-from-january-2027/",
+      "date": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "pillar_id": "EVT02",
+  "week": "2026-W52",
+  "summary": "No in-window fee, structure, closure or cheaper same-index twin was found for VWRA.L, SPXS.L or XNAS.L. In-window items are governance filings (Vanguard and iShares 497s), the routine Nasdaq-100 reconstitution and LSE holiday timing. All severities are 0. Watch items: the SPXS 0.07% swap fee (pre-window) and the Vanguard Funds plc Articles amendments (unverified).",
+  "events": [
+    {
+      "target": "SPXS.L",
+      "severity": 0,
+      "issue": "The 30 Nov factsheet (published 14 Dec) shows a 0.05% OCF and a 0.07% embedded swap fee, unchanged since July 2026. Not an in-window change, and CST10 is not triggered. Watch.",
+      "url": "https://dokumenty.analizy.pl/pobierz/etf/E_INVI011_A_USD/KA/2026-11-30",
+      "date": "2026-12-14"
+    },
+    {
+      "target": "VWRA.L",
+      "severity": 0,
+      "issue": "Vanguard Funds plc AGM resolutions, including the Articles amendments, passed on 10 Dec, before the window. Their content is unverified. Watch for any levy, swing pricing or dealing gate.",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO2429Ha:0-reg-vanguard-funds-plc-result-of-agm/",
+      "date": "2026-12-14"
+    },
+    {
+      "target": "XNAS.L",
+      "severity": 0,
+      "issue": "TER 0.20%, no fee change found. Cheaper 0.13% Nasdaq-100 lines are about 7 bp lower, under the trigger.",
+      "url": "https://www.justetf.com/etf-profile.html?isin=IE00BMFKG444",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "VT trust 497 of 21 Dec 2026: board chair succession only (verified).",
+      "url": "https://www.sec.gov/Archives/edgar/data/34066/000119312526504822/d568929d497.htm",
+      "date": "2026-12-21"
+    },
+    {
+      "target": "sp500",
+      "severity": 0,
+      "issue": "Vanguard Index Funds 497 of 21 Dec (board leadership) and iShares Trust 497 of 22 Dec (TEND/DMAX/TWOX buffer funds only, verified). No change to VOO or IVV.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526506081/d192121d497.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "ndx100",
+      "severity": 0,
+      "issue": "Scheduled Nasdaq-100 reconstitution, effective 21 Dec 2026 (verified). Routine index maintenance.",
+      "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+      "date": "2026-12-12"
+    },
+    {
+      "target": "world/sp500/ndx100 (LSE execution)",
+      "severity": 0,
+      "issue": "LSE closes at 12:30 on 24 and 31 Dec. 25 and 28 Dec are non-trading and GBP non-settlement days (verified). Timing only.",
+      "url": "https://www.londonstockexchange.com/equities-trading/business-days",
+      "date": "2026-12-24"
+    }
+  ]
+}

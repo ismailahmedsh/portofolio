@@ -1,0 +1,70 @@
+{
+  "pillar_id": "EVT06",
+  "week": "2026-W52",
+  "summary": "No adverse tax or legal change for a UAE-resident holder. Ireland's Finance (No. 2) Act 2026 is enacted and its s.739DA clearing-system charge excludes non-residents. The US 30% withholding and US$60k estate threshold are unchanged, and the UAE announced no personal tax. The live item is the US chip export-control bill S.6088: it passed Congress 20-21 Dec but was not law in the window, and China vowed countermeasures. tech_ai_semis is -1 at low confidence, and NVDA and semicap severities are 1.",
+  "events": [
+    {
+      "target": "NVDA",
+      "severity": 1,
+      "issue": "S.6088 passed Congress 20-21 Dec (enrolled 22 Dec, presented by 23 Dec). It bars Blackwell-class licences to China, adds licence and notice duties for H200-class chips, and raises penalties. Not law in the window and no public-law number, so it stays at 1. The 10-Q export-control fine is still open, and there was no 8-K 19-25 Dec.",
+      "url": "https://abc7.com/story/house-unanimously-passes-chip-export-control-package-nvidia-smuggling-hearings/20187527/",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "ndx100",
+      "severity": 1,
+      "issue": "The MATCH provisions force allied tool curbs or unilateral US restrictions, including on immersion DUV. The Dutch government objected and MOFCOM threatened countermeasures.",
+      "url": "https://www.devdiscourse.com/article/international/4024331-us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+      "date": "2026-12-22"
+    },
+    {
+      "target": "world",
+      "severity": 0,
+      "issue": "Finance (No. 2) Act 2026 enacted 22 Dec. The s.739DA charge applies to Irish residents only and s.739DA(6) excludes non-residents. No adverse change. The president.ie URL returned 403 to the verifier; enactment is confirmed via Revenue eBrief 202/26.",
+      "url": "https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-2022026.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "target": "Revenue TDM 27-01A-02 (Investment Undertakings)",
+      "severity": 1,
+      "issue": "Not yet revised for s.739DA (still dated January 2026). Watch for a January 2027 eBrief and check that the non-resident handling in sections 4.2.3 and 4.2.8 is unchanged.",
+      "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-27/27-01a-02.pdf",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "NVDA and other US-situs holdings: US estate tax (US$60k threshold)",
+      "severity": 1,
+      "issue": "Standing exposure, unchanged (background; there is no US-UAE estate treaty).",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+      "date": "2026-11-23"
+    },
+    {
+      "target": "US-listed dividends: 30% withholding and Section 899-style surcharge risk",
+      "severity": 1,
+      "issue": "The draft 2027 Pub 515 keeps 30% with no surcharge. Treasury is 'considering how it will respond' to the Brazil and EU digital services taxes, so this stays on watch.",
+      "url": "https://www.irs.gov/pub/irs-dft/p515--dft.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "target": "SPXS.L, VWRA.L, XNAS.L issuers",
+      "severity": 0,
+      "issue": "Only routine NAV RNS in the window. The Xtrackers investment-manager change is organisational with no fee change. The Vanguard Investor Choice Notice is still unverified (403).",
+      "url": "https://www.investegate.co.uk/company/VWRA",
+      "date": "2026-12-24"
+    },
+    {
+      "target": "IBKR access for UAE-resident retail (KID/PRIIPs/CCI)",
+      "severity": 1,
+      "issue": "Unresolved. The FAQ pages return 403 and there is no evidence of a change.",
+      "url": "https://www.interactivebrokers.com/support/faq/content/priips-regulation-1136192471",
+      "date": "2026-12-28"
+    },
+    {
+      "target": "UAE CARF, FinCEN 311 actions (UBL UAE, Banque Misr UAE) and the AED peg",
+      "severity": 1,
+      "issue": "CARF goes live 1 Jan 2027 as a reporting duty only. Both 311 actions are still proposals. The peg is intact (background).",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html",
+      "date": "2026-12-11"
+    }
+  ]
+}

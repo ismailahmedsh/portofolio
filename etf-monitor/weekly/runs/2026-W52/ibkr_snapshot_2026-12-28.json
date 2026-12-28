@@ -1,0 +1,15 @@
+{"read_at": "2026-12-28", "source": "IBKR connector, read-only (get_account_positions, get_account_summary, get_account_balances, get_account_orders show_completed=true, search_contracts, get_price_snapshot)",
+ "positions": [
+  {"line": "NVDA", "units": 3, "avg_cost_usd": 161.79, "price_usd": 139.18, "market_value_usd": 417.54, "unrealized_pnl_usd": -67.83},
+  {"line": "VWRA.L (LSEETF)", "units": 3, "avg_cost_usd": 183.55, "price_usd": 183.32, "market_value_usd": 549.96, "unrealized_pnl_usd": -0.69}],
+ "cash": {"AED": 1244.84, "USD": 0.00, "total_cash_aed": 1244.84, "approx_usd": 338.92},
+ "net_liquidation_aed": 4814.09, "gross_position_value_aed": 3569.25, "dividends_aed": 0, "usd_aed": 3.673,
+ "orders_today": [], "open_working_orders": [],
+ "positions_vs_config": "match (VWRA.L 3, NVDA 3); config not changed",
+ "line_checks": {
+  "VWRA.L": {"conid": 375855577, "exchange": "LSEETF", "found": true, "last": 183.32, "prior_close": 181.86, "last_trade_utc": "2026-12-24T12:35Z", "data": "DELAYED"},
+  "SPXS.L": {"conid": 79000331, "exchange": "LSEETF", "found": true, "description": "INVESCO S&P 500 ACC (ISIN search IE00B3YCGJ38; not the US 3x bear fund)", "last": 14.905, "prior_close": 14.773, "data": "DELAYED"},
+  "VUAA.L": {"conid": 366244335, "exchange": "LSEETF", "found": true, "description": "VANG S&P500 USDA", "last": 143.44, "prior_close": 142.20, "data": "DELAYED"},
+  "XNAS.L": {"conid": 555673102, "exchange": "LSEETF", "found": true, "description": "X NASDAQ 100 1C", "last": 64.93, "prior_close": 64.29, "data": "DELAYED"},
+  "note": "All four resolve on LSEETF with delayed quotes at USD-level prices (last trades 24 Dec; London closed 25 and 28 Dec). The tool returns neither currency nor order permission, so orderable is unchanged."}
+}
